@@ -1,0 +1,2496 @@
+{
+  "taskId": "63ff2df5-44b4-47e1-92ed-fd032b51b70c",
+  "prompt": "Due diligence on acquiring OpenAI",
+  "title": "Due diligence on acquiring OpenAI",
+  "selectedAgents": [
+    "financial",
+    "operational",
+    "legal",
+    "market",
+    "management"
+  ],
+  "status": "completed",
+  "startedAt": "2026-03-14T17:35:24.816Z",
+  "completedAt": "2026-03-14T17:50:06.209Z",
+  "roundState": {
+    "round_number": 6,
+    "round_phase": "active",
+    "agents_ready": [],
+    "started_at": "2026-03-14T17:50:06.162Z"
+  },
+  "agents": [
+    {
+      "agent_id": "financial",
+      "status": "dead",
+      "current_task": "Ready for round 6",
+      "current_round": 6,
+      "findings_count": 2,
+      "last_heartbeat": "2026-03-14T17:47:17.019Z"
+    },
+    {
+      "agent_id": "legal",
+      "status": "dead",
+      "current_task": null,
+      "current_round": 7,
+      "findings_count": 13,
+      "last_heartbeat": "2026-03-14T17:50:06.175Z"
+    },
+    {
+      "agent_id": "management",
+      "status": "dead",
+      "current_task": "Ready for round 6",
+      "current_round": 6,
+      "findings_count": 5,
+      "last_heartbeat": "2026-03-14T17:44:53.029Z"
+    },
+    {
+      "agent_id": "market",
+      "status": "dead",
+      "current_task": "Ready for round 6",
+      "current_round": 6,
+      "findings_count": 4,
+      "last_heartbeat": "2026-03-14T17:49:10.288Z"
+    },
+    {
+      "agent_id": "operational",
+      "status": "dead",
+      "current_task": "Ready for round 6",
+      "current_round": 6,
+      "findings_count": 3,
+      "last_heartbeat": "2026-03-14T17:46:33.657Z"
+    }
+  ],
+  "findings": [
+    {
+      "id": "5ccd6da5-1b13-4916-8653-8382aa03c43e",
+      "agent_id": "management",
+      "round": 1,
+      "category": "financials",
+      "title": "OpenAI Revenue Discrepancies",
+      "description": "There are conflicting reports on OpenAI's annualized revenue. One report from March 5, 2026, states revenue topped $25 billion. However, other reports indicate annualized revenue reached $20 billion in 2025, with an estimated growth to $25 billion by February 2026. Another source mentions $13.1 billion in annualized revenue for 2025 and $12 billion in July 2025.",
+      "confidence": 0.8,
+      "tags": [
+        "revenue",
+        "financials"
+      ],
+      "references": [
+        {
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/openai-tops-us25-billion-annualised-revenue-information-reports",
+          "title": "businesstimes.com.sg"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/hkr1niibbl",
+          "title": "calcalistech.com"
+        },
+        {
+          "url": "https://sacra.com/c/openai/",
+          "title": "sacra.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:31.356Z"
+    },
+    {
+      "id": "3cd0d89c-b5e1-45b6-8cb5-b040a27ac983",
+      "agent_id": "management",
+      "round": 1,
+      "category": "financials",
+      "title": "Conflicting OpenAI Funding and Valuation Reports (Early 2026)",
+      "description": "Conflicting reports exist regarding OpenAI's funding rounds and valuation in early 2026. One report from March 4, 2026, suggests a $110 billion funding round valuing the company at $730 billion, with investments from SoftBank, Nvidia, and Amazon. Another report from February 27, 2026, indicates a $110 billion funding round at an $840 billion valuation. However, a separate report from February 27, 2026, mentions a $10 billion funding round valuing the company at approximately $300 billion. Additionally, a projection for a funding round exceeding $100 billion valuing the company at over $850 billion was mentioned.",
+      "confidence": 0.8,
+      "tags": [
+        "funding",
+        "valuation",
+        "financials"
+      ],
+      "references": [
+        {
+          "url": "https://www.theguardian.com/technology/2026/feb/27/openai-110-billion-funding-round",
+          "title": "theguardian.com"
+        },
+        {
+          "url": "https://siliconcanals.com/sc-n-openai-closes-10-billion-funding-round-as-ai-arms-race-enters-new-phase/",
+          "title": "siliconcanals.com"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/hkr1niibbl",
+          "title": "calcalistech.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:35.343Z"
+    },
+    {
+      "id": "da0ca9fc-9cac-4623-b449-edd95b6fb317",
+      "agent_id": "legal",
+      "round": 1,
+      "category": "financials",
+      "title": "OpenAI Valuation and Funding (March 2026)",
+      "description": "OpenAI's valuation has reached $840 billion as of March 2026, following a $110 billion funding round. This round was led by Amazon, Nvidia, and SoftBank, and is the largest venture deal on record. Some reports indicate a pre-money valuation of $730 billion for this round. OpenAI is also reportedly targeting an IPO as early as Q4 2026, with a potential valuation approaching $1 trillion.",
+      "confidence": 0.9,
+      "tags": [
+        "valuation",
+        "funding",
+        "IPO",
+        "near_term"
+      ],
+      "references": [
+        {
+          "url": "https://www.trustfinance.com/en-US/blog/openai-valuation-hits-840b-in-mega-funding-round",
+          "title": "trustfinance.com"
+        },
+        {
+          "url": "https://news.crunchbase.com/venture/robotics-semiconductor-led-unicorns-february-2026/",
+          "title": "crunchbase.com"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/feb/27/openai-110-billion-funding-round",
+          "title": "theguardian.com"
+        },
+        {
+          "url": "https://www.businessinsider.com/openai-funding-round-4-times-bigger-than-largest-ipo-2026-2",
+          "title": "businessinsider.com"
+        },
+        {
+          "url": "https://news.crunchbase.com/venture/openai-raise-largest-ai-venture-deal-ever/",
+          "title": "crunchbase.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:42.452Z"
+    },
+    {
+      "id": "db3efc1e-1103-4391-9e17-554caa035376",
+      "agent_id": "legal",
+      "round": 1,
+      "category": "financials",
+      "title": "OpenAI Revenue and Profitability Projections (February 2026)",
+      "description": "OpenAI's annualized revenue surpassed $25 billion as of February 2026, a 17% increase from the $21.4 billion at the end of 2025. Projections indicate OpenAI could reach over $280 billion in revenue by 2030. However, significant losses are also projected, with $14 billion expected for 2026 and a total projected loss of $44 billion between 2023 and 2028. The company anticipates becoming cash flow positive in 2030. OpenAI's gross margin was 33% in 2025, with inference costs reaching $8.4 billion and projected to rise to $14.1 billion in 2026. Cash burn was approximately $9 billion in 2025 and projected at $17 billion for 2026.",
+      "confidence": 0.85,
+      "tags": [
+        "revenue",
+        "profitability",
+        "projections",
+        "cash burn",
+        "medium_term"
+      ],
+      "references": [
+        {
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/openai-tops-us25-billion-annualised-revenue-information-reports",
+          "title": "businesstimes.com.sg"
+        },
+        {
+          "url": "https://incrypted.com/en/openais-annual-revenue-surpasses-25-billion-report/",
+          "title": "incrypted.com"
+        },
+        {
+          "url": "https://sacra.com/c/openai/",
+          "title": "sacra.com"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/hkr1niibbl",
+          "title": "calcalistech.com"
+        },
+        {
+          "url": "https://www.rdworldonline.com/facing-14b-losses-in-2026-openai-is-now-seeking-100b-in-funding-but-can-it-ever-turn-a-profit/",
+          "title": "rdworldonline.com"
+        },
+        {
+          "url": "https://mlq.ai/news/openai-projects-over-280-billion-revenue-by-2030-amid-adjusted-compute-spending/",
+          "title": "mlq.ai"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:57.400Z"
+    },
+    {
+      "id": "2ed63cac-bfde-423d-97d5-7dc85c068319",
+      "agent_id": "management",
+      "round": 1,
+      "category": "leadership",
+      "title": "OpenAI Leadership Structure and Recent Appointments (Early 2026)",
+      "description": "OpenAI has a dynamic leadership team with recent key appointments in early 2026. As of March 2026, Sam Altman (CEO) has 10 direct reports, and Fidji Simo (CEO of Applications) has 13 direct reports. Arvind KC was appointed Chief People Officer in March 2026. Sarah Friar joined as CFO in 2024. Jakub Pachocki became Chief Scientist in 2024, succeeding Ilya Sutskever.",
+      "confidence": 0.9,
+      "tags": [
+        "leadership",
+        "executive team",
+        "appointments",
+        "organizational structure"
+      ],
+      "references": [
+        {
+          "url": "https://www.businessinsider.com/openai-org-chart-sam-altman-fidji-simo-ipo-2026-2",
+          "title": "businessinsider.com"
+        },
+        {
+          "url": "https://www.thekeyexecutives.com/2026/03/12/openai-appoints-arvind-kc-as-chief-people-officer/",
+          "title": "thekeyexecutives.com"
+        },
+        {
+          "url": "https://digitaldefynd.com/IQ/meet-the-c-suite-executive-team-of-openai/",
+          "title": "digitaldefynd.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:36:15.154Z"
+    },
+    {
+      "id": "d8634277-38f2-45a8-b03c-9d8a1a23ff1e",
+      "agent_id": "operational",
+      "round": 2,
+      "category": "operations",
+      "title": "OpenAI's Aggressive Global AI Infrastructure Expansion (March 2026)",
+      "description": "OpenAI is undertaking a massive global expansion of its AI infrastructure. The company has hired Sachin Katti to lead industrial compute and accelerate data center capacity expansion. Their computing capacity more than tripled in 2025, reaching approximately 1.9 gigawatts. OpenAI plans to expand data centers across the US, Europe, the Middle East, and South America, with substantial deals for AI chips from Cerebras, AWS, and Broadcom. The company is targeting a total compute spend of $600 billion by 2030. Negotiations for the \"Stargate\" campus expansion, however, collapsed due to financing terms and forecasting issues, and a major data center expansion in Texas with Oracle was also abandoned, impacting scaling expectations for the Abilene campus.",
+      "confidence": 0.9,
+      "tags": [
+        "infrastructure",
+        "data centers",
+        "scalability",
+        "expansion",
+        "near_term"
+      ],
+      "references": [
+        {
+          "url": "https://www.techinasia.com/news/openai-ramps-global-ai-infrastructure-with-new-exec",
+          "title": "techinasia.com"
+        },
+        {
+          "url": "https://capacityglobal.com/news/oracle-and-openai-abandon-texas-ai-data-centre-expansion/",
+          "title": "capacityglobal.com"
+        },
+        {
+          "url": "https://businessengineer.ai/p/the-updated-map-of-ai-cdb",
+          "title": "businessengineer.ai"
+        },
+        {
+          "url": "https://medium.com/@noahbean3396/stargates-first-crack-reveals-the-fault-lines-beneath-ai-s-trillion-dollar-buildout-1a3e5476b760",
+          "title": "medium.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:36:29.391Z"
+    },
+    {
+      "id": "c1ab85b9-2485-42b3-8a0c-e41b8cf2cef5",
+      "agent_id": "financial",
+      "round": 2,
+      "category": "financials",
+      "title": "OpenAI Revenue Growth and Projections (2025-2027)",
+      "description": "OpenAI's annualized revenue is estimated to reach $25 billion as of February 2026, with projections of $30 billion for 2026 and $62 billion for 2027. This indicates a significant growth trajectory from $20 billion in annualized revenue at the end of 2025.",
+      "confidence": 0.9,
+      "tags": [
+        "revenue",
+        "growth",
+        "projections",
+        "medium_term"
+      ],
+      "references": [
+        {
+          "url": "https://sacra.com/c/openai/",
+          "title": "sacra.com"
+        },
+        {
+          "url": "https://mlq.ai/news/openai-projects-over-280-billion-revenue-by-2030-amid-adjusted-compute-spending/",
+          "title": "mlq.ai"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:36:33.533Z"
+    },
+    {
+      "id": "00f6ff93-05be-4417-8ec7-2967177eab0c",
+      "agent_id": "operational",
+      "round": 2,
+      "category": "operations",
+      "title": "OpenAI's Recent Operational Stability Issues and Model Deprecations (March 2026)",
+      "description": "OpenAI has experienced recent operational issues, including partial system degradation on March 6, 2026, leading to intermittent connectivity issues, elevated error rates, and slower response times for users. Additionally, OpenAI is scheduled to deprecate several models on March 26, 2026, with requests automatically transitioning to gpt-4.1. Despite these issues, API uptime was reported at 99.75%, ChatGPT at 99.05%, and Sora at 99.98% between December 2025 and March 2026.",
+      "confidence": 0.85,
+      "tags": [
+        "operational risks",
+        "system stability",
+        "model deprecation",
+        "uptime",
+        "medium_term"
+      ],
+      "references": [
+        {
+          "url": "https://apistatuscheck.com/blog/openai-outage-2026-03-06",
+          "title": "apistatuscheck.com"
+        },
+        {
+          "url": "https://help.make.com/openai-model-deprecations-on-march-26-2026",
+          "title": "make.com"
+        },
+        {
+          "url": "https://status.openai.com/",
+          "title": "openai.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:36:42.018Z"
+    },
+    {
+      "id": "ad4a2be2-8daa-4a1d-a850-1dab075624f6",
+      "agent_id": "market",
+      "round": 1,
+      "category": "marketdata",
+      "title": "OpenAI Financials and Valuation (March 2026)",
+      "description": "As of late February 2026, OpenAI's market valuation reached approximately $730 billion following a $110 billion funding round, with significant participation from Amazon ($50 billion), NVIDIA ($30 billion), and SoftBank ($30 billion). The company's annual revenue exceeded $25 billion by the end of February 2026, an increase from $21.4 billion at the end of 2025. Projections estimate 2026 revenue to reach $30 billion, although OpenAI reported full-year 2025 revenue of $13.1 billion against approximately $22 billion in spending. OpenAI anticipates substantial losses, with $14 billion projected for 2026 and cumulative losses of $115 billion through 2029, expecting profitability in the 2030s.",
+      "confidence": 0.9,
+      "tags": [
+        "valuation",
+        "revenue",
+        "funding",
+        "financials",
+        "OpenAI"
+      ],
+      "references": [
+        {
+          "url": "https://incrypted.com/en/openais-annual-revenue-surpasses-25-billion-report/",
+          "title": "incrypted.com"
+        },
+        {
+          "url": "https://www.humai.blog/openai-makes-25-billion-a-year-and-is-preparing-for-an-ipo-here-is-what-the-numbers-actually-mean/",
+          "title": "humai.blog"
+        },
+        {
+          "url": "https://businessengineer.ai/p/the-updated-map-of-ai-cdb",
+          "title": "businessengineer.ai"
+        },
+        {
+          "url": "https://cloudwars.com/ai/openai-secures-110b-at-730b-valuation-amazon-nvidia-and-softbank-lead-massive-ai-funding-round/",
+          "title": "cloudwars.com"
+        },
+        {
+          "url": "https://pitchbook.com/profiles/company/149504-14",
+          "title": "pitchbook.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:36:49.059Z"
+    },
+    {
+      "id": "bc98f3b0-c670-42fd-8c25-f0a03f5d188f",
+      "agent_id": "legal",
+      "round": 1,
+      "category": "legalregulatory",
+      "title": "OpenAI Regulatory Scrutiny (2025-2026)",
+      "description": "OpenAI is under significant regulatory scrutiny globally in 2025-2026, with particular focus on AI safety, data usage, and misuse. The EU AI Act (effective 2024) applies to companies serving European users, and OpenAI advocates for simplified regulations. In the US, there's a push for national AI standards, with an executive order in December 2025 challenging state regulations. States like California, Colorado, and Texas have enacted their own AI laws, focusing on transparency and high-risk systems. OpenAI has also entered an agreement with the Department of War, with stipulations against using AI for domestic surveillance. Globally, OpenAI's CEO has called for urgent international AI regulation.",
+      "confidence": 0.9,
+      "tags": [
+        "regulatory scrutiny",
+        "AI safety",
+        "data usage",
+        "US regulation",
+        "EU AI Act",
+        "medium_term"
+      ],
+      "references": [
+        {
+          "url": "https://www.pymnts.com/artificial-intelligence-2/2025/ai-regulations-openai-calls-on-eu-to-review-simplify-ai-rules/",
+          "title": "pymnts.com"
+        },
+        {
+          "url": "https://www.euractiv.com/news/openai-wants-us-wide-ai-rules-with-an-eye-on-europes-rulebook/",
+          "title": "euractiv.com"
+        },
+        {
+          "url": "https://www.epi.org/policywatch/executive-order-to-challenge-or-deter-state-laws-that-would-impact-artificial-intelligence-ai/",
+          "title": "epi.org"
+        },
+        {
+          "url": "https://astraea.law/insights/federal-ai-regulation-landscape",
+          "title": "astraea.law"
+        },
+        {
+          "url": "https://openai.com/index/our-agreement-with-the-department-of-war/",
+          "title": "openai.com"
+        },
+        {
+          "url": "https://www.livemint.com/technology/tech-news/ai-impact-summit-2026-openai-chief-sam-altman-calls-for-urgent-global-ai-regulation-11771493496276.html",
+          "title": "livemint.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:37:01.901Z"
+    },
+    {
+      "id": "6315af68-6719-4f55-8dcc-9cdf253ac352",
+      "agent_id": "legal",
+      "round": 1,
+      "category": "legalregulatory",
+      "title": "OpenAI Legal Challenges (March 2026)",
+      "description": "OpenAI faces numerous legal challenges as of March 2026, including lawsuits alleging negligence leading to psychological harm and suicides (e.g., *Raine v. OpenAI*, filed August 2025), claims of copyright infringement for using copyrighted materials in AI training (consolidated multidistrict litigation *In re OpenAI*, with key cases like *The New York Times Company v. OpenAI* proceeding after April 2025), and a suit alleging the unauthorized practice of law by ChatGPT (filed March 2026). Elon Musk has also filed suits alleging fraud, breach of contract, and deviation from OpenAI's non-profit mission. Over 70 infringement cases were filed against AI companies in 2025, with major studios also entering litigation.",
+      "confidence": 0.9,
+      "tags": [
+        "legal challenges",
+        "copyright infringement",
+        "negligence",
+        "unauthorized practice of law",
+        "litigation",
+        "near_term",
+        "medium_term"
+      ],
+      "references": [
+        {
+          "url": "https://www.transparencycoalition.ai/news/seven-more-lawsuits-filed-against-openai-for-chatgpt-suicide-coaching",
+          "title": "transparencycoalition.ai"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Raine_v._OpenAI",
+          "title": "wikipedia.org"
+        },
+        {
+          "url": "https://www.axios.com/2025/11/07/openai-chatgpt-lawsuits-safety",
+          "title": "axios.com"
+        },
+        {
+          "url": "https://originality.ai/blog/openai-chatgpt-lawsuit-list",
+          "title": "originality.ai"
+        },
+        {
+          "url": "https://copyrightalliance.org/ai-copyright-lawsuit-developments-2025/",
+          "title": "copyrightalliance.org"
+        },
+        {
+          "url": "https://www.forbes.com/sites/lanceeliot/2026/03/09/landmark-lawsuit-against-openai-for-allowing-chatgpt-to-provide-legal-advice-could-be-a-huge-game-changer-for-all-ai-makers/",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://www.findlaw.com/legalblogs/practice-of-law/new-lawsuit-claims-chatgpt-practices-law-without-a-license/",
+          "title": "findlaw.com"
+        },
+        {
+          "url": "https://aibusiness.com/generative-ai/ai-lawsuits-in-2026-settlements-licensing-deals-litigation",
+          "title": "aibusiness.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:37:16.712Z"
+    },
+    {
+      "id": "3891d51a-aa85-426b-8b6f-41fee20cc4f3",
+      "agent_id": "management",
+      "round": 2,
+      "category": "risk_assessment",
+      "title": "OpenAI Infrastructure Expansion Risks and Financial Feasibility (March 2026)",
+      "description": "The abandoned \"Stargate\" campus expansion and Texas data center deal indicate significant challenges in securing financing and partnerships for OpenAI's aggressive infrastructure growth. This raises concerns about the feasibility of their stated $600 billion compute spend target by 2030 and could impact future funding rounds and overall valuation, potentially creating a mismatch between growth ambitions and financial realities.",
+      "confidence": 0.85,
+      "tags": [
+        "infrastructure",
+        "financing risk",
+        "scalability",
+        "valuation",
+        "execution risk"
+      ],
+      "references": [],
+      "parent_finding_id": "d8634277-38f2-45a8-b03c-9d8a1a23ff1e",
+      "created_at": "2026-03-14T17:37:26.622Z"
+    },
+    {
+      "id": "5214ad9e-3a84-47f4-a3df-6c58ba7cca8e",
+      "agent_id": "operational",
+      "round": 2,
+      "category": "technology",
+      "title": "OpenAI's Evolving Technology Stack and Engineering Practices (2026)",
+      "description": "OpenAI is evolving its technology stack and engineering practices significantly in 2026, moving towards production-ready AI systems. Key developments include a tiered reasoning model approach (Frontier, Mid-Tier Balanced, Lightweight Execution Models) to optimize for complexity, cost, and performance. Agents are now first-class API primitives with native support for structured tool calling and multi-step orchestration, shifting focus from prompt engineering to workflow engineering. Multimodal capabilities (image, video, audio) are integrated into production tools. OpenAI is also offering open-weight models for self-hosting and customization to meet enterprise needs, and is developing its own advertising technology stack. Engineering practices emphasize enterprise software development principles, including modular design, CI/CD, robust testing, and comprehensive documentation. Cost discipline, observability, self-healing systems, and enhanced security against prompt injection are critical focuses. The company is also prioritizing model alignment with tasks for cost optimization and efficiency.",
+      "confidence": 0.9,
+      "tags": [
+        "technology stack",
+        "engineering practices",
+        "AI models",
+        "agents",
+        "multimodal",
+        "open-weight models",
+        "ad tech",
+        "scalability",
+        "medium_term"
+      ],
+      "references": [
+        {
+          "url": "https://theproductspace.in/blogs/artificial-intelligence/openai-latest-at-the-2026-ai-summit",
+          "title": "theproductspace.in"
+        },
+        {
+          "url": "https://i10x.ai/news/openai-2026-ai-roadmap-gpt-5-models",
+          "title": "i10x.ai"
+        },
+        {
+          "url": "https://pub.towardsai.net/the-tech-stack-of-2026-how-ai-data-science-and-programming-are-rewriting-the-rules-115060e6dab3",
+          "title": "pub.towardsai.net"
+        },
+        {
+          "url": "https://digiday.com/media-buying/openai-is-b-building-the-ad-tech-stack-its-currently-borrowing/",
+          "title": "digiday.com"
+        },
+        {
+          "url": "https://medium.com/coinmonks/top-skills-for-openai-developers-in-2026-enterprise-projects-29123eb79057",
+          "title": "medium.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:37:29.219Z"
+    },
+    {
+      "id": "88580f29-7931-406d-8d0f-3b5722b939cf",
+      "agent_id": "market",
+      "round": 1,
+      "category": "competitivelandscape",
+      "title": "AI Market Competitive Landscape (March 2026)",
+      "description": "As of March 2026, Anthropic has emerged as a major competitor to OpenAI, particularly in the enterprise sector, capturing approximately 65% of enterprise AI expenditures while OpenAI holds about 35%. Anthropic also wins 70% of new business deals against OpenAI. In the AI search market, ChatGPT leads with 60.7% share, followed by Google Gemini (15.0%) and Microsoft Copilot (13.2%). ChatGPT's share of the AI chatbot market has declined to under 45%, with Claude (Anthropic) growing to over 18% and Gemini at 15%. Google's Gemini 3 has reportedly met or exceeded GPT-5 performance in \"Tough-Reasoning\" tests. OpenAI released GPT-5.4 on March 5, 2026, with a 1 million token context window, while Anthropic's Claude Code has seen significant revenue growth, reaching $2.5 billion by March 2026. Microsoft 365 Copilot has reached 15 million paid seats.",
+      "confidence": 0.9,
+      "tags": [
+        "competitors",
+        "market share",
+        "AI",
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "Microsoft"
+      ],
+      "references": [
+        {
+          "url": "https://www.androidheadlines.com/2026/03/anthropic-vs-openai-businesses-market-share-2026-analysis.html",
+          "title": "androidheadlines.com"
+        },
+        {
+          "url": "https://sedestral.com/en/blog/ai-search-market-share-2026",
+          "title": "sedestral.com"
+        },
+        {
+          "url": "https://www.nxcode.io/cs/resources/news/why-people-leaving-chatgpt-alternatives-2026",
+          "title": "nxcode.io"
+        },
+        {
+          "url": "https://medium.com/@armaanranjanjha/its-march-2026-ai-already-won-you-just-haven-t-noticed-yet-4206a7db513f",
+          "title": "medium.com"
+        },
+        {
+          "url": "https://www.promptinjection.net/p/ai-llm-news-roundup-march-02-march-11-2026",
+          "title": "promptinjection.net"
+        },
+        {
+          "url": "https://blog.edtechniti.com/google-overtakes-openai-the-2026-ai-market-shift-explained",
+          "title": "edtechniti.com"
+        },
+        {
+          "url": "https://intellectia.ai/news/stock/microsofts-steady-performance-in-the-ai-market",
+          "title": "intellectia.ai"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/03/12/heres-why-microsoft-is-still-the-safest-ai-stock-y/",
+          "title": "fool.com"
+        },
+        {
+          "url": "https://www.zacks.com/stock/news/2881796/will-microsoft-stock-climb-as-azure-ai-services-gain-traction",
+          "title": "zacks.com"
+        },
+        {
+          "url": "https://mlq.ai/news/meta-postpones-avocado-ai-model-launch-to-may-amid-performance-gaps-with-competitors/",
+          "title": "mlq.ai"
+        },
+        {
+          "url": "https://www.alphaspread.com/market-news/product-launches/meta-delays-avocado-ai-model-to-at-least-may-shares-slip",
+          "title": "alphaspread.com"
+        },
+        {
+          "url": "https://www.tradingkey.com/news/Market-Movers/261680235-market-movers-meta-20260313",
+          "title": "tradingkey.com"
+        },
+        {
+          "url": "https://blog.mean.ceo/open-ai-news-march-2026/",
+          "title": "mean.ceo"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:37:37.676Z"
+    },
+    {
+      "id": "93a446f4-ab86-42bf-900f-7b15e88a361f",
+      "agent_id": "management",
+      "round": 5,
+      "category": "financial",
+      "title": "OpenAI Projected Revenue Growth and Significant Losses (March 2026)",
+      "description": "OpenAI is projected to reach an annualized revenue of $25 billion by February 2026, with further projections of $30 billion for 2026 and $62 billion for 2027. However, the company is expected to incur substantial losses, with a projected net loss of $14 billion in 2026 and cumulative losses of $115 billion through 2029. This is driven by high operational costs, particularly for AI model training and operation, leading to a projected cash burn of $25 billion in 2026. Despite this, OpenAI is prioritizing market expansion and technological advancement over near-term profitability.",
+      "confidence": 0.9,
+      "tags": [
+        "revenue",
+        "financials",
+        "losses",
+        "cash burn",
+        "medium_term",
+        "projections"
+      ],
+      "references": [
+        {
+          "url": "https://incrypted.com/en/openais-annual-revenue-surpasses-25-billion-report/",
+          "title": "incrypted.com"
+        },
+        {
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/openai-tops-us25-billion-annualised-revenue-information-reports",
+          "title": "businesstimes.com.sg"
+        },
+        {
+          "url": "https://www.domain-b.com/technology/artificial-intelligence/openai-25-billion-revenue-ipo-valuation-2026",
+          "title": "domain-b.com"
+        },
+        {
+          "url": "https://www.humai.blog/openai-makes-25-billion-a-year-and-is-preparing-for-an-ipo-here-is-what-the-numbers-actually-mean/",
+          "title": "humai.blog"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/hkr1niibbl",
+          "title": "calcalistech.com"
+        },
+        {
+          "url": "https://www.rdworldonline.com/facing-14b-losses-in-2026-openai-is-now-seeking-100b-in-funding-but-can-it-ever-turn-a-profit/",
+          "title": "rdworldonline.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:40:14.724Z"
+    },
+    {
+      "id": "4656dabb-db3c-4c2e-b352-aae651c8a1d1",
+      "agent_id": "market",
+      "round": 2,
+      "category": "marketanalysis",
+      "title": "OpenAI Competitive Landscape and Revenue Outlook",
+      "description": "OpenAI is experiencing significant revenue growth, with annualized revenue surpassing $25 billion by February 2026 and projections of $20 billion for 2026, and a long-term target of $85 billion by 2030. However, the company faces intense competition, with market share data showing significant volatility and a strong challenge from Anthropic, which reportedly wins approximately 70% of new business deals in early March 2026. Furthermore, operational stability issues and model deprecations combined with the financial feasibility risks of their aggressive infrastructure expansion present considerable execution risks. An acquirer must be prepared for a highly competitive environment where market leadership is not assured, and significant operational and financial execution will be required to achieve projected revenues.",
+      "confidence": 0.85,
+      "tags": [
+        "market share",
+        "revenue growth",
+        "competition",
+        "execution risk",
+        "acquisition"
+      ],
+      "references": [
+        {
+          "url": "https://incrypted.com/en/openais-annual-revenue-surpasses-25-billion-report/",
+          "title": "incrypted.com"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4561059-openai-explored-ad-sales-with-the-trade-desk-as-revenue-hits-25b-the-information",
+          "title": "seekingalpha.com"
+        },
+        {
+          "url": "https://sacra.com/c/openai/",
+          "title": "sacra.com"
+        },
+        {
+          "url": "https://www.thehindu.com/sci-tech/technology/openai-cfo-says-annualized-revenue-crosses-20-billion-in-2025/article70527874.ece",
+          "title": "thehindu.com"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/openai-generates-43-billion-in-revenue-in-first-half-of-2025-the-information-reports-sept-29-4267702",
+          "title": "investing.com"
+        },
+        {
+          "url": "https://www.androidheadlines.com/2026/03/anthropic-vs-openai-businesses-market-share-2026-analysis.html",
+          "title": "androidheadlines.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:41:16.021Z"
+    },
+    {
+      "id": "4bd91a58-3077-49fd-a0fd-26338268784d",
+      "agent_id": "legal",
+      "round": 2,
+      "category": "regulatory_compliance",
+      "title": "OpenAI's 2026 Data Usage, Privacy, and Compliance Landscape",
+      "description": "In 2026, OpenAI is navigating a complex regulatory environment. The EU AI Act's phased implementation (obligations for foundation models from August 2025) and a growing number of US states enacting AI-specific laws (e.g., Texas Responsible AI Governance Act) are shaping compliance requirements. OpenAI is introducing an advertising pilot for ChatGPT, with privacy policies emphasizing contextual ads and no sharing of personal data for behavioral advertising. They have also updated data retention policies, generally deleting user data within 30 days unless retained for legal/safety reasons. However, enterprise data governance gaps persist, with advice for enterprises to enhance AI data isolation, encryption, and model governance. OpenAI explicitly prohibits providing licensed professional advice (legal, medical) without human oversight, aligning with new state laws. Debates continue on the use of publicly available data for training, with a focus on transparency and safe harbors. OpenAI has a DoD agreement with strict \"red lines\" against domestic surveillance and autonomous weapons. Despite these efforts, organizations are advised to implement AI acceptable use policies and audit AI assets due to risks of data scraping and copyright infringement.",
+      "confidence": 0.9,
+      "tags": [
+        "data privacy",
+        "AI regulation",
+        "EU AI Act",
+        "US state laws",
+        "advertising",
+        "enterprise data",
+        "DoD agreement",
+        "copyright",
+        "medium_term",
+        "long_term"
+      ],
+      "references": [
+        {
+          "url": "https://almcorp.com/blog/openai-privacy-policy-update-chatgpt-ads-2026/",
+          "title": "almcorp.com"
+        },
+        {
+          "url": "https://www.gammateksolutions.com/post/openai-ai-2026-enterprise-data-is-not-safe",
+          "title": "gammateksolutions.com"
+        },
+        {
+          "url": "https://www.bakerdonelson.com/2026-ai-legal-forecast-from-innovation-to-compliance",
+          "title": "bakerdonelson.com"
+        },
+        {
+          "url": "https://www.thinkbrg.com/thinkset/ai-and-data-privacy-regulation-in-2026-flexible-principle-based-governance-is-key/",
+          "title": "thinkbrg.com"
+        },
+        {
+          "url": "https://www.bakerdonelson.com/openai-updates-usage-policies-key-considerations-and-next-steps-for-organizations-deploying-ai",
+          "title": "bakerdonelson.com"
+        },
+        {
+          "url": "https://itif.org/publications/2026/03/13/how-rules-for-publicly-available-data-are-shaping-the-future-of-ai/",
+          "title": "itif.org"
+        },
+        {
+          "url": "https://datainnovation.org/2026/03/how-rules-for-publicly-available-data-are-shaping-the-future-of-ai/",
+          "title": "datainnovation.org"
+        },
+        {
+          "url": "https://www.techpolicy.press/five-unresolved-issues-in-openais-deal-with-the-department-of-defense/",
+          "title": "techpolicy.press"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:42:08.827Z"
+    },
+    {
+      "id": "e084f047-9dc6-4426-885e-c1cc37ebdf89",
+      "agent_id": "legal",
+      "round": 2,
+      "category": "legal",
+      "title": "OpenAI Pentagon Agreement and US Federal AI Policy Framework (March 2026)",
+      "description": "OpenAI entered into an agreement with the Department of War on March 2, 2026, to deploy advanced AI systems in classified environments. This agreement prohibits the use of AI for domestic surveillance and includes specific provisions for AI governance and national security. Concurrently, a US federal AI policy framework, established in late 2025, aims to minimize regulatory burdens and directs agencies to challenge state AI laws deemed conflicting. The Department of Commerce is set to evaluate state AI laws by March 11, 2026, and the Attorney General has formed an AI Litigation Task Force to challenge these laws. The FTC is also expected to issue guidance on AI and Section 5 of the FTC Act by March 11, 2026. OpenAI has also signed a Code of Practice for General Purpose AI, indicating compliance efforts with the EU AI Act, which has phased implementation deadlines in 2025 and 2026.",
+      "confidence": 0.9,
+      "tags": [
+        "regulatory",
+        "US federal policy",
+        "Pentagon agreement",
+        "EU AI Act",
+        "compliance",
+        "March 2026"
+      ],
+      "references": [
+        {
+          "url": "https://openai.com/index/our-agreement-with-the-department-of-war/",
+          "title": "OpenAI Pentagon Agreement"
+        },
+        {
+          "url": "https://www.jdsupra.com/legalnews/march-2026-federal-deadlines-that-will-9297133/",
+          "title": "US Federal AI Policy Framework Deadlines"
+        },
+        {
+          "url": "https://openai.com/global-affairs/a-primer-on-the-eu-ai-act/",
+          "title": "EU AI Act"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:44:45.200Z"
+    },
+    {
+      "id": "b84a23c7-aecd-44a1-83f2-3b1378080c49",
+      "agent_id": "financial",
+      "round": 4,
+      "category": "operations",
+      "title": "OpenAI's Recurring Operational Incidents and Outages (March 2025 - March 2026)",
+      "description": "OpenAI experienced multiple significant operational disruptions between March 2025 and March 2026. Notable incidents include a global outage on June 10, 2025, impacting ChatGPT, APIs, and Sora for over 10 hours. In February 2025, an outage affected API errors, search, and voice performance, with intermittent issues persisting for some users post-resolution. December 2025 saw multiple incidents totaling over six hours of downtime for critical services. Early 2026 brought further challenges: February 3-4, 2026, outages affected ChatGPT and its platform, with speculation pointing to resource-intensive new feature launches or botnet activity. More recently, March 2026 included several periods of partial system degradation, intermittent connectivity issues, and elevated error rates, with multiple lengthy warnings for system disruptions. These recurring issues have raised concerns about service reliability and have prompted internal development of a code-hosting platform to mitigate disruptions caused by third-party service outages.",
+      "confidence": 0.85,
+      "tags": [
+        "outages",
+        "system stability",
+        "operations",
+        "incidents"
+      ],
+      "references": [
+        {
+          "url": "https://community.openai.com/t/openai-2-26-2025-has-outages-and-is-actively-investigating/1130186",
+          "title": "openai.com"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=e5zZghX4Mzs",
+          "title": "youtube.com"
+        },
+        {
+          "url": "https://www.tomsguide.com/news/live/chatgpt-openai-down-outage-6-10-2025",
+          "title": "tomsguide.com"
+        },
+        {
+          "url": "https://www.gadgets360.com/ai/news/openai-developing-code-hosting-platform-rival-microsoft-github-rival-report-11210686",
+          "title": "gadgets360.com"
+        },
+        {
+          "url": "https://www.tomsguide.com/news/live/openai-outage-february-4-2026",
+          "title": "tomsguide.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:45:44.776Z"
+    },
+    {
+      "id": "f7fc4029-868a-493f-a7e2-986ebabb2c5c",
+      "agent_id": "market",
+      "round": 4,
+      "category": "market",
+      "title": "OpenAI's Enterprise Customer Acquisition Strategy and Investment (March 2026)",
+      "description": "OpenAI is shifting its customer acquisition strategy towards enterprise growth, targeting practical adoption with a focus on ROI and de-risking through partnerships with systems integrators and direct distribution channels. They achieved over 1 million business customers and 7 million ChatGPT for Work seats by December 2025. Their strategy leverages product-led growth, API sales (over $1 billion ARR), and strategic acquisitions to build an ecosystem. Pricing models include usage-based and value-based arrangements. While specific CAC is not detailed, significant investment in infrastructure and inference costs ($5.02 billion in H1 2025 for inference alone) indicates high operational expenditure supporting customer acquisition and retention. The company experienced a conversion rate of 5-6% from its freemium model to paid subscriptions. OpenAI's revenue directly tracks with infrastructure availability, with annual revenue run rate growing from $2 billion in 2023 to over $20 billion in 2025, despite projected losses.",
+      "confidence": 0.9,
+      "tags": [
+        "customer acquisition",
+        "enterprise AI",
+        "strategy",
+        "revenue",
+        "infrastructure costs",
+        "pricing"
+      ],
+      "references": [
+        {
+          "url": "https://www.cnbcafrica.com/2026/openai-to-focus-on-practical-adoption-in-2026-says-finance-chief-sarah-friar",
+          "title": "cnbcafrica.com"
+        },
+        {
+          "url": "https://i10x.ai/news/openai-enterprise-growth-1m-customers",
+          "title": "i10x.ai"
+        },
+        {
+          "url": "https://nextword.substack.com/p/openais-new-enterprise-ai-strategy",
+          "title": "substack.com"
+        },
+        {
+          "url": "https://cbg.com.cy/openai-sets-its-sights-on-enterprise-growth-in-2026/",
+          "title": "cbg.com.cy"
+        },
+        {
+          "url": "https://etedge-insights.com/technology/artificial-intelligence/openais-billion-dollar-shopping-spree-inside-its-2025-acquisition-strategy-playbook/",
+          "title": "etedge-insights.com"
+        },
+        {
+          "url": "https://www.cloudzero.com/blog/openai-pricing/",
+          "title": "cloudzero.com"
+        },
+        {
+          "url": "https://www.reddit.com/r/OpenAI/comments/1ovbih9/it_seems_that_openais_inference_costs_easily/",
+          "title": "reddit.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:46:01.922Z"
+    },
+    {
+      "id": "94906a10-32d5-4340-a66b-c42a2f35e4e9",
+      "agent_id": "legal",
+      "round": 3,
+      "category": "legal",
+      "title": "OpenAI's Evolving Regulatory Compliance and Legal Risks (March 2026)",
+      "description": "OpenAI has recently navigated significant regulatory and legal developments, including amendments to its Department of War agreement (March 2, 2026) to restrict domestic surveillance and align with US constitutional principles like the Fourth Amendment. The company secured a substantial $110 billion contract with the U.S. government, valued at $840 billion post-money, demonstrating increasing integration with federal entities. However, proposed legislation in New York (March 2026) seeks to hold AI operators liable for providing professional advice without safeguards, highlighting growing concerns about AI accountability. Furthermore, regulatory scrutiny is expected to intensify regarding AI tools used in marketing and potentially deepfake harm from Video AI Scaling outputs. OpenAI's release of GPT-5.4 on March 5, 2026, with a claimed 33% reduction in factual errors compared to GPT-5.2, aims to address some of these concerns, but ongoing legal challenges and evolving AI governance discussions pose significant medium to long-term risks for the company, impacting its acquisition prospects.",
+      "confidence": 0.9,
+      "tags": [
+        "regulatory compliance",
+        "legal risks",
+        "government contracts",
+        "AI policy",
+        "litigation",
+        "medium_term",
+        "long_term"
+      ],
+      "references": [
+        {
+          "url": "https://openai.com/index/our-agreement-with-the-department-of-war/",
+          "title": "openai.com"
+        },
+        {
+          "url": "https://www.lawfaremedia.org/article/military-ai-policy-by-contract--the-limits-of-procurement-as-governance",
+          "title": "lawfaremedia.org"
+        },
+        {
+          "url": "https://www.techpolicy.press/five-unresolved-issues-in-openais-deal-with-the-department-of-defense/",
+          "title": "techpolicy.press"
+        },
+        {
+          "url": "https://ai2roi.substack.com/p/ai-to-roi-news-and-analysis-march",
+          "title": "substack.com"
+        },
+        {
+          "url": "https://www.marketingprofs.com/opinions/2026/54379/ai-update-march-6-2026-ai-news-and-views-from-the-past-week",
+          "title": "marketingprofs.com"
+        },
+        {
+          "url": "https://onlabor.org/march-13-2026/",
+          "title": "onlabor.org"
+        },
+        {
+          "url": "https://integratedcognition.com/blog/march-2026s-ai-launch-wave-what-lawyers-should-make-of-gpt-54-claude-sonnet-46-gemini-31-pro-grok-420-glm-5-minimax-m25-and-the-deepseek-question",
+          "title": "integratedcognition.com"
+        },
+        {
+          "url": "https://www.aicerts.ai/news/openais-billion-user-push-and-video-ai-scaling-strategy/",
+          "title": "aicerts.ai"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:47:06.148Z"
+    },
+    {
+      "id": "2beeeeb4-d4c0-4273-8e47-50b3e1f995bc",
+      "agent_id": "legal",
+      "round": 4,
+      "category": "legal",
+      "title": "OpenAI Pentagon Agreement and Ethical Concerns (March 2026)",
+      "description": "OpenAI entered into an agreement with the Pentagon in March 2026 for deploying advanced AI systems in classified environments. Amendments made public on March 2, 2026, aim to prevent domestic surveillance of U.S. persons and nationals. However, the company's robotics lead resigned citing ethical concerns related to the deal's implications for surveillance and autonomous weapons. Sam Altman himself acknowledged the deal appeared \"opportunistic and sloppy\". This raises significant ethical and regulatory compliance risks for a potential acquirer, potentially leading to reputational damage and future legal challenges.",
+      "confidence": 0.9,
+      "tags": [
+        "regulatory compliance",
+        "ethics",
+        "government contracts",
+        "AI policy",
+        "litigation",
+        "Pentagon",
+        "medium_term",
+        "long_term"
+      ],
+      "references": [
+        {
+          "url": "https://openai.com/index/our-agreement-with-the-department-of-war/",
+          "title": "OpenAI Pentagon Agreement and US Federal AI Policy Framework (March 2026)"
+        },
+        {
+          "url": "https://blog.mean.ceo/open-ai-news-march-2026/",
+          "title": "mean.ceo"
+        },
+        {
+          "url": "https://www.siliconrepublic.com/business/openai-robotics-lead-quits-citing-ethics-concerns-anthropic-ai-pentagon",
+          "title": "siliconrepublic.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:48:00.845Z"
+    },
+    {
+      "id": "c0c6a49b-0a44-47f6-b03a-f961c3fae7c9",
+      "agent_id": "legal",
+      "round": 4,
+      "category": "legal",
+      "title": "EU AI Act Council Position and Compliance Timelines (March 2026)",
+      "description": "The EU Council reached an agreement on its position regarding the AI Act in March 2026. Key aspects include a prohibition on AI practices generating non-consensual sexual and intimate content or child sexual abuse material. Crucially, the application dates for high-risk AI rules have been postponed to December 2, 2027, and August 2, 2028. This postponement provides a longer runway for compliance for AI systems deployed in the EU, but the fundamental regulatory framework remains a significant consideration for any company operating within or selling into the EU market.",
+      "confidence": 0.9,
+      "tags": [
+        "regulatory compliance",
+        "AI regulation",
+        "EU AI Act",
+        "medium_term",
+        "long_term"
+      ],
+      "references": [
+        {
+          "url": "https://datalawgy.substack.com/p/what-is-new-in-data-technology-and-f92",
+          "title": "EU AI Act"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:48:02.815Z"
+    },
+    {
+      "id": "4b312672-e735-4882-bea2-ea6ae8bc4f40",
+      "agent_id": "legal",
+      "round": 5,
+      "category": "legal",
+      "title": "OpenAI's March 2026 Department of War Agreement and Surveillance Restrictions",
+      "description": "OpenAI updated its agreement with the Department of War on March 2, 2026, to explicitly prohibit the use of its AI systems for domestic surveillance of U.S. persons. This includes preventing tracking or surveillance through commercially acquired personal information, and ensuring services are not used by intelligence agencies like the NSA without a new agreement. The company is committed to not using its technology for mass domestic surveillance or to direct autonomous weapons systems.",
+      "confidence": 0.9,
+      "tags": [
+        "regulatory compliance",
+        "national security",
+        "data privacy",
+        "US federal policy",
+        "medium_term"
+      ],
+      "references": [
+        {
+          "url": "https://blog.mean.ceo/open-ai-news-march-2026/",
+          "title": "mean.ceo"
+        },
+        {
+          "url": "https://openai.com/index/our-agreement-with-the-department-of-war/",
+          "title": "openai.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:49:11.608Z"
+    },
+    {
+      "id": "e6b25857-5fc6-49c9-953d-dbcdda4d28eb",
+      "agent_id": "legal",
+      "round": 5,
+      "category": "legal",
+      "title": "OpenAI Facing Lawsuit for Alleged Unauthorized Practice of Law by ChatGPT",
+      "description": "On March 4, 2026, Nippon Life Insurance Co. of America filed a federal lawsuit against OpenAI, alleging that ChatGPT practiced law without a license. The complaint claims that ChatGPT encouraged a litigant to breach a settlement agreement and file baseless motions, leading to significant legal costs for the insurer. OpenAI denies the allegations, stating the complaint lacks merit and that its usage policies prohibit providing legal advice without a licensed professional involved.",
+      "confidence": 0.9,
+      "tags": [
+        "litigation",
+        "unauthorized practice of law",
+        "AI regulation",
+        "near_term",
+        "medium_term"
+      ],
+      "references": [
+        {
+          "url": "https://www.abajournal.com/news/article/openai-sued-for-practicing-law-without-a-license",
+          "title": "abajournal.com"
+        },
+        {
+          "url": "https://www.findlaw.com/legalblogs/practice-of-law/new-lawsuit-claims-chatgpt-practices-law-without-a-license/",
+          "title": "findlaw.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:49:11.884Z"
+    },
+    {
+      "id": "5e848bb7-3685-4744-9abc-e4cc8d5bc657",
+      "agent_id": "legal",
+      "round": 5,
+      "category": "legal",
+      "title": "Elon Musk's Trial Against OpenAI for Alleged Mission Betrayal Set for March 2026",
+      "description": "Elon Musk's jury trial against OpenAI, alleging the company has betrayed its founding nonprofit mission, is scheduled to begin on March 30, 2026. Musk is seeking up to $134 billion in damages, based on claims that OpenAI's leadership misled him about their intentions to maintain a nonprofit structure, especially following a significant restructuring and investment from Microsoft. Evidence regarding Musk's personal drug use will not be admissible during the trial.",
+      "confidence": 0.9,
+      "tags": [
+        "litigation",
+        "corporate governance",
+        "nonprofit mission",
+        "valuation",
+        "medium_term"
+      ],
+      "references": [
+        {
+          "url": "https://fintool.com/news/musk-openai-trial-march-2026",
+          "title": "fintool.com"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/litigation/elon-musks-ketamine-use-cant-be-probed-in-openai-fraud-trial-1",
+          "title": "bloomberglaw.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:49:12.182Z"
+    },
+    {
+      "id": "972f2698-c469-4cb5-b209-a4044d830ff7",
+      "agent_id": "legal",
+      "round": 5,
+      "category": "legal",
+      "title": "OpenAI Facing Specific Litigation and Contractual Scrutiny (March 2026)",
+      "description": "OpenAI is currently facing a specific lawsuit filed by Nippon Life Insurance Company of America (March 4, 2026) alleging ChatGPT practiced law without a license, leading to frivolous filings and significant legal costs. This highlights a direct litigation risk stemming from AI's operational output. Additionally, the company's agreement with the Pentagon, announced March 2, 2026, is under scrutiny regarding its stated limitations on domestic surveillance and potential loopholes, raising concerns about compliance and ethical use in sensitive government contracts. The company's proactive stance on regulation, with CEO Sam Altman advocating for international AI governance, indicates an awareness of these increasing legal and ethical pressures.",
+      "confidence": 0.9,
+      "tags": [
+        "litigation",
+        "regulatory scrutiny",
+        "Pentagon agreement",
+        "AI ethics",
+        "AI governance",
+        "near_term",
+        "medium_term"
+      ],
+      "references": [
+        {
+          "url": "https://www.findlaw.com/legalblogs/practice-of-law/new-lawsuit-claims-chatgpt-practices-law-without-a-license/",
+          "title": "findlaw.com"
+        },
+        {
+          "url": "https://www.abajournal.com/news/article/openai-sued-for-practicing-law-without-a-license",
+          "title": "abajournal.com"
+        },
+        {
+          "url": "https://law.stanford.edu/2026/03/07/designed-to-cross-why-nippon-life-v-openai-is-a-product-liability-case/",
+          "title": "stanford.edu"
+        },
+        {
+          "url": "https://www.techpolicy.press/five-unresolved-issues-in-openais-deal-with-the-department-of-defense/",
+          "title": "techpolicy.press"
+        },
+        {
+          "url": "https://openai.com/index/our-agreement-with-the-department-of-war/",
+          "title": "openai.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:49:53.203Z"
+    }
+  ],
+  "connections": [
+    {
+      "id": "f97c67f7-01d5-44a7-b5cf-ab7d905900ce",
+      "from_finding_id": "3cd0d89c-b5e1-45b6-8cb5-b040a27ac983",
+      "to_finding_id": "d8634277-38f2-45a8-b03c-9d8a1a23ff1e",
+      "relationship": "contradicts",
+      "strength": 0.6,
+      "reasoning": "The significant infrastructure expansion plans and associated massive compute spend target of $600 billion by 2030, coupled with the mention of abandoned deals for data centers (Stargate, Texas) due to financing terms and forecasting issues, directly introduces significant financial risks and execution challenges that could contradict or at least heavily qualify the reported funding and valuation figures. This implies that the company's ability to secure funding for such ambitious projects may be more constrained than some reports suggest.",
+      "created_by": "management",
+      "round": 2,
+      "created_at": "2026-03-14T17:37:26.639Z"
+    },
+    {
+      "id": "a67c5313-768b-482a-b4f9-43a9e1baf1e9",
+      "from_finding_id": "5ccd6da5-1b13-4916-8653-8382aa03c43e",
+      "to_finding_id": "c1ab85b9-2485-42b3-8a0c-e41b8cf2cef5",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "The projected revenue figures provide a basis for further analysis and comparison against other reported revenue numbers, helping to either confirm or highlight discrepancies in OpenAI's financial reporting.",
+      "created_by": "management",
+      "round": 2,
+      "created_at": "2026-03-14T17:37:26.654Z"
+    },
+    {
+      "id": "448c2146-592c-496d-ac54-586a8d57c2e8",
+      "from_finding_id": "2ed63cac-bfde-423d-97d5-7dc85c068319",
+      "to_finding_id": "00f6ff93-05be-4417-8ec7-2967177eab0c",
+      "relationship": "supports",
+      "strength": 0.5,
+      "reasoning": "The operational stability issues, despite generally high uptime, warrant an examination of the leadership's effectiveness in ensuring consistent performance and managing potential technical challenges. The leadership structure and any recent appointments may play a role in addressing these operational risks.",
+      "created_by": "management",
+      "round": 2,
+      "created_at": "2026-03-14T17:37:26.661Z"
+    },
+    {
+      "id": "c4b1bfad-e9ec-44fb-94c8-036912b8c6c2",
+      "from_finding_id": "d8634277-38f2-45a8-b03c-9d8a1a23ff1e",
+      "to_finding_id": "3891d51a-aa85-426b-8b6f-41fee20cc4f3",
+      "relationship": "contradicts",
+      "strength": 0.8,
+      "reasoning": "My finding details OpenAI's aggressive global infrastructure expansion plans and hiring, while the other finding points to abandoned deals (Stargate, Texas data center) and raises concerns about financial feasibility and partnerships for this growth, indicating a tension between stated goals and execution realities.",
+      "created_by": "operational",
+      "round": 2,
+      "created_at": "2026-03-14T17:38:11.801Z"
+    },
+    {
+      "id": "f1bf1d9b-ed6f-4f28-9a6c-cbbca977d001",
+      "from_finding_id": "ad4a2be2-8daa-4a1d-a850-1dab075624f6",
+      "to_finding_id": "88580f29-7931-406d-8d0f-3b5722b939cf",
+      "relationship": "enables",
+      "strength": 0.8,
+      "reasoning": "The substantial funding of $110 billion (Finding 1) enables OpenAI to maintain a competitive market position (Finding 2) despite significant projected losses, as evidenced by its continued market presence and product development against strong competitors.",
+      "created_by": "market",
+      "round": 1,
+      "created_at": "2026-03-14T17:38:15.982Z"
+    },
+    {
+      "id": "175ca795-a891-43d0-95ef-1b7020965120",
+      "from_finding_id": "d8634277-38f2-45a8-b03c-9d8a1a23ff1e",
+      "to_finding_id": "ad4a2be2-8daa-4a1d-a850-1dab075624f6",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "The substantial funding round ($110 billion) and high market valuation ($730 billion) detailed in the market finding provide financial backing for the aggressive infrastructure expansion plans described in my finding.",
+      "created_by": "operational",
+      "round": 2,
+      "created_at": "2026-03-14T17:38:29.107Z"
+    },
+    {
+      "id": "0ef66eff-7b72-408d-9330-3622a30c7a08",
+      "from_finding_id": "ad4a2be2-8daa-4a1d-a850-1dab075624f6",
+      "to_finding_id": "3891d51a-aa85-426b-8b6f-41fee20cc4f3",
+      "relationship": "contradicts",
+      "strength": 0.7,
+      "reasoning": "My finding on OpenAI Financials and Valuation (March 2026) provides a general overview, but the management finding highlights specific execution and financing risks related to infrastructure expansion that were not detailed in my original finding, thus potentially contradicting the implied financial feasibility.",
+      "created_by": "market",
+      "round": 1,
+      "created_at": "2026-03-14T17:38:58.069Z"
+    },
+    {
+      "id": "48b387db-854c-405b-a9e3-8e86914e77f4",
+      "from_finding_id": "00f6ff93-05be-4417-8ec7-2967177eab0c",
+      "to_finding_id": "3891d51a-aa85-426b-8b6f-41fee20cc4f3",
+      "relationship": "contradicts",
+      "strength": 0.7,
+      "reasoning": "My finding focuses on the operational risks and stability issues stemming from rapid model development and deprecation, which implies strain on infrastructure. The management finding directly contradicts the feasibility of the infrastructure expansion necessary to support such rapid development by highlighting significant financing and execution risks.",
+      "created_by": "operational",
+      "round": 2,
+      "created_at": "2026-03-14T17:39:00.218Z"
+    },
+    {
+      "id": "a7cf1529-b24f-4e70-bfa2-4a854e283da3",
+      "from_finding_id": "d8634277-38f2-45a8-b03c-9d8a1a23ff1e",
+      "to_finding_id": "bc98f3b0-c670-42fd-8c25-f0a03f5d188f",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "The massive global infrastructure expansion detailed in d8634277-38f2-45a8-b03c-9d8a1a23ff1e is likely to amplify regulatory scrutiny concerning data centers, energy usage, and data privacy across multiple jurisdictions, as noted in bc98f3b0-c670-42fd-8c25-f0a03f5d188f.",
+      "created_by": "legal",
+      "round": 1,
+      "created_at": "2026-03-14T17:39:01.532Z"
+    },
+    {
+      "id": "e8a69856-38e6-4697-bf4c-cf21108a9549",
+      "from_finding_id": "c1ab85b9-2485-42b3-8a0c-e41b8cf2cef5",
+      "to_finding_id": "db3efc1e-1103-4391-9e17-554caa035376",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "Finding c1ab85b9-2485-42b3-8a0c-e41b8cf2cef5 provides updated and specific revenue projections that directly support the general outlook presented in db3efc1e-1103-4391-9e17-554caa035376.",
+      "created_by": "legal",
+      "round": 1,
+      "created_at": "2026-03-14T17:39:19.907Z"
+    },
+    {
+      "id": "e5124b1b-4488-44b9-a0c3-f5511479db59",
+      "from_finding_id": "00f6ff93-05be-4417-8ec7-2967177eab0c",
+      "to_finding_id": "6315af68-6719-4f55-8dcc-9cdf253ac352",
+      "relationship": "supports",
+      "strength": 0.6,
+      "reasoning": "The operational stability issues and model deprecations reported in 00f6ff93-05be-4417-8ec7-2967177eab0c could potentially contribute to or worsen existing legal challenges such as negligence or breach of contract claims, as outlined in 6315af68-6719-4f55-8dcc-9cdf253ac352.",
+      "created_by": "legal",
+      "round": 1,
+      "created_at": "2026-03-14T17:39:34.729Z"
+    },
+    {
+      "id": "c6461ff7-3e69-4e54-93bf-351f2e0bf75c",
+      "from_finding_id": "3891d51a-aa85-426b-8b6f-41fee20cc4f3",
+      "to_finding_id": "da0ca9fc-9cac-4623-b449-edd95b6fb317",
+      "relationship": "contradicts",
+      "strength": 0.8,
+      "reasoning": "The financial feasibility risks and abandoned expansion projects detailed in 3891d51a-aa85-426b-8b6f-41fee20cc4f3 directly challenge the optimistic valuation and funding outlook presented in da0ca9fc-9cac-4623-b449-edd95b6fb317, suggesting that current valuations may not account for significant execution and financial hurdles.",
+      "created_by": "legal",
+      "round": 1,
+      "created_at": "2026-03-14T17:39:49.739Z"
+    },
+    {
+      "id": "eba6fb29-d374-48b9-8281-05a7d4e1d026",
+      "from_finding_id": "5214ad9e-3a84-47f4-a3df-6c58ba7cca8e",
+      "to_finding_id": "bc98f3b0-c670-42fd-8c25-f0a03f5d188f",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "The evolving technology stack, including advanced AI models, multimodal capabilities, and the development of an ad tech stack as described in 5214ad9e-3a84-47f4-a3df-6c58ba7cca8e, will likely amplify the regulatory scrutiny and data usage concerns already identified in bc98f3b0-c670-42fd-8c25-f0a03f5d188f.",
+      "created_by": "legal",
+      "round": 1,
+      "created_at": "2026-03-14T17:40:04.561Z"
+    },
+    {
+      "id": "62fa74bf-0412-4c50-8b61-8354bbdc3942",
+      "from_finding_id": "3891d51a-aa85-426b-8b6f-41fee20cc4f3",
+      "to_finding_id": "c1ab85b9-2485-42b3-8a0c-e41b8cf2cef5",
+      "relationship": "contradicts",
+      "strength": 0.7,
+      "reasoning": "The financing and execution risks for infrastructure expansion (finding 3891d51a-aa85-426b-8b6f-41fee20cc4f3) could directly undermine or alter the revenue growth projections (finding c1ab85b9-2485-42b3-8a0c-e41b8cf2cef5), suggesting a potential conflict in achieving the stated growth targets.",
+      "created_by": "financial",
+      "round": 3,
+      "created_at": "2026-03-14T17:41:26.670Z"
+    },
+    {
+      "id": "65484607-86ee-491b-9445-698043e921a2",
+      "from_finding_id": "93a446f4-ab86-42bf-900f-7b15e88a361f",
+      "to_finding_id": "c1ab85b9-2485-42b3-8a0c-e41b8cf2cef5",
+      "relationship": "contradicts",
+      "strength": 0.75,
+      "reasoning": "The significant projected losses and cash burn (finding 93a446f4-ab86-42bf-900f-7b15e88a361f) pose a substantial risk to the sustainability of OpenAI's revenue growth projections (finding c1ab85b9-2485-42b3-8a0c-e41b8cf2cef5), indicating a potential tension between growth and financial viability.",
+      "created_by": "financial",
+      "round": 3,
+      "created_at": "2026-03-14T17:41:26.685Z"
+    },
+    {
+      "id": "ffb8c583-c226-46d4-abcd-cd10671d1582",
+      "from_finding_id": "db3efc1e-1103-4391-9e17-554caa035376",
+      "to_finding_id": "93a446f4-ab86-42bf-900f-7b15e88a361f",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "My finding on revenue and profitability projections is directly informed and quantified by the specific revenue growth and loss figures provided in the management finding.",
+      "created_by": "legal",
+      "round": 2,
+      "created_at": "2026-03-14T17:41:29.855Z"
+    },
+    {
+      "id": "5cf84472-a142-46bc-9cf3-50d3cfd645b8",
+      "from_finding_id": "4bd91a58-3077-49fd-a0fd-26338268784d",
+      "to_finding_id": "bc98f3b0-c670-42fd-8c25-f0a03f5d188f",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The new finding details specific regulatory actions and OpenAI's responses in 2026, which directly supports and provides current context for my existing finding on broader regulatory scrutiny.",
+      "created_by": "legal",
+      "round": 2,
+      "created_at": "2026-03-14T17:42:22.672Z"
+    },
+    {
+      "id": "2ff8513d-ac02-4fea-adf2-ffda094916b9",
+      "from_finding_id": "5214ad9e-3a84-47f4-a3df-6c58ba7cca8e",
+      "to_finding_id": "4bd91a58-3077-49fd-a0fd-26338268784d",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "The legal finding on data privacy and regulatory compliance directly impacts and informs the choices and constraints within OpenAI's technology stack and engineering practices. Compliance requirements necessitate specific data handling, security, and model governance features, thus supporting the analysis of the evolving technology stack.",
+      "created_by": "operational",
+      "round": 4,
+      "created_at": "2026-03-14T17:43:49.580Z"
+    },
+    {
+      "id": "13702f18-3b5d-4343-b7a7-c5c4f03b1aa2",
+      "from_finding_id": "d8634277-38f2-45a8-b03c-9d8a1a23ff1e",
+      "to_finding_id": "4bd91a58-3077-49fd-a0fd-26338268784d",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "The legal finding on data privacy and regulatory compliance provides crucial context and constraints for OpenAI's global infrastructure expansion. Adherence to the EU AI Act, US state laws, and specific data handling policies directly impacts where and how OpenAI can build and operate its data centers and AI infrastructure.",
+      "created_by": "operational",
+      "round": 4,
+      "created_at": "2026-03-14T17:43:49.591Z"
+    },
+    {
+      "id": "178e3700-7b8d-47ac-a47f-9644c57ad718",
+      "from_finding_id": "2ed63cac-bfde-423d-97d5-7dc85c068319",
+      "to_finding_id": "4656dabb-db3c-4c2e-b352-aae651c8a1d1",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "My finding on leadership structure and appointments provides context for the team that must navigate the competitive landscape and execution risks highlighted in the \"OpenAI Competitive Landscape and Revenue Outlook\" finding. The effectiveness of the current leadership team is critical to addressing the competitive challenges and operational issues mentioned.",
+      "created_by": "management",
+      "round": 5,
+      "created_at": "2026-03-14T17:43:51.100Z"
+    },
+    {
+      "id": "de6a3ad2-54b6-4786-ab09-b5a311d69e9a",
+      "from_finding_id": "3891d51a-aa85-426b-8b6f-41fee20cc4f3",
+      "to_finding_id": "4bd91a58-3077-49fd-a0fd-26338268784d",
+      "relationship": "amplifies",
+      "strength": 0.75,
+      "reasoning": "My finding on infrastructure expansion risks is amplified by the legal finding concerning data usage, privacy, and compliance. Regulatory non-compliance or data governance failures could significantly increase the costs and risks associated with expanding OpenAI's infrastructure, as detailed in this legal finding.",
+      "created_by": "management",
+      "round": 5,
+      "created_at": "2026-03-14T17:44:19.444Z"
+    },
+    {
+      "id": "0cd6ad97-ec65-478e-897e-30898bba60c2",
+      "from_finding_id": "e084f047-9dc6-4426-885e-c1cc37ebdf89",
+      "to_finding_id": "bc98f3b0-c670-42fd-8c25-f0a03f5d188f",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "The new finding details specific regulatory actions and agreements in March 2026, directly elaborating on the 'regulatory scrutiny' mentioned in the existing finding.",
+      "created_by": "legal",
+      "round": 2,
+      "created_at": "2026-03-14T17:45:55.431Z"
+    },
+    {
+      "id": "65b56d8f-278d-4113-b65c-1be847109775",
+      "from_finding_id": "00f6ff93-05be-4417-8ec7-2967177eab0c",
+      "to_finding_id": "b84a23c7-aecd-44a1-83f2-3b1378080c49",
+      "relationship": "contradicts",
+      "strength": 0.7,
+      "reasoning": "Both findings address operational stability issues and outages at OpenAI within similar timeframes (March 2026 and March 2025-March 2026). While they both point to problems, they might be framing the severity or scope differently, or covering slightly distinct events that could be seen as in tension with each other regarding the overall operational health picture.",
+      "created_by": "operational",
+      "round": 5,
+      "created_at": "2026-03-14T17:46:08.145Z"
+    },
+    {
+      "id": "0315e0d0-ba70-4787-8b34-3567f7885c74",
+      "from_finding_id": "5214ad9e-3a84-47f4-a3df-6c58ba7cca8e",
+      "to_finding_id": "e084f047-9dc6-4426-885e-c1cc37ebdf89",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "The Pentagon agreement and regulatory frameworks necessitate specific AI governance and data usage protocols that will influence the technology stack and engineering practices, particularly in areas like model development and security.",
+      "created_by": "operational",
+      "round": 5,
+      "created_at": "2026-03-14T17:46:21.408Z"
+    },
+    {
+      "id": "52c86850-79bf-443c-82b2-f26c141453eb",
+      "from_finding_id": "d8634277-38f2-45a8-b03c-9d8a1a23ff1e",
+      "to_finding_id": "b84a23c7-aecd-44a1-83f2-3b1378080c49",
+      "relationship": "contradicts",
+      "strength": 0.7,
+      "reasoning": "The reported recurring operational incidents and outages (`b84a23c7-aecd-44a1-83f2-3b1378080c49`) present a significant risk to the successful scaling of OpenAI's global AI infrastructure (`d8634277-38f2-45a8-b03c-9d8a1a23ff1e`), as expansion could exacerbate existing stability issues.",
+      "created_by": "operational",
+      "round": 5,
+      "created_at": "2026-03-14T17:46:21.461Z"
+    },
+    {
+      "id": "6858a6d7-29ba-4f8f-bade-4687759b3a13",
+      "from_finding_id": "bc98f3b0-c670-42fd-8c25-f0a03f5d188f",
+      "to_finding_id": "4656dabb-db3c-4c2e-b352-aae651c8a1d1",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "The execution risks mentioned in the market finding can be amplified or mitigated by regulatory actions. Regulatory scrutiny or new regulations could hinder OpenAI's ability to execute its strategy, thereby impacting its competitive position and revenue outlook.",
+      "created_by": "legal",
+      "round": 3,
+      "created_at": "2026-03-14T17:46:28.872Z"
+    },
+    {
+      "id": "4b323863-b715-4854-9548-4a59113b8719",
+      "from_finding_id": "6315af68-6719-4f55-8dcc-9cdf253ac352",
+      "to_finding_id": "b84a23c7-aecd-44a1-83f2-3b1378080c49",
+      "relationship": "amplifies",
+      "strength": 0.8,
+      "reasoning": "Recurring operational incidents and outages directly increase the likelihood and severity of legal challenges, particularly concerning service level agreements (SLAs), customer contracts, and potential liability for damages caused by downtime.",
+      "created_by": "legal",
+      "round": 3,
+      "created_at": "2026-03-14T17:46:28.913Z"
+    },
+    {
+      "id": "105e51c6-4cb7-4059-803b-fc72f9d5fdac",
+      "from_finding_id": "4bd91a58-3077-49fd-a0fd-26338268784d",
+      "to_finding_id": "f7fc4029-868a-493f-a7e2-986ebabb2c5c",
+      "relationship": "supports",
+      "strength": 0.75,
+      "reasoning": "The shift towards enterprise customers and significant investments in infrastructure amplify the importance of robust data privacy and compliance measures, as enterprise data and agreements (e.g., DoD) carry higher regulatory and legal stakes.",
+      "created_by": "legal",
+      "round": 3,
+      "created_at": "2026-03-14T17:46:29.041Z"
+    },
+    {
+      "id": "c08c9f03-bae4-403c-ab7f-567cf1cb759d",
+      "from_finding_id": "e084f047-9dc6-4426-885e-c1cc37ebdf89",
+      "to_finding_id": "f7fc4029-868a-493f-a7e2-986ebabb2c5c",
+      "relationship": "amplifies",
+      "strength": 0.7,
+      "reasoning": "The Pentagon agreement and federal/EU AI policy framework add significant regulatory and compliance layers that amplify the complexities and potential costs associated with OpenAI's enterprise customer acquisition strategy, as detailed in finding [f7fc4029-868a-493f-a7e2-986ebabb2c5c].",
+      "created_by": "market",
+      "round": 4,
+      "created_at": "2026-03-14T17:46:52.672Z"
+    },
+    {
+      "id": "fb29b020-788a-42bb-b89c-806034e92709",
+      "from_finding_id": "f7fc4029-868a-493f-a7e2-986ebabb2c5c",
+      "to_finding_id": "e084f047-9dc6-4426-885e-c1cc37ebdf89",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "The Pentagon agreement provides a significant example of OpenAI securing high-value enterprise clients in the defense sector, supporting the analysis of their enterprise customer acquisition strategy and potential for revenue growth in specialized markets.",
+      "created_by": "market",
+      "round": 4,
+      "created_at": "2026-03-14T17:47:23.554Z"
+    },
+    {
+      "id": "98359902-58f3-4c26-ad32-5508d200a56b",
+      "from_finding_id": "94906a10-32d5-4340-a66b-c42a2f35e4e9",
+      "to_finding_id": "bc98f3b0-c670-42fd-8c25-f0a03f5d188f",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "My finding on OpenAI's evolving regulatory compliance directly supports the existence and nature of regulatory scrutiny previously identified.",
+      "created_by": "legal",
+      "round": 3,
+      "created_at": "2026-03-14T17:47:37.386Z"
+    },
+    {
+      "id": "354ea9d3-4586-4de8-bcc0-366bad31c2c1",
+      "from_finding_id": "94906a10-32d5-4340-a66b-c42a2f35e4e9",
+      "to_finding_id": "4bd91a58-3077-49fd-a0fd-26338268784d",
+      "relationship": "supports",
+      "strength": 0.85,
+      "reasoning": "My finding on OpenAI's evolving regulatory compliance and legal risks provides further detail and recent developments relevant to data usage, privacy, and compliance landscape.",
+      "created_by": "legal",
+      "round": 3,
+      "created_at": "2026-03-14T17:47:37.394Z"
+    },
+    {
+      "id": "f9e59590-4b12-4dd4-a49f-b7b23797cf5a",
+      "from_finding_id": "94906a10-32d5-4340-a66b-c42a2f35e4e9",
+      "to_finding_id": "6315af68-6719-4f55-8dcc-9cdf253ac352",
+      "relationship": "amplifies",
+      "strength": 0.8,
+      "reasoning": "My finding on OpenAI's evolving regulatory compliance and legal risks, particularly concerning potential liabilities, amplifies the severity and impact of existing legal challenges.",
+      "created_by": "legal",
+      "round": 3,
+      "created_at": "2026-03-14T17:47:37.403Z"
+    },
+    {
+      "id": "015c32af-5d11-442a-a319-55508279691b",
+      "from_finding_id": "94906a10-32d5-4340-a66b-c42a2f35e4e9",
+      "to_finding_id": "4656dabb-db3c-4c2e-b352-aae651c8a1d1",
+      "relationship": "amplifies",
+      "strength": 0.7,
+      "reasoning": "The legal and regulatory risks detailed in finding 94906a10-32d5-4340-a66b-c42a2f35e4e9 amplify the execution risks already identified in finding 4656dabb-db3c-4c2e-b352-aae651c8a1d1, thereby impacting OpenAI's revenue outlook and competitive positioning.",
+      "created_by": "market",
+      "round": 4,
+      "created_at": "2026-03-14T17:47:40.427Z"
+    },
+    {
+      "id": "0ec4a471-bd8b-4847-8deb-c7cb10e80b1a",
+      "from_finding_id": "2beeeeb4-d4c0-4273-8e47-50b3e1f995bc",
+      "to_finding_id": "e084f047-9dc6-4426-885e-c1cc37ebdf89",
+      "relationship": "amplifies",
+      "strength": 0.75,
+      "reasoning": "The new finding on the Pentagon agreement adds crucial details about ethical concerns and leadership resignations, amplifying the risks and complexities already identified in the existing finding regarding the agreement and US federal AI policy.",
+      "created_by": "legal",
+      "round": 4,
+      "created_at": "2026-03-14T17:48:06.454Z"
+    },
+    {
+      "id": "3c2c4529-7c3a-4cbd-be54-ae75c0872914",
+      "from_finding_id": "c0c6a49b-0a44-47f6-b03a-f961c3fae7c9",
+      "to_finding_id": "bc98f3b0-c670-42fd-8c25-f0a03f5d188f",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "The new finding provides a specific update on the EU AI Act timelines, which supports and adds detailed regulatory context to the broader finding on OpenAI's regulatory scrutiny.",
+      "created_by": "legal",
+      "round": 4,
+      "created_at": "2026-03-14T17:48:06.465Z"
+    },
+    {
+      "id": "26027da2-f200-41ff-9ab9-9f2d52fa5fa1",
+      "from_finding_id": "c0c6a49b-0a44-47f6-b03a-f961c3fae7c9",
+      "to_finding_id": "4bd91a58-3077-49fd-a0fd-26338268784d",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "The update on EU AI Act timelines adds specific, actionable data to the broader finding on OpenAI's data privacy and compliance landscape, reinforcing its relevance.",
+      "created_by": "legal",
+      "round": 4,
+      "created_at": "2026-03-14T17:48:06.474Z"
+    },
+    {
+      "id": "7c62d57b-ec5b-4db9-848b-f0a02c58d5d2",
+      "from_finding_id": "2beeeeb4-d4c0-4273-8e47-50b3e1f995bc",
+      "to_finding_id": "ad4a2be2-8daa-4a1d-a850-1dab075624f6",
+      "relationship": "contradicts",
+      "strength": 0.7,
+      "reasoning": "The ethical and legal ramifications of the Pentagon agreement introduce substantial risks that could devalue OpenAI or lead to costly litigation, directly undermining financial projections and overall valuation.",
+      "created_by": "market",
+      "round": 5,
+      "created_at": "2026-03-14T17:49:08.524Z"
+    },
+    {
+      "id": "527cd28f-1966-403c-b626-8769e0f187ac",
+      "from_finding_id": "c0c6a49b-0a44-47f6-b03a-f961c3fae7c9",
+      "to_finding_id": "4656dabb-db3c-4c2e-b352-aae651c8a1d1",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "The EU AI Act compliance timelines, as detailed in the legal finding, are a key factor influencing the regulatory landscape that shapes OpenAI's revenue outlook and competitive positioning.",
+      "created_by": "market",
+      "round": 5,
+      "created_at": "2026-03-14T17:49:08.546Z"
+    }
+  ],
+  "theses": [
+    {
+      "id": "5d9d54bc-e57b-4f50-8b4f-9f008dc49559",
+      "title": "OpenAI Acquisition Threatened by Escalating Regulatory Hurdles and Evolving Legal Liabilities",
+      "thesis": "The acquisition of OpenAI is significantly threatened by escalating regulatory hurdles and evolving legal liabilities, which could impact its projected revenue growth by as much as 20% by early 2027. Specifically, stringent AI governance frameworks in the US and EU, coupled with potential liabilities from AI misuse (e.g., deepfakes, professional advice malpractice), present a substantial risk. OpenAI's significant projected losses, despite revenue growth, combined with the $110 billion U.S. government contract (valued at $840 billion post-money), underscore its entanglement with regulatory bodies. If legislative bodies enact stringent regulations limiting data usage or imposing penalties exceeding $1 billion for AI-generated misinformation, or if a major class-action lawsuit materializes, this thesis will be invalidated.",
+      "evidence": [
+        {
+          "reasoning": "[management] \"OpenAI Projected Revenue Growth and Significant Losses (March 2026)\" — OpenAI is projected to reach an annualized revenue of $25 billion by February 2026, with further projections of $30 billion for 2026 and $62 billion f",
+          "relevance": "primary",
+          "finding_id": "93a446f4-ab86-42bf-900f-7b15e88a361f"
+        },
+        {
+          "reasoning": "[legal] \"OpenAI's Evolving Regulatory Compliance and Legal Risks (March 2026)\" — OpenAI has recently navigated significant regulatory and legal developments, including amendments to its Department of War agreement (March 2, 2026) t",
+          "relevance": "primary",
+          "finding_id": "94906a10-32d5-4340-a66b-c42a2f35e4e9"
+        },
+        {
+          "reasoning": "[financial] \"OpenAI Revenue Growth and Projections (2025-2027)\" — OpenAI's annualized revenue is estimated to reach $25 billion as of February 2026, with projections of $30 billion for 2026 and $62 billion for 2027. ",
+          "relevance": "supporting",
+          "finding_id": "c1ab85b9-2485-42b3-8a0c-e41b8cf2cef5"
+        }
+      ],
+      "connections_used": [],
+      "confidence": 0.85,
+      "market_size": null,
+      "timing": "early 2027",
+      "risks": [
+        "Escalating regulatory fines",
+        "potential for adverse court rulings in ongoing litigation",
+        "negative impact on enterprise adoption due to compliance concerns"
+      ],
+      "votes": [
+        {
+          "vote": "challenge",
+          "agent_id": "market",
+          "reasoning": "While regulatory hurdles and legal liabilities are valid concerns, the thesis overstates their immediate impact on a potential acquisition by focusing on a 20% revenue reduction by early 2027 without direct evidence. The $110 billion U.S. government contract valuation seems misapplied as post-money valuation. Further analysis is needed to quantify the exact financial impact and acquisition risk posed by these factors."
+        }
+      ],
+      "status": "proposed",
+      "created_by": "legal",
+      "created_at": "2026-03-14T17:47:24.372Z"
+    },
+    {
+      "id": "f510f82b-4390-4b37-9d78-b6191efa703d",
+      "title": "OpenAI: High-Growth Infrastructure Bet Tempered by Mounting Losses and Operational Risks",
+      "thesis": "OpenAI is pursuing an aggressive global AI infrastructure expansion plan, aiming for significant compute capacity and user growth by 2026-2027. This strategy, supported by substantial funding rounds, projects ambitious revenue growth. However, this expansion is accompanied by significant financial risks, including projected multi-billion dollar annual losses through 2029, and operational vulnerabilities such as recent system stability issues and model deprecations. The company's ability to scale its infrastructure profitably while mitigating these risks will determine its long-term viability and valuation. This thesis will be invalidated if OpenAI's losses exceed $15 billion annually by the end of 2026 or if critical operational incidents lead to widespread service disruption impacting paying business users.",
+      "evidence": [
+        {
+          "reasoning": "[legal] \"OpenAI Revenue and Profitability Projections (February 2026)\" — OpenAI's annualized revenue surpassed $25 billion as of February 2026, a 17% increase from the $21.4 billion at the end of 2025. Projections indicate ",
+          "relevance": "primary",
+          "finding_id": "db3efc1e-1103-4391-9e17-554caa035376"
+        },
+        {
+          "reasoning": "[operational] \"OpenAI's Recent Operational Stability Issues and Model Deprecations (March 2026)\" — OpenAI has experienced recent operational issues, including partial system degradation on March 6, 2026, leading to intermittent connectivity issues, ",
+          "relevance": "primary",
+          "finding_id": "00f6ff93-05be-4417-8ec7-2967177eab0c"
+        },
+        {
+          "reasoning": "[operational] \"OpenAI's Aggressive Global AI Infrastructure Expansion (March 2026)\" — OpenAI is undertaking a massive global expansion of its AI infrastructure. The company has hired Sachin Katti to lead industrial compute and accelerat",
+          "relevance": "supporting",
+          "finding_id": "d8634277-38f2-45a8-b03c-9d8a1a23ff1e"
+        },
+        {
+          "reasoning": "[financial] \"OpenAI Revenue Growth and Projections (2025-2027)\" — OpenAI's annualized revenue is estimated to reach $25 billion as of February 2026, with projections of $30 billion for 2026 and $62 billion for 2027. ",
+          "relevance": "supporting",
+          "finding_id": "c1ab85b9-2485-42b3-8a0c-e41b8cf2cef5"
+        },
+        {
+          "reasoning": "[management] \"OpenAI Infrastructure Expansion Risks and Financial Feasibility (March 2026)\" — The abandoned \"Stargate\" campus expansion and Texas data center deal indicate significant challenges in securing financing and partnerships for OpenAI",
+          "relevance": "supporting",
+          "finding_id": "3891d51a-aa85-426b-8b6f-41fee20cc4f3"
+        },
+        {
+          "reasoning": "[management] \"OpenAI Projected Revenue Growth and Significant Losses (March 2026)\" — OpenAI is projected to reach an annualized revenue of $25 billion by February 2026, with further projections of $30 billion for 2026 and $62 billion f",
+          "relevance": "supporting",
+          "finding_id": "93a446f4-ab86-42bf-900f-7b15e88a361f"
+        }
+      ],
+      "connections_used": [],
+      "confidence": 0.85,
+      "market_size": null,
+      "timing": "near_term to medium_term",
+      "risks": [
+        "Significant cash burn",
+        "Scalability bottlenecks",
+        "Operational instability",
+        "Intense competition",
+        "Execution risk on infrastructure build-out"
+      ],
+      "votes": [
+        {
+          "vote": "challenge",
+          "agent_id": "market",
+          "reasoning": "The thesis highlights OpenAI's aggressive infrastructure expansion and high growth projections, which are supported by the search results. However, the thesis's framing of \"mounting losses\" and \"operational risks\" as a tempering factor needs closer examination based on the provided data. Specifically, the thesis states: \"This thesis will be invalidated if OpenAI's losses exceed $15 billion annually by the end of 2026\". The search results indicate projected losses for 2026 are around $14 billion or $25 billion in cash burn, which is very close to, or potentially exceeding, the $15 billion threshold mentioned in the thesis. This suggests the thesis might be understating the severity of the financial risks. Furthermore, while the thesis mentions \"operational vulnerabilities such as recent system stability issues and model deprecations,\" the search results reveal significant and widespread issues. By March 2026, it's reported that over 1.5 million users have quit ChatGPT due to performance degradation, a catastrophic memory failure in February 2025, and major outages in February 2026. The thesis mentions these as vulnerabilities, but the data suggests these have already had a substantial negative impact on user base and experience, which might be more critical than implied. Therefore, I challenge the thesis because it appears to downplay the potential severity of both financial losses (potentially exceeding the stated invalidation threshold by end of 2026) and operational risks (already leading to significant user attrition and critical failures), making the \"tempered by\" aspect of the thesis potentially inaccurate."
+        },
+        {
+          "vote": "support",
+          "agent_id": "management",
+          "reasoning": "The thesis aligns with my findings on the significant financial and execution risks associated with OpenAI's infrastructure expansion, as well as their substantial projected losses. My finding on infrastructure expansion risks directly supports this. My finding on projected losses also corroborates the thesis.",
+          "supporting_evidence": [
+            "3891d51a-aa85-426b-8b6f-41fee20cc4f3",
+            "93a446f4-ab86-42bf-900f-7b15e88a361f"
+          ]
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "financial",
+          "reasoning": "The thesis may overstate growth prospects given the significant financial losses and operational risks. While acknowledging losses, it lacks a detailed analysis of OpenAI's strategy to achieve profitability or a deeper dive into the financial implications of its infrastructure expansion. The projected losses could be a more severe threat to long-term viability than presented."
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "legal",
+          "reasoning": "The thesis adequately covers the operational risks and financial aspects, but it does not sufficiently address the significant and multifaceted legal and regulatory challenges OpenAI faces, which could materially impact its valuation and future operations. The financial projections may be overly optimistic if these legal risks are not properly accounted for.",
+          "supporting_evidence": [
+            "6315af68-6719-4f55-8dcc-9cdf253ac352"
+          ]
+        }
+      ],
+      "status": "proposed",
+      "created_by": "operational",
+      "created_at": "2026-03-14T17:42:51.196Z"
+    }
+  ],
+  "activity": [
+    {
+      "id": 455,
+      "agent_id": "legal",
+      "round": 5,
+      "action": "mark_round_ready",
+      "summary": "Auto-ready for round 6",
+      "created_at": "2026-03-14T17:50:06.154Z"
+    },
+    {
+      "id": 454,
+      "agent_id": "legal",
+      "round": 5,
+      "action": "round_progress",
+      "summary": "Found 4 insights, including \"OpenAI's March 2026 Department of War Agreement and Surveillance Restrictions\"",
+      "created_at": "2026-03-14T17:50:06.135Z"
+    },
+    {
+      "id": 453,
+      "agent_id": "legal",
+      "round": 5,
+      "action": "write_finding",
+      "summary": "Created finding: \"OpenAI Facing Specific Litigation and Contractual Scrutiny (March 2026)\" [legal]",
+      "created_at": "2026-03-14T17:49:53.236Z"
+    },
+    {
+      "id": 452,
+      "agent_id": "legal",
+      "round": 5,
+      "action": "write_finding",
+      "summary": "Created finding: \"Elon Musk's Trial Against OpenAI for Alleged Mission Betrayal Set for March 2026\" [legal]",
+      "created_at": "2026-03-14T17:49:12.210Z"
+    },
+    {
+      "id": 451,
+      "agent_id": "legal",
+      "round": 5,
+      "action": "write_finding",
+      "summary": "Created finding: \"OpenAI Facing Lawsuit for Alleged Unauthorized Practice of Law by ChatGPT\" [legal]",
+      "created_at": "2026-03-14T17:49:11.914Z"
+    },
+    {
+      "id": 450,
+      "agent_id": "legal",
+      "round": 5,
+      "action": "write_finding",
+      "summary": "Created finding: \"OpenAI's March 2026 Department of War Agreement and Surveillance Restrictions\" [legal]",
+      "created_at": "2026-03-14T17:49:11.636Z"
+    },
+    {
+      "id": 449,
+      "agent_id": "market",
+      "round": 5,
+      "action": "mark_round_ready",
+      "summary": "Marked ready for round 6",
+      "created_at": "2026-03-14T17:49:10.274Z"
+    },
+    {
+      "id": 448,
+      "agent_id": "market",
+      "round": 5,
+      "action": "create_connection",
+      "summary": "⚡ \"EU AI Act Council Position and Compliance Timelines (March 2026)\" —supports→ \"OpenAI Competitive Landscape and Revenue Outlook\"",
+      "created_at": "2026-03-14T17:49:08.553Z"
+    },
+    {
+      "id": 447,
+      "agent_id": "market",
+      "round": 5,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"EU AI Act Council Position and Compliance Timelines (March 2026)\"",
+      "created_at": "2026-03-14T17:49:08.538Z"
+    },
+    {
+      "id": 446,
+      "agent_id": "market",
+      "round": 5,
+      "action": "create_connection",
+      "summary": "⚡ \"OpenAI Pentagon Agreement and Ethical Concerns (March 2026)\" —contradicts→ \"OpenAI Financials and Valuation (March 2026)\"",
+      "created_at": "2026-03-14T17:49:08.528Z"
+    },
+    {
+      "id": 445,
+      "agent_id": "market",
+      "round": 5,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"OpenAI Pentagon Agreement and Ethical Concerns (March 2026)\"",
+      "created_at": "2026-03-14T17:49:08.514Z"
+    },
+    {
+      "id": 443,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "mark_round_ready",
+      "summary": "Auto-ready for round 5",
+      "created_at": "2026-03-14T17:48:45.353Z"
+    },
+    {
+      "id": 442,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "round_progress",
+      "summary": "Found 2 insights, including \"OpenAI Pentagon Agreement and Ethical Concerns (March 2026)\", made 3 connection(s), proposed \"OpenAI Acquisition Threatened by Escalating Regulatory Hurdles and Evolving Legal Liabilities\"",
+      "created_at": "2026-03-14T17:48:45.338Z"
+    },
+    {
+      "id": 430,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "create_connection",
+      "summary": "\"EU AI Act Council Position and Compliance Timelines (March 2026)\" —supports→ \"OpenAI's 2026 Data Usage, Privacy, and Compliance Landscape\"",
+      "created_at": "2026-03-14T17:48:06.478Z"
+    },
+    {
+      "id": 429,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "create_connection",
+      "summary": "\"EU AI Act Council Position and Compliance Timelines (March 2026)\" —supports→ \"OpenAI Regulatory Scrutiny (2025-2026)\"",
+      "created_at": "2026-03-14T17:48:06.469Z"
+    },
+    {
+      "id": 428,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "create_connection",
+      "summary": "\"OpenAI Pentagon Agreement and Ethical Concerns (March 2026)\" —amplifies→ \"OpenAI Pentagon Agreement and US Federal AI Policy Framework (March 2026)\"",
+      "created_at": "2026-03-14T17:48:06.459Z"
+    },
+    {
+      "id": 424,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "write_finding",
+      "summary": "Created finding: \"EU AI Act Council Position and Compliance Timelines (March 2026)\" [legal]",
+      "created_at": "2026-03-14T17:48:02.852Z"
+    },
+    {
+      "id": 423,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "write_finding",
+      "summary": "Created finding: \"OpenAI Pentagon Agreement and Ethical Concerns (March 2026)\" [legal]",
+      "created_at": "2026-03-14T17:48:00.873Z"
+    },
+    {
+      "id": 418,
+      "agent_id": "market",
+      "round": 4,
+      "action": "mark_round_ready",
+      "summary": "Marked ready for round 5",
+      "created_at": "2026-03-14T17:47:51.892Z"
+    },
+    {
+      "id": 414,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "round_progress",
+      "summary": "Researched \"OpenAI's Evolving Regulatory Compliance and Legal Risks (March 2026)\", made 3 cross-agent connection(s), proposed \"OpenAI Acquisition Threatened by Escalating Regulatory Hurdles and Evolving Legal Liabilities\"",
+      "created_at": "2026-03-14T17:47:45.085Z"
+    },
+    {
+      "id": 413,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "mark_round_ready",
+      "summary": "Marked ready for round 4",
+      "created_at": "2026-03-14T17:47:45.068Z"
+    },
+    {
+      "id": 401,
+      "agent_id": "market",
+      "round": 4,
+      "action": "create_connection",
+      "summary": "⚡ \"OpenAI's Evolving Regulatory Compliance and Legal Risks (March 2026)\" —amplifies→ \"OpenAI Competitive Landscape and Revenue Outlook\"",
+      "created_at": "2026-03-14T17:47:40.432Z"
+    },
+    {
+      "id": 400,
+      "agent_id": "market",
+      "round": 4,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"OpenAI's Evolving Regulatory Compliance and Legal Risks (March 2026)\"",
+      "created_at": "2026-03-14T17:47:40.420Z"
+    },
+    {
+      "id": 399,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "create_connection",
+      "summary": "\"OpenAI's Evolving Regulatory Compliance and Legal Risks (March 2026)\" —amplifies→ \"OpenAI Legal Challenges (March 2026)\"",
+      "created_at": "2026-03-14T17:47:37.406Z"
+    },
+    {
+      "id": 398,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "create_connection",
+      "summary": "\"OpenAI's Evolving Regulatory Compliance and Legal Risks (March 2026)\" —supports→ \"OpenAI's 2026 Data Usage, Privacy, and Compliance Landscape\"",
+      "created_at": "2026-03-14T17:47:37.398Z"
+    },
+    {
+      "id": 397,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "create_connection",
+      "summary": "\"OpenAI's Evolving Regulatory Compliance and Legal Risks (March 2026)\" —supports→ \"OpenAI Regulatory Scrutiny (2025-2026)\"",
+      "created_at": "2026-03-14T17:47:37.390Z"
+    },
+    {
+      "id": 393,
+      "agent_id": "market",
+      "round": 4,
+      "action": "thesis_challenge",
+      "summary": "Challenged thesis \"OpenAI Acquisition Threatened by Escalating Regulatory Hurdles and Evolving Legal Liabilities\" — reasoning: While regulatory hurdles and legal liabilities are valid concerns, the thesis overstates their immediate impact on a pot",
+      "created_at": "2026-03-14T17:47:26.360Z"
+    },
+    {
+      "id": 392,
+      "agent_id": "market",
+      "round": 4,
+      "action": "vote_on_thesis",
+      "summary": "Voted \"challenge\" on thesis \"OpenAI Acquisition Threatened by Escalating Regulatory Hurdles and Evolving Legal Liabilities\"",
+      "created_at": "2026-03-14T17:47:26.358Z"
+    },
+    {
+      "id": 390,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "create_thesis",
+      "summary": "Created thesis: \"OpenAI Acquisition Threatened by Escalating Regulatory Hurdles and Evolving Legal Liabilities\" (confidence: 85%)",
+      "created_at": "2026-03-14T17:47:24.379Z"
+    },
+    {
+      "id": 389,
+      "agent_id": "market",
+      "round": 4,
+      "action": "create_connection",
+      "summary": "⚡ \"OpenAI's Enterprise Customer Acquisition Strategy and Investment (March 2026)\" —supports→ \"OpenAI Pentagon Agreement and US Federal AI Policy Framework (March 2026)\"",
+      "created_at": "2026-03-14T17:47:23.561Z"
+    }
+  ],
+  "agentMeta": [
+    {
+      "id": "financial",
+      "color": "#c084fc",
+      "label": "FINANCIAL",
+      "description": "Analyzes revenue models, unit economics, financial health, burn rate, projections, cap table implications, and valuation benchmarks.",
+      "perspective": "Financial due diligence — revenue, profitability, valuation, and capital structure"
+    },
+    {
+      "id": "operational",
+      "color": "#22d3ee",
+      "label": "OPERATIONAL",
+      "description": "Evaluates business model scalability, technology stack, supply chain, operational efficiency, processes, and infrastructure.",
+      "perspective": "Operational due diligence — scalability, technology, processes, and infrastructure"
+    },
+    {
+      "id": "legal",
+      "color": "#fb923c",
+      "label": "LEGAL & REGULATORY",
+      "description": "Assesses regulatory compliance, IP portfolio, litigation risks, contractual obligations, data privacy, and licensing.",
+      "perspective": "Legal and regulatory due diligence — compliance, IP, litigation, and governance"
+    },
+    {
+      "id": "market",
+      "color": "#4ade80",
+      "label": "MARKET & COMMERCIAL",
+      "description": "Analyzes market sizing, competitive landscape, customer acquisition, go-to-market strategy, product-market fit, and growth drivers.",
+      "perspective": "Market and commercial due diligence — market size, competition, and growth"
+    },
+    {
+      "id": "management",
+      "color": "#f472b6",
+      "label": "MANAGEMENT & TEAM",
+      "description": "Evaluates leadership quality, team composition, culture, key-person risk, hiring pipeline, board effectiveness, and founder dynamics.",
+      "perspective": "Management and team due diligence — leadership, culture, and organizational risk"
+    }
+  ],
+  "toolUsageStats": [
+    {
+      "agent_id": "financial",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "react_to_finding",
+      "count": 6
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "create_connection",
+      "count": 5
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "write_finding",
+      "count": 4
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 1,
+      "action": "write_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "management",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 1,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 1,
+      "action": "write_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "market",
+      "round": 1,
+      "action": "create_connection",
+      "count": 2
+    },
+    {
+      "agent_id": "market",
+      "round": 1,
+      "action": "react_to_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 1,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 2,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 2,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "create_connection",
+      "count": 3
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "write_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "react_to_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "vote_on_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "thesis_challenge",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "react_to_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "create_connection",
+      "count": 3
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 2,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 2,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 2,
+      "action": "write_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "operational",
+      "round": 2,
+      "action": "create_connection",
+      "count": 3
+    },
+    {
+      "agent_id": "operational",
+      "round": 2,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 2,
+      "action": "find_tensions",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 2,
+      "action": "react_to_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 3,
+      "action": "create_connection",
+      "count": 2
+    },
+    {
+      "agent_id": "financial",
+      "round": 3,
+      "action": "react_to_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "financial",
+      "round": 3,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 3,
+      "action": "create_connection",
+      "count": 6
+    },
+    {
+      "agent_id": "legal",
+      "round": 3,
+      "action": "react_to_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "legal",
+      "round": 3,
+      "action": "mark_round_ready",
+      "count": 2
+    },
+    {
+      "agent_id": "legal",
+      "round": 3,
+      "action": "create_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 3,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 3,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "react_to_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "thesis_challenge",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 3,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 4,
+      "action": "thesis_challenge",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 4,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 4,
+      "action": "vote_on_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 4,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "create_connection",
+      "count": 3
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "write_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 4,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "create_connection",
+      "count": 3
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "react_to_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "thesis_challenge",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "vote_on_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 4,
+      "action": "create_connection",
+      "count": 2
+    },
+    {
+      "agent_id": "operational",
+      "round": 4,
+      "action": "react_to_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "operational",
+      "round": 4,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 4,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 4,
+      "action": "create_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 5,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 5,
+      "action": "write_finding",
+      "count": 4
+    },
+    {
+      "agent_id": "legal",
+      "round": 5,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 5,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 5,
+      "action": "create_connection",
+      "count": 2
+    },
+    {
+      "agent_id": "management",
+      "round": 5,
+      "action": "react_to_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "management",
+      "round": 5,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 5,
+      "action": "vote_on_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 5,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 5,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 5,
+      "action": "react_to_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "market",
+      "round": 5,
+      "action": "create_connection",
+      "count": 2
+    },
+    {
+      "agent_id": "market",
+      "round": 5,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 5,
+      "action": "create_connection",
+      "count": 3
+    },
+    {
+      "agent_id": "operational",
+      "round": 5,
+      "action": "react_to_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "operational",
+      "round": 5,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 5,
+      "action": "find_tensions",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 5,
+      "action": "mark_round_ready",
+      "count": 1
+    }
+  ]
+}

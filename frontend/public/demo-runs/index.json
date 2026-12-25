@@ -1,0 +1,80 @@
+[
+  {
+    "id": "openai-acquisition",
+    "metadata": {
+      "taskId": "63ff2df5-44b4-47e1-92ed-fd032b51b70c",
+      "prompt": "Due diligence on acquiring OpenAI",
+      "recordedAt": "2026-03-14T17:50:15.311Z",
+      "eventCount": 834,
+      "selectedAgents": [
+        "financial",
+        "operational",
+        "legal",
+        "market",
+        "management"
+      ]
+    },
+    "title": "Due diligence on acquiring OpenAI",
+    "headline": "High-growth AI leader faces significant execution, legal, and financial risks.",
+    "startedAt": "2026-03-14T17:35:24.816Z",
+    "completedAt": "2026-03-14T17:50:06.209Z",
+    "stats": {
+      "findings": 27,
+      "connections": 39,
+      "theses": 2,
+      "rounds": 5
+    }
+  },
+  {
+    "id": "spacex-investment",
+    "metadata": {
+      "taskId": "ddd37a6a-697f-4b08-bf6d-92a24fd73d86",
+      "prompt": "Due diligence on SpaceX Series B investment",
+      "recordedAt": "2026-03-14T17:49:16.778Z",
+      "eventCount": 805,
+      "selectedAgents": [
+        "financial",
+        "operational",
+        "legal",
+        "market",
+        "management"
+      ]
+    },
+    "title": "Due diligence on SpaceX Series B investment",
+    "headline": "High-potential IPO, but significant regulatory and execution risks loom.",
+    "startedAt": "2026-03-14T17:35:30.489Z",
+    "completedAt": "2026-03-14T17:49:01.617Z",
+    "stats": {
+      "findings": 31,
+      "connections": 39,
+      "theses": 2,
+      "rounds": 5
+    }
+  },
+  {
+    "id": "stripe-ipo",
+    "metadata": {
+      "taskId": "5f24cc36-1fb1-451b-99e6-475a0cf1244f",
+      "prompt": "Due diligence on Stripe IPO",
+      "recordedAt": "2026-03-14T17:46:24.059Z",
+      "eventCount": 670,
+      "selectedAgents": [
+        "financial",
+        "operational",
+        "legal",
+        "market",
+        "management"
+      ]
+    },
+    "title": "Due diligence on Stripe IPO",
+    "headline": "Stripe IPO remains distant; strong financials face regulatory hurdles.",
+    "startedAt": "2026-03-14T17:35:17.651Z",
+    "completedAt": "2026-03-14T17:46:11.907Z",
+    "stats": {
+      "findings": 20,
+      "connections": 28,
+      "theses": 3,
+      "rounds": 4
+    }
+  }
+]

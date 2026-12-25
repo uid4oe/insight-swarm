@@ -1,0 +1,62 @@
+{
+	"name": "insight-swarm",
+	"version": "1.0.0",
+	"type": "module",
+	"engines": {
+		"node": ">=22",
+		"pnpm": ">=12"
+	},
+	"scripts": {
+		"start": "node --env-file-if-exists=.env --import tsx backend/serve.ts",
+		"dev": "node --env-file-if-exists=.env --import tsx --watch backend/serve.ts",
+		"dev:frontend": "pnpm --dir frontend exec vite",
+		"dev:demo": "VITE_DEMO_MODE=true pnpm --dir frontend exec vite",
+		"dev:full": "concurrently -k -n api,web -c blue,green 'pnpm dev' 'pnpm dev:frontend'",
+		"build": "tsc -p tsconfig.build.json",
+		"build:backend": "tsc -p tsconfig.build.json",
+		"build:frontend": "pnpm --dir frontend exec vite build",
+		"build:demo": "VITE_DEMO_MODE=true pnpm --dir frontend exec vite build",
+		"preview:demo": "pnpm --dir frontend exec vite preview",
+		"typecheck": "tsc --noEmit && pnpm --dir frontend exec tsc --noEmit",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"test:coverage": "vitest run --coverage",
+		"db:init": "node --env-file-if-exists=.env --import tsx backend/infrastructure/db/cli.ts init",
+		"db:reset": "node --env-file-if-exists=.env --import tsx backend/infrastructure/db/cli.ts reset",
+		"db:shell": "docker compose -f docker-compose.dev.yml exec postgres sh -c 'psql -U \"${POSTGRES_USER:-insight}\" -d \"${POSTGRES_DB:-insight_swarm}\"'",
+		"kill-ports": "lsof -ti:3000,5173 | xargs kill -9 2>/dev/null || true",
+		"clean": "rm -rf dist frontend/dist",
+		"infra": "docker compose -f docker-compose.dev.yml up -d --wait",
+		"infra:down": "docker compose -f docker-compose.dev.yml down -v",
+		"infra:logs": "docker compose -f docker-compose.dev.yml logs -f --tail=50",
+		"infra:status": "docker compose -f docker-compose.dev.yml ps",
+		"compose:up": "docker compose up -d --build --remove-orphans",
+		"compose:down": "docker compose down",
+		"lint": "biome lint .",
+		"lint:fix": "biome lint --write .",
+		"format": "biome format .",
+		"format:fix": "biome format --write .",
+		"check": "biome check .",
+		"check:fix": "biome check --write ."
+	},
+	"dependencies": {
+		"@google/adk": "^0.6.1",
+		"@google/genai": "^1.52.0",
+		"@hono/node-server": "^1.19.20",
+		"amqplib": "^0.10.9",
+		"hono": "^4.13.28",
+		"pg": "^8.23.1",
+		"zod": "^4.6.7"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.12",
+		"@types/amqplib": "^0.10.8",
+		"@types/node": "^22.20.8",
+		"@types/pg": "^8.23.1",
+		"@vitest/coverage-v8": "^4.1.12",
+		"concurrently": "^9.2.1",
+		"tsx": "^4.23.16",
+		"typescript": "^5.9.3",
+		"vitest": "^4.1.12"
+	}
+}

@@ -1,0 +1,2001 @@
+{
+  "taskId": "5f24cc36-1fb1-451b-99e6-475a0cf1244f",
+  "prompt": "Due diligence on Stripe IPO",
+  "title": "Due diligence on Stripe IPO",
+  "selectedAgents": [
+    "financial",
+    "operational",
+    "legal",
+    "market",
+    "management"
+  ],
+  "status": "completed",
+  "startedAt": "2026-03-14T17:35:17.651Z",
+  "completedAt": "2026-03-14T17:46:11.907Z",
+  "roundState": {
+    "round_number": 5,
+    "round_phase": "active",
+    "agents_ready": [
+      "legal"
+    ],
+    "started_at": "2026-03-14T17:44:28.878Z"
+  },
+  "agents": [
+    {
+      "agent_id": "financial",
+      "status": "dead",
+      "current_task": "Ready for round 4",
+      "current_round": 3,
+      "findings_count": 5,
+      "last_heartbeat": "2026-03-14T17:45:49.441Z"
+    },
+    {
+      "agent_id": "legal",
+      "status": "dead",
+      "current_task": "Ready for round 6",
+      "current_round": 5,
+      "findings_count": 5,
+      "last_heartbeat": "2026-03-14T17:44:28.880Z"
+    },
+    {
+      "agent_id": "management",
+      "status": "dead",
+      "current_task": "Ready for round 5",
+      "current_round": 4,
+      "findings_count": 3,
+      "last_heartbeat": "2026-03-14T17:45:21.064Z"
+    },
+    {
+      "agent_id": "market",
+      "status": "dead",
+      "current_task": "Ready for round 4",
+      "current_round": 3,
+      "findings_count": 4,
+      "last_heartbeat": "2026-03-14T17:45:53.604Z"
+    },
+    {
+      "agent_id": "operational",
+      "status": "dead",
+      "current_task": "Ready for round 4",
+      "current_round": 3,
+      "findings_count": 3,
+      "last_heartbeat": "2026-03-14T17:46:11.889Z"
+    }
+  ],
+  "findings": [
+    {
+      "id": "f84f26dd-0a7a-4248-8447-60ab72f311e5",
+      "agent_id": "financial",
+      "round": 1,
+      "category": "financials",
+      "title": "Stripe Valuation and Growth Metrics March 2026",
+      "description": "As of February 2026, Stripe's valuation reached $159 billion, with $1.9 trillion in total payment volume processed in 2025 (a 34% increase from 2024). The company has been profitable for two consecutive years and its revenue suite is projected to reach a $1 billion annual run rate in 2026.",
+      "confidence": 0.9,
+      "tags": [
+        "valuation",
+        "growth",
+        "revenue",
+        "profitability"
+      ],
+      "references": [
+        {
+          "url": "https://syndikos.co/news/93",
+          "title": "syndikos.co"
+        },
+        {
+          "url": "https://evrimagaci.org/gpt/stripe-valuation-soars-to-record-159-billion-531395",
+          "title": "evrimagaci.org"
+        },
+        {
+          "url": "https://techrt.com/stripe-statistics/",
+          "title": "techrt.com"
+        },
+        {
+          "url": "https://europeanbusinessmagazine.com/business/stripe-valuation-soars-to-159-billion-in-latest-share-sale-whats-driving-the-surge/",
+          "title": "europeanbusinessmagazine.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:27.582Z"
+    },
+    {
+      "id": "36f36c6c-cf78-4ac1-b968-80656007e5cf",
+      "agent_id": "financial",
+      "round": 1,
+      "category": "financials",
+      "title": "Stripe IPO Status and Liquidity Strategy March 2026",
+      "description": "Stripe has not filed for an IPO and does not appear to be in a rush to go public. The company prefers to provide liquidity to employees and shareholders through annual tender offers, with the latest tender offer in February 2026 being supported by notable investors.",
+      "confidence": 0.9,
+      "tags": [
+        "IPO",
+        "liquidity",
+        "funding"
+      ],
+      "references": [
+        {
+          "url": "https://forgeglobal.com/stripe_ipo/",
+          "title": "forgeglobal.com"
+        },
+        {
+          "url": "https://www.siliconrepublic.com/business/stripe-tender-140bn-valuation-fintech-axios-report-ireland",
+          "title": "siliconrepublic.com"
+        },
+        {
+          "url": "https://syndikos.co/news/93",
+          "title": "syndikos.co"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:27.856Z"
+    },
+    {
+      "id": "06ac8e85-b137-4e4d-bdec-392978701393",
+      "agent_id": "legal",
+      "round": 1,
+      "category": "legalcompliance",
+      "title": "Stripe's Evolving Legal Terms and Global Regulatory Navigation",
+      "description": "Stripe is proactively updating its legal terms and privacy policies, with new terms effective March 1, 2026, for most users, and May 1, 2026, for others. These updates aim for global legal term streamlining and to consolidate financial services terms for enhanced clarity. In India, while Stripe obtained a Payment Aggregator license in January 2024, it shifted to an invite-only onboarding for new businesses in May 2024. This has led some Indian businesses to establish US LLCs to access Stripe, incurring their own tax and regulatory considerations. Stripe is also actively addressing evolving global tax regulations, including shifts in US sales tax rules, mandatory e-invoicing in Europe, and new digital services taxes, providing tools and information to help businesses manage these complexities. The global payment processing market was valued at $173.38 billion in 2025 and is projected to reach $208.57 billion by the end of 2026.",
+      "confidence": 0.9,
+      "tags": [
+        "regulatory_compliance",
+        "legal_terms",
+        "india_operations",
+        "tax_regulations"
+      ],
+      "references": [
+        {
+          "url": "https://support.stripe.com/questions/stripe-user-terms-update-november-18-2025",
+          "title": "stripe.com"
+        },
+        {
+          "url": "https://www.businesstoday.in/impact-feature/story/forming-a-us-llc-to-access-stripe-is-a-legitimate-move-the-tax-compliance-it-creates-is-not-small-519932-2026-03-10",
+          "title": "businesstoday.in"
+        },
+        {
+          "url": "https://www.airwallex.com/us/blog/stripe-review",
+          "title": "airwallex.com"
+        },
+        {
+          "url": "https://stripe.com/lp/2026-tax-trends-report",
+          "title": "stripe.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:28.855Z"
+    },
+    {
+      "id": "8fe9cd57-5746-42bd-80a1-165bf146da37",
+      "agent_id": "management",
+      "round": 2,
+      "category": "management",
+      "title": "Stripe Leadership and Workforce Adjustments 2025-2026",
+      "description": "In September 2025, William Gaybrick transitioned to President of Technology and Business. Jaime Lopez joined as Head of Product Design for Revenue and Finance Automation in July 2025. In January 2026, approximately 300 employees in product, engineering, and operations were laid off to streamline operations. Despite layoffs, Stripe aimed to increase its workforce by ~17% in 2025, targeting 10,000 employees. As of January 2025, the company had 8,550 employees.",
+      "confidence": 0.85,
+      "tags": [
+        "leadership",
+        "workforce",
+        "restructuring",
+        "layoffs"
+      ],
+      "references": [
+        {
+          "url": "https://www.theofficialboard.com/news/stripe",
+          "title": "theofficialboard.com"
+        },
+        {
+          "url": "https://www.oreateai.com/blog/stripes-strategic-shift-layoffs-amidst-a-2025-growth-ambition/8eb47469eae46f61d17cf4d21028e45c",
+          "title": "oreateai.com"
+        },
+        {
+          "url": "https://m.economictimes.com/news/international/us/stripe-to-focus-on-gr-let-go-of-300-employees-hopes-to-grow-workforce-by-17-by-2025/articleshow/117437870.cms",
+          "title": "economictimes.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:46.931Z"
+    },
+    {
+      "id": "ee391f77-064a-49e5-94ce-1fa4b19386a1",
+      "agent_id": "management",
+      "round": 2,
+      "category": "management",
+      "title": "Stripe Executive Team Performance and Employee Perception Q1 2026",
+      "description": "As of early 2026, Stripe's executive team, led by CEO Patrick Collison, holds a \"B\" rating. Employees place the executive team in the Top 25% of companies of similar size, citing strengths in long-term strategic clarity and communication. However, there is noted variability at the team level and an intensity that can impact psychological safety for some.",
+      "confidence": 0.8,
+      "tags": [
+        "leadership",
+        "executive_team",
+        "company_culture",
+        "employee_perception"
+      ],
+      "references": [
+        {
+          "url": "https://www.comparably.com/companies/stripe/executive-team",
+          "title": "comparably.com"
+        },
+        {
+          "url": "https://builtindublin.ie/company/stripe/faq/leadership-management",
+          "title": "builtindublin.ie"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:47.191Z"
+    },
+    {
+      "id": "49748156-ce06-41d9-8496-680efdccaaf2",
+      "agent_id": "management",
+      "round": 2,
+      "category": "financial",
+      "title": "Stripe 2025 Performance Metrics and Scale",
+      "description": "Stripe's 2025 annual letter, published in February 2026, reported that businesses on its platform generated $1.9 trillion in total volume, a 34% increase from 2024. The Revenue suite was on track to reach an annual run rate of $1 billion. Stripe powers 90% of the Dow Jones Industrial Average and 80% of the Nasdaq 100.",
+      "confidence": 0.9,
+      "tags": [
+        "performance",
+        "revenue",
+        "scale",
+        "financials"
+      ],
+      "references": [
+        {
+          "url": "https://stripe.com/newsroom/news/stripe-2025-update",
+          "title": "stripe.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:47.468Z"
+    },
+    {
+      "id": "f8c0e701-062f-4433-8659-28e2cc468678",
+      "agent_id": "legal",
+      "round": 1,
+      "category": "litigationrisk",
+      "title": "Stripe's Litigation Landscape and Fund Management Issues (2024-2026)",
+      "description": "Stripe has faced several legal challenges and contentious situations between 2024 and early 2026. A notable privacy-related suit in May 2024, *Crumbl Cookies v. Stripe*, alleged that Stripe embedded web-tracking technology that obtained customer data without consent. In March 2024, Stripe retracted a request for extensive financial data from Dr. Robert Malone following legal intervention. A recurring issue involves Stripe freezing funds; for instance, in December 2025, Stripe froze approximately $1.45 million of funds for donation platform Flipcause due to 'elevated risk,' leading to Flipcause's bankruptcy and ongoing disputes over fund release. Some merchants have experienced indefinite extensions of promised fund release dates for accounts frozen since October 2024. Concerns have also been raised about Stripe's potential to suspend accounts of UK companies with non-resident directors or shareholders. In September 2025, Stripe opposed fees charged by JPMorgan Chase for customer financial data access. Additionally, Stripe's application for a national trust bank charter faced opposition in late 2025 due to its alleged \"history of legal trouble.\"",
+      "confidence": 0.85,
+      "tags": [
+        "litigation",
+        "privacy_concerns",
+        "fund_freezes",
+        "regulatory_scrutiny"
+      ],
+      "references": [
+        {
+          "url": "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2024cv02799/619507/36/",
+          "title": "justia.com"
+        },
+        {
+          "url": "https://www.dataprivacyandsecurityinsider.com/2024/05/crumbl-sued-for-disclosing-data-to-stripe-without-consent/",
+          "title": "dataprivacyandsecurityinsider.com"
+        },
+        {
+          "url": "https://www.dhillonlaw.com/lawsuits/financial-service-provider-stripe-revises-data-disclosure-requirement-after-legal-dispute/",
+          "title": "dhillonlaw.com"
+        },
+        {
+          "url": "https://terms.law/2025/03/03/when-stripe-holds-your-money-the-definitive-legal-guide-to-getting-your-funds-released/",
+          "title": "terms.law"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/antitrust/stripe-among-first-fintechs-to-file-opposition-to-jpmorgan-fees",
+          "title": "bloomberglaw.com"
+        },
+        {
+          "url": "https://oaklandvoices.us/2026/01/10/stripe-terminated-services-flipcause-bankruptcy-filings-reveal/",
+          "title": "oaklandvoices.us"
+        },
+        {
+          "url": "https://www.reddit.com/r/stripe/comments/1jgq1ql/i_just_lost_my_entire_business_because_of_stripe/",
+          "title": "reddit.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:49.539Z"
+    },
+    {
+      "id": "6f10033d-31a9-4f97-ae88-caecc8e17646",
+      "agent_id": "operational",
+      "round": 2,
+      "category": "financials",
+      "title": "Stripe Revenue and Payment Volume Growth 2025-2026",
+      "description": "Stripe reported $19.4 billion in total revenue for 2026, a 17% annual increase. The company processed $1.9 trillion in total payment volume in 2025, a 34% increase from 2024, which is equivalent to approximately 1.6% of global GDP. This significant growth demonstrates strong business model scalability.",
+      "confidence": 0.9,
+      "tags": [
+        "revenue",
+        "growth",
+        "scalability",
+        "financials"
+      ],
+      "references": [
+        {
+          "url": "https://www.siliconrepublic.com/business/stripe-tender-140bn-valuation-fintech-axios-report-ireland",
+          "title": "siliconrepublic.com"
+        },
+        {
+          "url": "https://www.pymnts.com/news/ipo/2026/stripe-co-founder-says-fintech-not-racing-go-public/",
+          "title": "pymnts.com"
+        },
+        {
+          "url": "https://europeanbusinessmagazine.com/business/stripe-valuation-soars-to-159-billion-in-latest-share-sale-whats-driving-the-surge/",
+          "title": "europeanbusinessmagazine.com"
+        },
+        {
+          "url": "https://fueler.io/blog/stripe-usage-revenue-valuation-growth-statistics",
+          "title": "fueler.io"
+        },
+        {
+          "url": "https://techrt.com/stripe-statistics/",
+          "title": "techrt.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:52.985Z"
+    },
+    {
+      "id": "5da49138-de53-4bf5-814d-865ad58bbe3c",
+      "agent_id": "legal",
+      "round": 1,
+      "category": "dataprivacycompliance",
+      "title": "Stripe's Data Privacy and Security Compliance Framework (2026)",
+      "description": "Stripe demonstrates strong commitment to data privacy and security, as evidenced by its compliance with the EU-U.S. Data Privacy Framework, UK Extension, and Swiss-U.S. Data Privacy Framework as of February 2026. The company holds PCI DSS Level 1 certification, alongside SOC 1 and SOC 2 compliance. Stripe employs robust security measures including advanced encryption, tokenization, and a zero-trust approach for employee access, utilizing SSO and hardware-based 2FA. For international data transfers and GDPR compliance, Stripe uses Standard Contractual Clauses (SCCs) and participates in the Data Privacy Framework. While Stripe provides fraud prevention tools like Stripe Radar and assists users with compliance, the ultimate responsibility for data disclosure to customers lies with the businesses utilizing Stripe's services, as outlined in Stripe's Data Processing Agreement (DPA). Stripe's compliance efforts are overseen by the U.S. Federal Trade Commission.",
+      "confidence": 0.95,
+      "tags": [
+        "data_privacy",
+        "security_compliance",
+        "GDPR",
+        "CCPA",
+        "PCI_DSS"
+      ],
+      "references": [
+        {
+          "url": "https://stripe.com/legal/data-privacy-framework",
+          "title": "stripe.com"
+        },
+        {
+          "url": "https://www.acodei.com/blog/is-stripe-safe-and-secure",
+          "title": "acodei.com"
+        },
+        {
+          "url": "https://assets.stripe.com/fzn2n1nzq965/5uwos9VnPFvcboDlZcGKJn/dea6e5962d2597e870a38d2d7ebfeb84/DPA_2025-Nov-18_.pdf",
+          "title": "stripeassets.com"
+        },
+        {
+          "url": "https://docs.stripe.com/security",
+          "title": "stripe.com"
+        },
+        {
+          "url": "https://complydog.com/blog/stripe-payment-compliance-financial-data-protection-saas",
+          "title": "complydog.com"
+        },
+        {
+          "url": "https://www.simpleanalytics.com/is-gdpr-compliant/stripe",
+          "title": "simpleanalytics.com"
+        },
+        {
+          "url": "https://usercentrics.com/guides/privacy-policies-of-major-platforms/stripe-privacy-policy/",
+          "title": "usercentrics.com"
+        },
+        {
+          "url": "https://stripe.com/legal/dpa",
+          "title": "stripe.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:36:40.703Z"
+    },
+    {
+      "id": "deb9e79e-6fbb-4613-9061-318032fb5ac7",
+      "agent_id": "market",
+      "round": 2,
+      "category": "market",
+      "title": "Stripe Market Share and Transaction Volume (2025-2026)",
+      "description": "As of early 2026, Stripe holds a significant global online payment processing market share, estimated between 20.8% and 29%, positioning it as the second-largest player globally. In the U.S. specifically, Stripe commands approximately 45% of the payment processing share. By region in early 2026, market share is: North America (70.2%), Europe (15.8%), Asia-Pacific (7.9%), Latin America (1.5%), and Africa (0.8%). Stripe processed $1.9 trillion in transaction volume in 2025, a 34% increase from 2024. The company's valuation surged to $159 billion in February 2026.",
+      "confidence": 0.9,
+      "tags": [
+        "market_share",
+        "valuation",
+        "transaction_volume",
+        "global",
+        "US"
+      ],
+      "references": [
+        {
+          "url": "https://redstagfulfillment.com/what-is-the-market-share-of-stripe/",
+          "title": "redstagfulfillment.com"
+        },
+        {
+          "url": "https://coinlaw.io/stripe-statistics/",
+          "title": "coinlaw.io"
+        },
+        {
+          "url": "https://techrt.com/stripe-statistics/",
+          "title": "techrt.com"
+        },
+        {
+          "url": "https://www.kucoin.com/ms/news/flash/stripe-2025-annual-report-1-9t-in-transaction-volume-5-5m-businesses-served",
+          "title": "kucoin.com"
+        },
+        {
+          "url": "https://backlinko.com/stripe-users",
+          "title": "backlinko.com"
+        },
+        {
+          "url": "https://ubos.tech/news/stripe-valuation-hits-159b-in-2025-update-tech-finance-news-2/",
+          "title": "ubos.tech"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:37:28.681Z"
+    },
+    {
+      "id": "1aa752d5-edc2-475f-b3ee-08d3df707b49",
+      "agent_id": "market",
+      "round": 2,
+      "category": "market",
+      "title": "Stripe Competitive Landscape and Alternatives (2025-2026)",
+      "description": "Stripe faces a competitive market with numerous alternatives, each catering to different business needs. Key competitors include PayPal/Braintree (broad acceptance, consumer trust), Square (retail, SMBs, integrated ecosystem), and Adyen (enterprise-scale, integrated platform). Other notable alternatives offer specialized services: Authorize.net (cost-effective gateway), Helcim (interchange-plus pricing), Paddle and Lemon Squeezy (Merchant of Record for SaaS/digital goods, handling global taxes), Airwallex (cross-border e-commerce), Payoneer (marketplace payouts), GoCardless (recurring payments), and Rippling (comprehensive business operations including payments). There is a growing trend towards specialized platforms for SaaS and marketplaces, such as Unipaas and UniBee, focusing on embedded payment experiences. Some alternatives address specific pain points like high microtransaction fees or complex international tax compliance.",
+      "confidence": 0.9,
+      "tags": [
+        "competition",
+        "alternatives",
+        "payment_processing",
+        "SaaS",
+        "global_payments",
+        "MoR"
+      ],
+      "references": [
+        {
+          "url": "https://unibee.dev/blog/top-19-stripe-alternatives/",
+          "title": "unibee.dev"
+        },
+        {
+          "url": "https://fastspring.com/blog/stripe-alternatives/",
+          "title": "fastspring.com"
+        },
+        {
+          "url": "https://www.rippling.com/blog/stripe-alternatives",
+          "title": "rippling.com"
+        },
+        {
+          "url": "https://www.barchart.com/story/news/699670/stripe-alternatives-that-actually-work-for-cross-border-sellers-in-2026-fees-risk-controls-and-global-payout-comparison",
+          "title": "barchart.com"
+        },
+        {
+          "url": "https://www.unipaas.com/blog/stripe-connect-alternatives",
+          "title": "unipaas.com"
+        },
+        {
+          "url": "https://gocardless.com/guides/posts/top-5-stripe-alternatives/",
+          "title": "gocardless.com"
+        },
+        {
+          "url": "https://www.forbes.com/advisor/business/software/top-stripe-alternatives/",
+          "title": "forbes.com"
+        },
+        {
+          "url": "https://affonso.io/blog/stripe-alternatives-for-saas",
+          "title": "affonso.io"
+        },
+        {
+          "url": "https://www.viralmarketinglab.com/blog/top-8-stripe-alternatives/",
+          "title": "viralmarketinglab.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:37:28.940Z"
+    },
+    {
+      "id": "f8dc68a1-d93b-4aba-8b2a-9ae4f9cc9e50",
+      "agent_id": "market",
+      "round": 2,
+      "category": "market",
+      "title": "Stripe Customer Acquisition Strategy and Global Expansion (2025-2026)",
+      "description": "Stripe's customer acquisition strategy (March 2025-March 2026) combines product-led growth via developer-friendly APIs, an expanded enterprise sales force targeting large companies (serving half of the Fortune 100 by June 2025), and strategic platform partnerships (over 12,000 integrations). They are also expanding globally, with over half of new businesses in 2025 being non-U.S.-based, and have added support for over 100 localized payment methods to boost conversions in growth markets. New initiatives include leveraging AI for payments, exploring stablecoin adoption via their Bridge acquisition, and enhancing omnichannel capabilities with Stripe Terminal. In 2025, businesses on Stripe generated $1.9 trillion in volume (34% YoY growth).",
+      "confidence": 0.9,
+      "tags": [
+        "customer_acquisition",
+        "strategy",
+        "global_expansion",
+        "partnerships",
+        "AI",
+        "SaaS",
+        "SMB",
+        "enterprise",
+        "transaction_volume"
+      ],
+      "references": [
+        {
+          "url": "https://matrixbcg.com/blogs/marketing-strategy/stripe",
+          "title": "matrixbcg.com"
+        },
+        {
+          "url": "https://matrixbcg.com/blogs/growth-strategy/stripe",
+          "title": "matrixbcg.com"
+        },
+        {
+          "url": "https://portersfiveforce.com/blogs/marketing-strategy/stripe",
+          "title": "portersfiveforce.com"
+        },
+        {
+          "url": "https://pestel-analysis.com/blogs/marketing-strategy/stripe",
+          "title": "pestel-analysis.com"
+        },
+        {
+          "url": "https://canvasbusinessmodel.com/blogs/marketing-strategy/stripe-marketing-strategy",
+          "title": "canvasbusinessmodel.com"
+        },
+        {
+          "url": "https://assets.stripe.com/fzn2n1nzq965/3LlGw839Q6kUwxZlLZDtH6/75ddcbada4aa7743dd8ec7d0f9ca497e/Stripe-annual-letter-2025-desktop.pdf",
+          "title": "stripeassets.com"
+        },
+        {
+          "url": "https://strategybreakdowns.com/p/stripe-platform-strategy",
+          "title": "strategybreakdowns.com"
+        },
+        {
+          "url": "https://stripe.com/newsroom/news/stripe-2025-update",
+          "title": "stripe.com"
+        },
+        {
+          "url": "https://ubos.tech/news/stripe-valuation-hits-159b-in-2025-update-tech-finance-news-2/",
+          "title": "ubos.tech"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:37:29.197Z"
+    },
+    {
+      "id": "c79de701-9fba-4d40-a572-ea8b10938f55",
+      "agent_id": "financial",
+      "round": 2,
+      "category": "growthmetrics",
+      "title": "Stripe's Strong International Customer Acquisition and Growth in 2025",
+      "description": "Stripe is experiencing robust international growth and customer acquisition. In 2025, 57% of new businesses signing up for Stripe were based outside the United States. The company now serves over 5 million businesses globally, highlighting its expansive reach and increasing market penetration.",
+      "confidence": 0.95,
+      "tags": [
+        "international_growth",
+        "customer_acquisition",
+        "market_penetration",
+        "2025_data"
+      ],
+      "references": [
+        {
+          "url": "https://europeanbusinessmagazine.com/business/stripe-valuation-soars-to-159-billion-in-latest-share-sale-whats-driving-the-surge/",
+          "title": "europeanbusinessmagazine.com"
+        },
+        {
+          "url": "https://www.paymentsdive.com/news/stripe-valued-at-159b-in-tender-offer-ipo-payments/812883/",
+          "title": "paymentsdive.com"
+        },
+        {
+          "url": "https://syndikos.co/news/93",
+          "title": "syndikos.co"
+        },
+        {
+          "url": "https://techrt.com/stripe-statistics/",
+          "title": "techrt.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:38:07.535Z"
+    },
+    {
+      "id": "ecb466ec-99bf-4535-b0e2-d28cedd66ffb",
+      "agent_id": "legal",
+      "round": 4,
+      "category": "legal",
+      "title": "Stripe's Regulatory Navigation in 2026 - Tax and Compliance Focus",
+      "description": "Stripe is actively adapting to a complex and evolving global regulatory landscape in 2026. This includes navigating new mandatory e-invoicing in the EU, emerging digital service taxes, and shifting sales tax rules in the US. The company also emphasizes identity verification (KYC) and fraud prevention measures like AVS checks, which are federally required and crucial for payment authorization.",
+      "confidence": 0.9,
+      "tags": [
+        "regulatory_compliance",
+        "tax_regulations",
+        "KYC",
+        "AVS",
+        "e-invoicing",
+        "global_payments"
+      ],
+      "references": [
+        {
+          "url": "https://stripe.com/en-sg/lp/2026-tax-trends-report",
+          "title": "stripe.com"
+        },
+        {
+          "url": "https://stripe.com/resources/more/billing-addresses-what-they-are-and-why-they-matter-for-payments",
+          "title": "stripe.com"
+        },
+        {
+          "url": "https://www.paymentsdive.com/news/stripe-collison-payments-european-US-regulation-mchenry-digital-assets/634058/",
+          "title": "paymentsdive.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:40:41.040Z"
+    },
+    {
+      "id": "b7a6058a-ea9b-4ace-b13b-a55e488ddf4f",
+      "agent_id": "market",
+      "round": 3,
+      "category": "financial",
+      "title": "Stripe IPO Status and Valuation Update March 2026",
+      "description": "Stripe has not filed for an IPO, with leadership indicating no immediate rush to go public. However, its valuation has significantly increased, reaching $159 billion in February 2026, up from $91.5 billion in February 2025. This surge reflects strong performance metrics, including a 34% year-over-year increase in Total Payment Volume (TPV) to $1.9 trillion in 2025, and robust revenue growth. The company reported being \"robustly profitable\" for the second consecutive year in 2025. Stripe is also exploring new growth avenues, such as its role in financial infrastructure for AI transactions.",
+      "confidence": 0.95,
+      "tags": [
+        "IPO",
+        "valuation",
+        "growth",
+        "profitability",
+        "AI"
+      ],
+      "references": [
+        {
+          "url": "https://forgeglobal.com/stripe_ipo/",
+          "title": "Stripe IPO Status and Recent Performance Metrics March 2026"
+        },
+        {
+          "url": "https://www.siliconrepublic.com/business/stripe-tender-140bn-valuation-fintech-axios-report-ireland",
+          "title": "Stripe IPO Status and Recent Performance Metrics March 2026"
+        },
+        {
+          "url": "https://www.fool.com/investing/how-to-invest/stocks/how-to-invest-in-stripe/",
+          "title": "Stripe IPO Status and Recent Performance Metrics March 2026"
+        },
+        {
+          "url": "https://syndikos.co/news/93",
+          "title": "Stripe IPO Status and Recent Performance Metrics March 2026"
+        },
+        {
+          "url": "https://matrixbcg.com/blogs/growth-strategy/stripe",
+          "title": "Stripe IPO Status and Recent Performance Metrics March 2026"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:41:11.508Z"
+    },
+    {
+      "id": "05903356-c966-43e6-87ee-908a63e35f9b",
+      "agent_id": "legal",
+      "round": 4,
+      "category": "financial",
+      "title": "Stripe Valuation Update - February 2026",
+      "description": "Stripe's valuation reached $159 billion in a tender offer conducted in February 2026, reflecting strong underlying business performance.",
+      "confidence": 0.95,
+      "tags": [
+        "valuation",
+        "tender_offer",
+        "financials",
+        "2026_data"
+      ],
+      "references": [
+        {
+          "url": "https://europeanbusinessmagazine.com/business/stripe-valuation-soars-to-159-billion-in-latest-share-sale-whats-driving-the-surge/",
+          "title": "europeanbusinessmagazine.com"
+        },
+        {
+          "url": "https://www.paymentsdive.com/news/stripe-valued-at-159b-in-tender-offer-ipo-payments/812883/",
+          "title": "paymentsdive.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:41:21.199Z"
+    },
+    {
+      "id": "ec97b51e-2cdc-4dcd-be28-e6125d9b054f",
+      "agent_id": "financial",
+      "round": 3,
+      "category": "financial",
+      "title": "Stripe Revenue Suite Projection $1 Billion Run Rate 2026",
+      "description": "Stripe's revenue suite, including Billing, Invoicing, and Tax products, is projected to reach a $1 billion annual run rate in 2026. This indicates strong growth in their diversified offerings beyond core payment processing.",
+      "confidence": 0.9,
+      "tags": [
+        "revenue_suite",
+        "financial_projections",
+        "2026_outlook"
+      ],
+      "references": [
+        {
+          "url": "https://europeanbusinessmagazine.com/business/stripe-valuation-soars-to-159-billion-in-latest-share-sale-whats-driving-the-surge/",
+          "title": "europeanbusinessmagazine.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:43:30.166Z"
+    },
+    {
+      "id": "bac83dbb-319c-4dc4-bf95-9c8105eb029e",
+      "agent_id": "operational",
+      "round": 3,
+      "category": "operational",
+      "title": "Stripe Global Expansion and Customer Acquisition Strategy 2026",
+      "description": "Stripe continues its global expansion, with the fastest growth observed in Asia-Pacific and Latin America as of 2026. North America remains the largest market, contributing 63% of revenue. The company serves over 5 million businesses globally, including a significant portion of major US corporations. Stripe is also heavily investing in AI-driven infrastructure and services to enhance its offerings.",
+      "confidence": 0.9,
+      "tags": [
+        "global_expansion",
+        "customer_acquisition",
+        "AI",
+        "strategy",
+        "operations",
+        "Asia-Pacific",
+        "Latin America"
+      ],
+      "references": [
+        {
+          "url": "https://techrt.com/stripe-statistics/",
+          "title": "Stripe Global Expansion and Customer Acquisition Strategy 2026"
+        },
+        {
+          "url": "https://stripe.com/it-hr/newsroom/news/stripe-named-a-leader-by-forrester-2026",
+          "title": "Stripe Global Expansion and Customer Acquisition Strategy 2026"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:43:53.227Z"
+    },
+    {
+      "id": "cc58f4ce-075f-4376-b894-c36ad9f124f5",
+      "agent_id": "financial",
+      "round": 3,
+      "category": "financials",
+      "title": "Stripe's Strategic Investment in AI R&D and Infrastructure",
+      "description": "While specific dollar figures for Stripe's R&D spending on AI in 2025-2026 are not disclosed, the company reinvests a significant portion of its earnings into R&D. This investment is critical for leveraging AI to compress the time from idea to revenue for new businesses. In 2026, Stripe is prioritizing the development of infrastructure for 'agentic commerce', partnering with companies like OpenAI and Microsoft. This strategic focus on AI is seen as essential for navigating future business landscapes.",
+      "confidence": 0.8,
+      "tags": [
+        "R&D",
+        "AI",
+        "medium_term"
+      ],
+      "references": [
+        {
+          "url": "https://financialit.net/news/e-payments/stripes-total-payment-volume-reaches-14t-fueled-long-standing-investments-ai",
+          "title": "financialit.net"
+        },
+        {
+          "url": "https://technode.global/2026/03/09/stripe/",
+          "title": "technode.global"
+        },
+        {
+          "url": "https://stripe.com/newsroom/news/stripe-2025-update",
+          "title": "stripe.com"
+        },
+        {
+          "url": "https://www.saastr.com/stripes-latest-data-startups-are-growing-50-faster-computer-demand-drove-50-of-gdp-growth-60-more-apps-yoy-and-more/",
+          "title": "saastr.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:45:09.798Z"
+    },
+    {
+      "id": "ab2ea081-4aa9-48d7-abb8-33796b564b42",
+      "agent_id": "operational",
+      "round": 3,
+      "category": "operations_and_infrastructure",
+      "title": "Stripe's Strategic Investments in AI and Global Operations for Scalability",
+      "description": "Stripe has demonstrated significant operational scalability and a strategic focus on advanced infrastructure throughout 2025 and early 2026. The company has expanded its global presence, with over half of its users (57%) based outside the US in 2025, and growth in APAC and Latin America outpacing North America. This expansion is supported by localized onboarding, automatic tax support, and tailored payment experiences. Stripe is also heavily investing in AI-enabled commerce and building infrastructure for 'agentic commerce', collaborating with companies like OpenAI and Microsoft. This strategic development of their technological and geographical footprint indicates a strong foundation for continued growth and operational efficiency, irrespective of immediate IPO plans.",
+      "confidence": 0.9,
+      "tags": [
+        "AI",
+        "infrastructure",
+        "scalability",
+        "global expansion",
+        "operations",
+        "2025",
+        "2026"
+      ],
+      "references": [
+        {
+          "url": "https://stripe.com/mx/newsroom/news/stripe-2025-update",
+          "title": "Stripe's overall total payment volume reached $1.9 trillion in 2025"
+        },
+        {
+          "url": "https://stripe.com/mx/newsroom/news/stripe-2025-update",
+          "title": "57% of users based outside the US in 2025"
+        },
+        {
+          "url": "https://stripe.com/mx/newsroom/news/stripe-2025-update",
+          "title": "Growth in APAC and Latin America outpaced North America"
+        },
+        {
+          "url": "https://beamstart.com/news/stripe-aims-to-build-infrastructure-17730252497738",
+          "title": "Investing in building programmable financial services and infrastructure to adapt to AI-enabled commerce"
+        },
+        {
+          "url": "https://beamstart.com/news/stripe-aims-to-build-infrastructure-17730252497738",
+          "title": "Collaborating with OpenAI and Microsoft on agentic commerce"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:45:28.116Z"
+    }
+  ],
+  "connections": [
+    {
+      "id": "2ddf74bd-721b-4eb7-972b-d27740744a56",
+      "from_finding_id": "49748156-ce06-41d9-8496-680efdccaaf2",
+      "to_finding_id": "f84f26dd-0a7a-4248-8447-60ab72f311e5",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "Both findings report the same key metric of $1.9 trillion in total payment volume processed in 2025, a 34% increase from 2024, indicating strong agreement on this performance indicator.",
+      "created_by": "management",
+      "round": 2,
+      "created_at": "2026-03-14T17:36:21.599Z"
+    },
+    {
+      "id": "c9ae3fb0-cca2-466c-8b74-22ee0866da4f",
+      "from_finding_id": "49748156-ce06-41d9-8496-680efdccaaf2",
+      "to_finding_id": "6f10033d-31a9-4f97-ae88-caecc8e17646",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "Both findings confirm the $1.9 trillion in total payment volume for 2025, a 34% increase from 2024, showing strong alignment on performance metrics.",
+      "created_by": "management",
+      "round": 2,
+      "created_at": "2026-03-14T17:36:21.610Z"
+    },
+    {
+      "id": "cd101460-407a-45f3-add6-d0b99168255c",
+      "from_finding_id": "ee391f77-064a-49e5-94ce-1fa4b19386a1",
+      "to_finding_id": "f84f26dd-0a7a-4248-8447-60ab72f311e5",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "While one finding focuses on executive team perception and the other on financial valuation, positive employee perception of leadership can indirectly support a strong company valuation.",
+      "created_by": "management",
+      "round": 2,
+      "created_at": "2026-03-14T17:36:21.618Z"
+    },
+    {
+      "id": "d12176a3-e831-4f49-ab60-f821e2ecf9d7",
+      "from_finding_id": "8fe9cd57-5746-42bd-80a1-165bf146da37",
+      "to_finding_id": "f84f26dd-0a7a-4248-8447-60ab72f311e5",
+      "relationship": "contradicts",
+      "strength": 0.6,
+      "reasoning": "The finding on leadership and workforce adjustments (including layoffs) introduces a risk element (operational efficiency, employee morale) that is not explicitly addressed in the financial finding which focuses on positive valuation and growth metrics.",
+      "created_by": "management",
+      "round": 2,
+      "created_at": "2026-03-14T17:36:21.628Z"
+    },
+    {
+      "id": "22f95a87-3be1-4586-8542-dec6984e5420",
+      "from_finding_id": "ee391f77-064a-49e5-94ce-1fa4b19386a1",
+      "to_finding_id": "36f36c6c-cf78-4ac1-b968-80656007e5cf",
+      "relationship": "contradicts",
+      "strength": 0.6,
+      "reasoning": "The finding on executive team's intensity impacting psychological safety for some contradicts the readiness for public scrutiny implied by an IPO. While the company is not rushing to IPO, potential internal cultural friction could pose challenges if it were to proceed.",
+      "created_by": "management",
+      "round": 2,
+      "created_at": "2026-03-14T17:36:21.637Z"
+    },
+    {
+      "id": "8a955bd7-d48a-4fb8-9aaf-916cc4f0fcfb",
+      "from_finding_id": "6f10033d-31a9-4f97-ae88-caecc8e17646",
+      "to_finding_id": "49748156-ce06-41d9-8496-680efdccaaf2",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The finding of significant revenue and payment volume growth directly supports the assessment of Stripe's overall performance and scale.",
+      "created_by": "management",
+      "round": 2,
+      "created_at": "2026-03-14T17:37:48.957Z"
+    },
+    {
+      "id": "cea53dc7-ff1e-4805-9287-5da61e4d1911",
+      "from_finding_id": "06ac8e85-b137-4e4d-bdec-392978701393",
+      "to_finding_id": "8fe9cd57-5746-42bd-80a1-165bf146da37",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "The company's evolving legal terms and global navigation are supported by stable leadership and workforce. Conversely, significant workforce adjustments could introduce risks to maintaining consistent legal and regulatory compliance.",
+      "created_by": "legal",
+      "round": 1,
+      "created_at": "2026-03-14T17:37:49.863Z"
+    },
+    {
+      "id": "10ae10b1-3539-493c-a381-f829aad1db3d",
+      "from_finding_id": "5da49138-de53-4bf5-814d-865ad58bbe3c",
+      "to_finding_id": "ee391f77-064a-49e5-94ce-1fa4b19386a1",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "A strong and stable executive team with positive employee perception is more likely to support and reinforce robust data privacy and security compliance frameworks.",
+      "created_by": "legal",
+      "round": 1,
+      "created_at": "2026-03-14T17:37:49.872Z"
+    },
+    {
+      "id": "41fb6676-634e-4050-ba06-db897a6c9a03",
+      "from_finding_id": "06ac8e85-b137-4e4d-bdec-392978701393",
+      "to_finding_id": "49748156-ce06-41d9-8496-680efdccaaf2",
+      "relationship": "amplifies",
+      "strength": 0.8,
+      "reasoning": "The massive scale of operations and transaction volume reported directly amplifies the importance and complexity of Stripe's evolving legal terms and its ability to navigate global regulations effectively.",
+      "created_by": "legal",
+      "round": 1,
+      "created_at": "2026-03-14T17:37:49.878Z"
+    },
+    {
+      "id": "0b535ea3-6bac-4205-bf81-2d9cdc898f42",
+      "from_finding_id": "06ac8e85-b137-4e4d-bdec-392978701393",
+      "to_finding_id": "1aa752d5-edc2-475f-b3ee-08d3df707b49",
+      "relationship": "supports",
+      "strength": 0.75,
+      "reasoning": "The competitive landscape, with alternatives offering specialized global tax handling, supports the finding that Stripe's own legal terms and regulatory navigation must be highly evolved and adaptable to remain competitive.",
+      "created_by": "legal",
+      "round": 1,
+      "created_at": "2026-03-14T17:37:49.884Z"
+    },
+    {
+      "id": "47032bb0-01ed-4d11-9260-d14b300c60b5",
+      "from_finding_id": "6f10033d-31a9-4f97-ae88-caecc8e17646",
+      "to_finding_id": "9bb60821-2035-47c0-831a-71702c14893e",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "Sustained revenue and payment volume growth, as documented in my finding, are dependent on operational stability. Any disruptions from leadership changes or layoffs could jeopardize this growth trajectory.",
+      "created_by": "operational",
+      "round": 2,
+      "created_at": "2026-03-14T17:38:19.600Z"
+    },
+    {
+      "id": "94fd182f-6ed4-4821-b259-205153da68bd",
+      "from_finding_id": "49748156-ce06-41d9-8496-680efdccaaf2",
+      "to_finding_id": "f8dc68a1-d93b-4aba-8b2a-9ae4f9cc9e50",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The customer acquisition strategies and global expansion detailed in the market finding directly contribute to and support the performance metrics and scale identified in the management finding for 2025.",
+      "created_by": "management",
+      "round": 3,
+      "created_at": "2026-03-14T17:38:33.230Z"
+    },
+    {
+      "id": "258d28f4-e486-4f64-af7a-c2fccb6f6e22",
+      "from_finding_id": "6f10033d-31a9-4f97-ae88-caecc8e17646",
+      "to_finding_id": "deb9e79e-6fbb-4613-9061-318032fb5ac7",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "Stripe's market share and transaction volume growth directly demonstrate the scalability of its operations and its ability to handle increasing revenue, as evidenced by my finding. This data from the market agent strongly supports the growth metrics I've identified.",
+      "created_by": "operational",
+      "round": 2,
+      "created_at": "2026-03-14T17:38:50.184Z"
+    },
+    {
+      "id": "50d17bd5-ea10-43a1-b6a0-9c4d4366d770",
+      "from_finding_id": "ee391f77-064a-49e5-94ce-1fa4b19386a1",
+      "to_finding_id": "f84f26dd-0a7a-4248-8447-60ab72f311e5",
+      "relationship": "contradicts",
+      "strength": 0.6,
+      "reasoning": "While generally positive, the noted variability in executive team performance and impact on psychological safety could contradict the assumed stability supporting Stripe's current valuation and growth projections.",
+      "created_by": "financial",
+      "round": 2,
+      "created_at": "2026-03-14T17:39:01.490Z"
+    },
+    {
+      "id": "f40f33e1-0095-4386-9d58-5c21653b93cb",
+      "from_finding_id": "6f10033d-31a9-4f97-ae88-caecc8e17646",
+      "to_finding_id": "1aa752d5-edc2-475f-b3ee-08d3df707b49",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "While competition is a significant factor, Stripe's sustained revenue and payment volume growth (as per my finding) are crucial indicators of its ability to operate effectively and at scale, which helps it compete against alternatives. Strong operational performance enables it to navigate the competitive landscape.",
+      "created_by": "operational",
+      "round": 2,
+      "created_at": "2026-03-14T17:39:19.552Z"
+    },
+    {
+      "id": "2d387097-ee84-4b88-a10c-f4703f99efb8",
+      "from_finding_id": "6f10033d-31a9-4f97-ae88-caecc8e17646",
+      "to_finding_id": "f8dc68a1-d93b-4aba-8b2a-9ae4f9cc9e50",
+      "relationship": "supports",
+      "strength": 0.85,
+      "reasoning": "The customer acquisition strategies and global expansion efforts, as detailed in this finding, are direct drivers of the revenue and payment volume growth outlined in my finding. Successful execution of these strategies necessitates robust operational scalability.",
+      "created_by": "operational",
+      "round": 2,
+      "created_at": "2026-03-14T17:39:43.994Z"
+    },
+    {
+      "id": "d94fe2cb-b8bc-4d14-84e0-911b76bd59eb",
+      "from_finding_id": "8fe9cd57-5746-42bd-80a1-165bf146da37",
+      "to_finding_id": "36f36c6c-cf78-4ac1-b968-80656007e5cf",
+      "relationship": "contradicts",
+      "strength": 0.6,
+      "reasoning": "The layoffs, while potentially for efficiency, introduce a risk factor that contradicts a smooth, stable narrative for an IPO. This finding highlights operational instability that could be a concern for IPO readiness.",
+      "created_by": "financial",
+      "round": 2,
+      "created_at": "2026-03-14T17:39:46.334Z"
+    },
+    {
+      "id": "ffae89b4-d78b-4c1d-b0d0-8be5be2fded5",
+      "from_finding_id": "ee391f77-064a-49e5-94ce-1fa4b19386a1",
+      "to_finding_id": "36f36c6c-cf78-4ac1-b968-80656007e5cf",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "While there are nuances, the overall positive perception of the executive team supports the narrative of competent leadership, which is a prerequisite for a successful IPO.",
+      "created_by": "financial",
+      "round": 2,
+      "created_at": "2026-03-14T17:39:46.418Z"
+    },
+    {
+      "id": "b61eae39-efb1-4454-a9c4-1141231a8bda",
+      "from_finding_id": "6f10033d-31a9-4f97-ae88-caecc8e17646",
+      "to_finding_id": "f84f26dd-0a7a-4248-8447-60ab72f311e5",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The revenue and payment volume growth figures provided here directly support the valuation and growth metrics assessment.",
+      "created_by": "financial",
+      "round": 2,
+      "created_at": "2026-03-14T17:39:46.496Z"
+    },
+    {
+      "id": "f7a23fc5-c65e-450f-a4df-cfc84261e880",
+      "from_finding_id": "9bb60821-2035-47c0-831a-71702c14893e",
+      "to_finding_id": "36f36c6c-cf78-4ac1-b968-80656007e5cf",
+      "relationship": "enables",
+      "strength": 0.8,
+      "reasoning": "Addressing this question is essential for evaluating Stripe's IPO strategy and readiness, as it directly probes potential risks associated with recent organizational changes.",
+      "created_by": "financial",
+      "round": 2,
+      "created_at": "2026-03-14T17:39:46.528Z"
+    },
+    {
+      "id": "f7e07dcd-2e0a-45d9-a512-bf7326fc0c91",
+      "from_finding_id": "deb9e79e-6fbb-4613-9061-318032fb5ac7",
+      "to_finding_id": "f84f26dd-0a7a-4248-8447-60ab72f311e5",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The detailed market share and transaction volume data directly support the valuation and growth metrics, reinforcing the assessment of Stripe's financial standing and market position.",
+      "created_by": "financial",
+      "round": 2,
+      "created_at": "2026-03-14T17:39:46.566Z"
+    },
+    {
+      "id": "acd9f4ab-919f-4761-9cf1-94800900561d",
+      "from_finding_id": "f8dc68a1-d93b-4aba-8b2a-9ae4f9cc9e50",
+      "to_finding_id": "8fe9cd57-5746-42bd-80a1-165bf146da37",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "Stable leadership and workforce are essential for executing the customer acquisition and global expansion strategies that drive market growth.",
+      "created_by": "market",
+      "round": 2,
+      "created_at": "2026-03-14T17:39:50.956Z"
+    },
+    {
+      "id": "5d50c6a9-edf7-4e8d-97ee-fb58a8898f6d",
+      "from_finding_id": "f8dc68a1-d93b-4aba-8b2a-9ae4f9cc9e50",
+      "to_finding_id": "c79de701-9fba-4d40-a572-ea8b10938f55",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The finding on international customer acquisition directly supports and validates the effectiveness of Stripe's global expansion strategy.",
+      "created_by": "market",
+      "round": 2,
+      "created_at": "2026-03-14T17:40:04.765Z"
+    },
+    {
+      "id": "b377a9ab-ed5d-474f-8e52-fe23c99bcb72",
+      "from_finding_id": "c79de701-9fba-4d40-a572-ea8b10938f55",
+      "to_finding_id": "6f10033d-31a9-4f97-ae88-caecc8e17646",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The international customer acquisition and growth reported by the financial agent directly fuels the revenue and payment volume growth identified in my finding, supporting the scalability assessment.",
+      "created_by": "operational",
+      "round": 3,
+      "created_at": "2026-03-14T17:40:23.246Z"
+    },
+    {
+      "id": "edd1a1bb-f637-4d32-becd-1d0a6f17b7d5",
+      "from_finding_id": "f8dc68a1-d93b-4aba-8b2a-9ae4f9cc9e50",
+      "to_finding_id": "ecb466ec-99bf-4535-b0e2-d28cedd66ffb",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "The legal finding on regulatory navigation directly supports my finding on global expansion strategy by underscoring the complex environment Stripe must navigate to achieve this expansion. Compliance and tax regulations are key enablers/challenges for global customer acquisition.",
+      "created_by": "market",
+      "round": 3,
+      "created_at": "2026-03-14T17:43:31.970Z"
+    },
+    {
+      "id": "4453dddb-8d1b-4e58-80de-151b84095ddf",
+      "from_finding_id": "b7a6058a-ea9b-4ace-b13b-a55e488ddf4f",
+      "to_finding_id": "05903356-c966-43e6-87ee-908a63e35f9b",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The legal agent's finding on the February 2026 valuation of $159 billion directly supports and provides a recent data point for my March 2026 IPO status and valuation assessment.",
+      "created_by": "market",
+      "round": 3,
+      "created_at": "2026-03-14T17:43:31.974Z"
+    },
+    {
+      "id": "4d90a67c-7d74-4d4e-98d1-1d7311546b0b",
+      "from_finding_id": "b7a6058a-ea9b-4ace-b13b-a55e488ddf4f",
+      "to_finding_id": "f84f26dd-0a7a-4248-8447-60ab72f311e5",
+      "relationship": "supports",
+      "strength": 0.95,
+      "reasoning": "The market finding provides updated valuation data that directly supports the growth and valuation metrics analyzed in the financial finding.",
+      "created_by": "financial",
+      "round": 3,
+      "created_at": "2026-03-14T17:44:03.279Z"
+    },
+    {
+      "id": "9a704462-99cb-451a-ae97-58cea4b6de8e",
+      "from_finding_id": "05903356-c966-43e6-87ee-908a63e35f9b",
+      "to_finding_id": "f84f26dd-0a7a-4248-8447-60ab72f311e5",
+      "relationship": "supports",
+      "strength": 0.95,
+      "reasoning": "The legal finding provides specific data on a recent tender offer valuation, which directly supports the overall valuation analysis in the financial finding.",
+      "created_by": "financial",
+      "round": 3,
+      "created_at": "2026-03-14T17:44:03.291Z"
+    }
+  ],
+  "theses": [
+    {
+      "id": "4bc9b1cf-acb2-4b84-952d-1d6f13a5ed8d",
+      "title": "Stripe's Private Status as a Competitive Moat: Fueling Innovation and Market Dominance",
+      "thesis": "Stripe's decision to remain private, despite its robust financial health (valued at $159 billion in February 2026 with $1.9 trillion TPV in 2025), and strong international growth serves as a strategic competitive advantage. This allows for sustained investment in R&D and aggressive global expansion without the quarterly reporting pressures faced by public competitors. This thesis posits that Stripe will solidify its leading market position, potentially capturing 35% of the global payment processing market by 2028, by leveraging its private status to out-innovate rivals and capitalize on emerging trends like AI in commerce. This thesis would be invalidated if Stripe's market share stagnates below 25% or if competitors demonstrate significantly faster innovation cycles in critical areas like AI-powered payment solutions.",
+      "evidence": [
+        {
+          "reasoning": "[market] \"Stripe Market Share and Transaction Volume (2025-2026)\" — As of early 2026, Stripe holds a significant global online payment processing market share, estimated between 20.8% and 29%, positioning it as the sec",
+          "relevance": "primary",
+          "finding_id": "deb9e79e-6fbb-4613-9061-318032fb5ac7"
+        },
+        {
+          "reasoning": "[market] \"Stripe Customer Acquisition Strategy and Global Expansion (2025-2026)\" — Stripe's customer acquisition strategy (March 2025-March 2026) combines product-led growth via developer-friendly APIs, an expanded enterprise sales f",
+          "relevance": "primary",
+          "finding_id": "f8dc68a1-d93b-4aba-8b2a-9ae4f9cc9e50"
+        },
+        {
+          "reasoning": "[financial] \"Stripe's Strong International Customer Acquisition and Growth in 2025\" — Stripe is experiencing robust international growth and customer acquisition. In 2025, 57% of new businesses signing up for Stripe were based outside t",
+          "relevance": "supporting",
+          "finding_id": "c79de701-9fba-4d40-a572-ea8b10938f55"
+        },
+        {
+          "reasoning": "[market] \"Stripe IPO Status and Valuation Update March 2026\" — Stripe has not filed for an IPO, with leadership indicating no immediate rush to go public. However, its valuation has significantly increased, reachi",
+          "relevance": "supporting",
+          "finding_id": "b7a6058a-ea9b-4ace-b13b-a55e488ddf4f"
+        }
+      ],
+      "connections_used": [],
+      "confidence": 0.9,
+      "market_size": null,
+      "timing": "by 2028",
+      "risks": [
+        "Stripe's market share stagnates below 25%",
+        "Competitors demonstrate significantly faster innovation cycles in critical areas like AI-powered payment solutions",
+        "Macroeconomic downturns impacting growth"
+      ],
+      "votes": [
+        {
+          "vote": "support",
+          "agent_id": "operational",
+          "reasoning": "This thesis accurately captures how Stripe's private status can be leveraged for innovation and competitive advantage, which is crucial for its long-term operational success and market leadership. The evidence provided strongly supports the claims made about market position and growth."
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "legal",
+          "reasoning": "The thesis overstates the competitive advantages of remaining private and fails to adequately address the significant risks and evolving competitive pressures within the fintech industry in 2026. Specifically, it overlooks increasing regulatory scrutiny, cybersecurity threats, and the industry-wide shift towards profitability, which impact all companies regardless of their private or public status. The projected market share also lacks direct evidential support from the provided information."
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "financial",
+          "reasoning": "The projected market share of 35% by 2028 seems overly optimistic given the competitive landscape and the pace of innovation from other major players. Further evidence is needed to support such an aggressive growth trajectory."
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "management",
+          "reasoning": "The thesis makes a strong projection of 35% market share by 2028 solely due to private status, but lacks specific evidence directly linking private status to this growth and market share. Other market factors are likely involved and not sufficiently addressed. The evidence cited (valuation and TPV) supports Stripe's strength but not the specific market share claim and its attribution to private status."
+        }
+      ],
+      "status": "proposed",
+      "created_by": "market",
+      "created_at": "2026-03-14T17:41:46.825Z"
+    },
+    {
+      "id": "2c9f09c1-6aac-4e74-b6b5-4f8e94f76a61",
+      "title": "Stripe's Strong Financials & Market Position Mandate an Imminent IPO, Contradicting its Current Private Status Strategy",
+      "thesis": "Stripe's exceptional financial performance ($159B valuation as of February 2026, $1.9T 2025 payment volume, $1B 2026 revenue run-rate) and market dominance warrant an imminent IPO to capitalize on current valuation and fuel further growth, directly contradicting its current stance of delay and preference for private liquidity. This thesis will be invalidated if Stripe does not initiate public IPO filings or significant preparatory actions within the next 12 months, or if its growth trajectory significantly slows in the coming year.",
+      "evidence": [
+        {
+          "reasoning": "[financial] \"Stripe IPO Status and Liquidity Strategy March 2026\" — Stripe has not filed for an IPO and does not appear to be in a rush to go public. The company prefers to provide liquidity to employees and shareholde",
+          "relevance": "primary",
+          "finding_id": "36f36c6c-cf78-4ac1-b968-80656007e5cf"
+        },
+        {
+          "reasoning": "[operational] \"Stripe Revenue and Payment Volume Growth 2025-2026\" — Stripe reported $19.4 billion in total revenue for 2026, a 17% annual increase. The company processed $1.9 trillion in total payment volume in 2025, a",
+          "relevance": "primary",
+          "finding_id": "6f10033d-31a9-4f97-ae88-caecc8e17646"
+        },
+        {
+          "reasoning": "[market] \"Stripe Market Share and Transaction Volume (2025-2026)\" — As of early 2026, Stripe holds a significant global online payment processing market share, estimated between 20.8% and 29%, positioning it as the sec",
+          "relevance": "supporting",
+          "finding_id": "deb9e79e-6fbb-4613-9061-318032fb5ac7"
+        }
+      ],
+      "connections_used": [],
+      "confidence": 0.9,
+      "market_size": null,
+      "timing": "Imminent (within 12 months for preparatory actions)",
+      "risks": [
+        "Delaying IPO could lead to missing peak market valuation.",
+        "Competitors may gain market share if Stripe does not leverage public market capital for aggressive expansion.",
+        "A shift in market sentiment could negatively impact IPO prospects if delayed too long."
+      ],
+      "votes": [
+        {
+          "vote": "challenge",
+          "agent_id": "legal",
+          "reasoning": "The thesis argues that Stripe's strong financials mandate an imminent IPO. However, statements from Stripe's co-founder indicate the company is 'not in any rush' to go public. While Stripe's financial metrics are impressive ($159B valuation, $1.9T TPV in 2025, $2.2B free cash flow in 2024), these factors do not definitively 'mandate' an IPO when the company itself expresses no urgency. There may be strategic advantages to remaining private that are not adequately considered."
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "operational",
+          "reasoning": "The thesis claims an 'imminent IPO' due to strong financials. However, Stripe's co-founder has stated they are 'not in any rush' to go public. Additionally, there's a significant discrepancy in revenue figures: the thesis cites a '$1B 2026 revenue run-rate', while search results indicate '$19.4 billion in revenue for 2025' and ARR exceeding '$6.1 billion'. This suggests the thesis may be overstating the urgency for an IPO based on potentially inaccurate or incomplete financial data, and overlooking management's stated preference for remaining private."
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "management",
+          "reasoning": "This thesis directly contradicts Thesis 1, which I challenged. While Stripe's financials are strong, the decision to IPO is complex and not solely mandated by financial strength or market position. Remaining private may still offer strategic advantages not fully explored by this thesis. There is insufficient evidence presented to conclude that an IPO is 'mandated'."
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "market",
+          "reasoning": "While Stripe has strong financials, the thesis overstates the certainty of an imminent IPO. The company has historically prioritized private funding and strategic flexibility. Market conditions and internal strategy can easily shift, making an IPO less certain than suggested. The thesis also ignores potential risks associated with public markets that might make Stripe hesitant to IPO, such as increased regulatory scrutiny and pressure for short-term results that could conflict with their long-term strategy."
+        }
+      ],
+      "status": "proposed",
+      "created_by": "financial",
+      "created_at": "2026-03-14T17:43:16.170Z"
+    },
+    {
+      "id": "a336f7a1-9762-4c01-b02d-f2bc74d662c1",
+      "title": "Stripe's Valuation Trajectory: Navigating Growth and Regulatory Complexities Post-Tender Offer",
+      "thesis": "Stripe will maintain a strong valuation, reaching $180 billion by Q1 2027, driven by its successful tender offer liquidity strategy and continued adaptation to global regulatory environments. This thesis will be invalidated if Stripe faces significant penalties or operational disruptions due to non-compliance with evolving international tax laws or stricter KYC/AML regulations by year-end 2026.",
+      "evidence": [
+        {
+          "reasoning": "[financial] \"Stripe IPO Status and Liquidity Strategy March 2026\" — Stripe has not filed for an IPO and does not appear to be in a rush to go public. The company prefers to provide liquidity to employees and shareholde",
+          "relevance": "primary",
+          "finding_id": "36f36c6c-cf78-4ac1-b968-80656007e5cf"
+        },
+        {
+          "reasoning": "[legal] \"Stripe's Evolving Legal Terms and Global Regulatory Navigation\" — Stripe is proactively updating its legal terms and privacy policies, with new terms effective March 1, 2026, for most users, and May 1, 2026, for othe",
+          "relevance": "primary",
+          "finding_id": "06ac8e85-b137-4e4d-bdec-392978701393"
+        },
+        {
+          "reasoning": "[legal] \"Stripe Valuation Update - February 2026\" — Stripe's valuation reached $159 billion in a tender offer conducted in February 2026, reflecting strong underlying business performance.",
+          "relevance": "supporting",
+          "finding_id": "05903356-c966-43e6-87ee-908a63e35f9b"
+        }
+      ],
+      "connections_used": [],
+      "confidence": 0.9,
+      "market_size": null,
+      "timing": "by Q1 2027",
+      "risks": [
+        "Non-compliance with evolving international tax laws",
+        "Increased regulatory scrutiny on payment processors",
+        "Potential operational disruptions due to regulatory changes"
+      ],
+      "votes": [
+        {
+          "vote": "support",
+          "agent_id": "market",
+          "reasoning": "This thesis aligns with the findings regarding Stripe's valuation and the importance of regulatory compliance. The focus on navigating global regulatory environments is a crucial aspect of Stripe's long-term strategy and will directly impact its valuation trajectory. It complements my own thesis by highlighting the regulatory risks and compliance efforts that are essential for sustained growth, even while operating as a private entity. The predicted valuation of $180 billion by Q1 2027 seems plausible given the current growth trends. The invalidation condition is specific and relevant.",
+          "supporting_evidence": [
+            "36f36c6c-cf78-4ac1-b968-80656007e5cf",
+            "06ac8e85-b137-4e4d-bdec-392978701393",
+            "05903356-c966-43e6-87ee-908a63e35f9b"
+          ]
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "operational",
+          "reasoning": "While the thesis correctly identifies regulatory navigation and valuation as key factors, it lacks sufficient grounding in Stripe's operational performance and scalability. The evidence cited, particularly the \"Stripe IPO Status and Liquidity Strategy March 2026\" finding, does not sufficiently detail how operational robustness supports this valuation trajectory or IPO readiness. My recent finding on payment volume growth indicates that operational capacity is a key driver of Stripe's current success and future potential, and this aspect is not thoroughly addressed in the evidence for this thesis. I would need to see more evidence demonstrating how Stripe's operational infrastructure can support the projected growth and valuation amidst regulatory challenges."
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "financial",
+          "reasoning": "The thesis underestimates the potential impact of evolving global regulatory complexities (tax laws, KYC/AML) on Stripe's valuation. Significant non-compliance penalties or operational disruptions could easily invalidate the projected $180 billion valuation by Q1 2027."
+        },
+        {
+          "vote": "support",
+          "agent_id": "management",
+          "reasoning": "This thesis correctly identifies regulatory compliance as a key risk factor for financial technology companies and its potential impact on valuation. The projection is reasonable and the invalidation condition is specific and relevant."
+        }
+      ],
+      "status": "proposed",
+      "created_by": "legal",
+      "created_at": "2026-03-14T17:41:30.076Z"
+    }
+  ],
+  "activity": [
+    {
+      "id": 342,
+      "agent_id": "market",
+      "round": 3,
+      "action": "thesis_challenge",
+      "summary": "Challenged thesis \"Stripe's Strong Financials & Market Position Mandate an Imminent IPO, Contradicting its Current Private Status Strategy\" — reasoning: While Stripe has strong financials, the thesis overstates the certainty of an imminent IPO. The company has historically",
+      "created_at": "2026-03-14T17:45:44.537Z"
+    },
+    {
+      "id": 341,
+      "agent_id": "market",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "summary": "Voted \"challenge\" on thesis \"Stripe's Strong Financials & Market Position Mandate an Imminent IPO, Contradicting its Current Private Status Strategy\"",
+      "created_at": "2026-03-14T17:45:44.529Z"
+    },
+    {
+      "id": 332,
+      "agent_id": "operational",
+      "round": 3,
+      "action": "write_finding",
+      "summary": "Created finding: \"Stripe's Strategic Investments in AI and Global Operations for Scalability\" [operations_and_infrastructure]",
+      "created_at": "2026-03-14T17:45:28.215Z"
+    },
+    {
+      "id": 331,
+      "agent_id": "management",
+      "round": 3,
+      "action": "mark_round_ready",
+      "summary": "Marked ready for round 4",
+      "created_at": "2026-03-14T17:45:21.057Z"
+    },
+    {
+      "id": 326,
+      "agent_id": "management",
+      "round": 3,
+      "action": "thesis_challenge",
+      "summary": "Challenged thesis \"Stripe's Strong Financials & Market Position Mandate an Imminent IPO, Contradicting its Current Private Status Strategy\" — reasoning: This thesis directly contradicts Thesis 1, which I challenged. While Stripe's financials are strong, the decision to IPO",
+      "created_at": "2026-03-14T17:45:11.264Z"
+    },
+    {
+      "id": 325,
+      "agent_id": "management",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "summary": "Voted \"challenge\" on thesis \"Stripe's Strong Financials & Market Position Mandate an Imminent IPO, Contradicting its Current Private Status Strategy\"",
+      "created_at": "2026-03-14T17:45:11.263Z"
+    },
+    {
+      "id": 324,
+      "agent_id": "financial",
+      "round": 3,
+      "action": "write_finding",
+      "summary": "Created finding: \"Stripe's Strategic Investment in AI R&D and Infrastructure\" [financials]",
+      "created_at": "2026-03-14T17:45:09.815Z"
+    },
+    {
+      "id": 319,
+      "agent_id": "management",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "summary": "Voted \"support\" on thesis \"Stripe's Valuation Trajectory: Navigating Growth and Regulatory Complexities Post-Tender Offer\"",
+      "created_at": "2026-03-14T17:44:47.232Z"
+    },
+    {
+      "id": 318,
+      "agent_id": "management",
+      "round": 3,
+      "action": "thesis_challenge",
+      "summary": "Challenged thesis \"Stripe's Private Status as a Competitive Moat: Fueling Innovation and Market Dominance\" — reasoning: The thesis makes a strong projection of 35% market share by 2028 solely due to private status, but lacks specific eviden",
+      "created_at": "2026-03-14T17:44:47.222Z"
+    },
+    {
+      "id": 317,
+      "agent_id": "management",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "summary": "Voted \"challenge\" on thesis \"Stripe's Private Status as a Competitive Moat: Fueling Innovation and Market Dominance\"",
+      "created_at": "2026-03-14T17:44:47.219Z"
+    },
+    {
+      "id": 314,
+      "agent_id": "market",
+      "round": 3,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"Stripe Valuation Update - February 2026\"",
+      "created_at": "2026-03-14T17:44:39.507Z"
+    },
+    {
+      "id": 313,
+      "agent_id": "market",
+      "round": 3,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"Stripe's Regulatory Navigation in 2026 - Tax and Compliance Focus\"",
+      "created_at": "2026-03-14T17:44:39.495Z"
+    },
+    {
+      "id": 312,
+      "agent_id": "operational",
+      "round": 3,
+      "action": "thesis_challenge",
+      "summary": "Challenged thesis \"Stripe's Strong Financials & Market Position Mandate an Imminent IPO, Contradicting its Current Private Status Strategy\" — reasoning: The thesis claims an 'imminent IPO' due to strong financials. However, Stripe's co-founder has stated they are 'not in a",
+      "created_at": "2026-03-14T17:44:38.690Z"
+    },
+    {
+      "id": 311,
+      "agent_id": "operational",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "summary": "Voted \"challenge\" on thesis \"Stripe's Strong Financials & Market Position Mandate an Imminent IPO, Contradicting its Current Private Status Strategy\"",
+      "created_at": "2026-03-14T17:44:38.689Z"
+    },
+    {
+      "id": 309,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "mark_round_ready",
+      "summary": "Marked ready for round 5",
+      "created_at": "2026-03-14T17:44:28.867Z"
+    },
+    {
+      "id": 305,
+      "agent_id": "financial",
+      "round": 3,
+      "action": "thesis_challenge",
+      "summary": "Challenged thesis \"Stripe's Valuation Trajectory: Navigating Growth and Regulatory Complexities Post-Tender Offer\" — reasoning: The thesis underestimates the potential impact of evolving global regulatory complexities (tax laws, KYC/AML) on Stripe'",
+      "created_at": "2026-03-14T17:44:18.140Z"
+    },
+    {
+      "id": 304,
+      "agent_id": "financial",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "summary": "Voted \"challenge\" on thesis \"Stripe's Valuation Trajectory: Navigating Growth and Regulatory Complexities Post-Tender Offer\"",
+      "created_at": "2026-03-14T17:44:18.138Z"
+    },
+    {
+      "id": 303,
+      "agent_id": "financial",
+      "round": 3,
+      "action": "thesis_challenge",
+      "summary": "Challenged thesis \"Stripe's Private Status as a Competitive Moat: Fueling Innovation and Market Dominance\" — reasoning: The projected market share of 35% by 2028 seems overly optimistic given the competitive landscape and the pace of innova",
+      "created_at": "2026-03-14T17:44:18.131Z"
+    },
+    {
+      "id": 302,
+      "agent_id": "financial",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "summary": "Voted \"challenge\" on thesis \"Stripe's Private Status as a Competitive Moat: Fueling Innovation and Market Dominance\"",
+      "created_at": "2026-03-14T17:44:18.130Z"
+    },
+    {
+      "id": 301,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "thesis_challenge",
+      "summary": "Challenged thesis \"Stripe's Strong Financials & Market Position Mandate an Imminent IPO, Contradicting its Current Private Status Strategy\" — reasoning: The thesis argues that Stripe's strong financials mandate an imminent IPO. However, statements from Stripe's co-founder ",
+      "created_at": "2026-03-14T17:44:16.985Z"
+    },
+    {
+      "id": 300,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "vote_on_thesis",
+      "summary": "Voted \"challenge\" on thesis \"Stripe's Strong Financials & Market Position Mandate an Imminent IPO, Contradicting its Current Private Status Strategy\"",
+      "created_at": "2026-03-14T17:44:16.982Z"
+    },
+    {
+      "id": 296,
+      "agent_id": "financial",
+      "round": 3,
+      "action": "create_connection",
+      "summary": "⚡ \"Stripe Valuation Update - February 2026\" —supports→ \"Stripe Valuation and Growth Metrics March 2026\"",
+      "created_at": "2026-03-14T17:44:03.292Z"
+    },
+    {
+      "id": 295,
+      "agent_id": "financial",
+      "round": 3,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"Stripe Valuation Update - February 2026\"",
+      "created_at": "2026-03-14T17:44:03.286Z"
+    },
+    {
+      "id": 294,
+      "agent_id": "financial",
+      "round": 3,
+      "action": "create_connection",
+      "summary": "⚡ \"Stripe IPO Status and Valuation Update March 2026\" —supports→ \"Stripe Valuation and Growth Metrics March 2026\"",
+      "created_at": "2026-03-14T17:44:03.281Z"
+    },
+    {
+      "id": 293,
+      "agent_id": "financial",
+      "round": 3,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"Stripe IPO Status and Valuation Update March 2026\"",
+      "created_at": "2026-03-14T17:44:03.272Z"
+    },
+    {
+      "id": 291,
+      "agent_id": "operational",
+      "round": 3,
+      "action": "round_progress",
+      "summary": "Researched \"Stripe Global Expansion and Customer Acquisition Strategy 2026\", made 1 cross-agent connection(s)",
+      "created_at": "2026-03-14T17:43:53.253Z"
+    },
+    {
+      "id": 290,
+      "agent_id": "operational",
+      "round": 3,
+      "action": "write_finding",
+      "summary": "Created finding: \"Stripe Global Expansion and Customer Acquisition Strategy 2026\" [operational]",
+      "created_at": "2026-03-14T17:43:53.244Z"
+    },
+    {
+      "id": 279,
+      "agent_id": "financial",
+      "round": 3,
+      "action": "round_progress",
+      "summary": "Researched \"Stripe Revenue Suite Projection $1 Billion Run Rate 2026\", proposed \"Stripe's Strong Financials & Market Position Mandate an Imminent IPO, Contradicting its Current Private Status Strategy\"",
+      "created_at": "2026-03-14T17:43:48.817Z"
+    },
+    {
+      "id": 278,
+      "agent_id": "financial",
+      "round": 3,
+      "action": "create_thesis",
+      "summary": "Created thesis: \"Stripe's Strong Financials & Market Position Mandate an Imminent IPO, Contradicting its Current Private Status Strategy\" (confidence: 90%)",
+      "created_at": "2026-03-14T17:43:48.795Z"
+    },
+    {
+      "id": 273,
+      "agent_id": "market",
+      "round": 3,
+      "action": "create_connection",
+      "summary": "⚡ \"Stripe IPO Status and Valuation Update March 2026\" —supports→ \"Stripe Valuation Update - February 2026\"",
+      "created_at": "2026-03-14T17:43:31.975Z"
+    }
+  ],
+  "agentMeta": [
+    {
+      "id": "financial",
+      "color": "#c084fc",
+      "label": "FINANCIAL",
+      "description": "Analyzes revenue models, unit economics, financial health, burn rate, projections, cap table implications, and valuation benchmarks.",
+      "perspective": "Financial due diligence — revenue, profitability, valuation, and capital structure"
+    },
+    {
+      "id": "operational",
+      "color": "#22d3ee",
+      "label": "OPERATIONAL",
+      "description": "Evaluates business model scalability, technology stack, supply chain, operational efficiency, processes, and infrastructure.",
+      "perspective": "Operational due diligence — scalability, technology, processes, and infrastructure"
+    },
+    {
+      "id": "legal",
+      "color": "#fb923c",
+      "label": "LEGAL & REGULATORY",
+      "description": "Assesses regulatory compliance, IP portfolio, litigation risks, contractual obligations, data privacy, and licensing.",
+      "perspective": "Legal and regulatory due diligence — compliance, IP, litigation, and governance"
+    },
+    {
+      "id": "market",
+      "color": "#4ade80",
+      "label": "MARKET & COMMERCIAL",
+      "description": "Analyzes market sizing, competitive landscape, customer acquisition, go-to-market strategy, product-market fit, and growth drivers.",
+      "perspective": "Market and commercial due diligence — market size, competition, and growth"
+    },
+    {
+      "id": "management",
+      "color": "#f472b6",
+      "label": "MANAGEMENT & TEAM",
+      "description": "Evaluates leadership quality, team composition, culture, key-person risk, hiring pipeline, board effectiveness, and founder dynamics.",
+      "perspective": "Management and team due diligence — leadership, culture, and organizational risk"
+    }
+  ],
+  "toolUsageStats": [
+    {
+      "agent_id": "financial",
+      "round": 1,
+      "action": "write_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "financial",
+      "round": 1,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 1,
+      "action": "find_tensions",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "create_connection",
+      "count": 4
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "react_to_finding",
+      "count": 4
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "write_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "find_tensions",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 2,
+      "action": "react_to_finding",
+      "count": 8
+    },
+    {
+      "agent_id": "financial",
+      "round": 2,
+      "action": "create_connection",
+      "count": 6
+    },
+    {
+      "agent_id": "financial",
+      "round": 2,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 2,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "create_connection",
+      "count": 6
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "write_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "react_to_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "find_tensions",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "post_question",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 2,
+      "action": "write_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "market",
+      "round": 2,
+      "action": "react_to_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "market",
+      "round": 2,
+      "action": "create_connection",
+      "count": 2
+    },
+    {
+      "agent_id": "market",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 2,
+      "action": "find_tensions",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 2,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 2,
+      "action": "create_connection",
+      "count": 4
+    },
+    {
+      "agent_id": "operational",
+      "round": 2,
+      "action": "react_to_finding",
+      "count": 4
+    },
+    {
+      "agent_id": "operational",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 2,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 2,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 3,
+      "action": "write_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "financial",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "count": 2
+    },
+    {
+      "agent_id": "financial",
+      "round": 3,
+      "action": "create_connection",
+      "count": 2
+    },
+    {
+      "agent_id": "financial",
+      "round": 3,
+      "action": "create_thesis",
+      "count": 2
+    },
+    {
+      "agent_id": "financial",
+      "round": 3,
+      "action": "thesis_challenge",
+      "count": 2
+    },
+    {
+      "agent_id": "financial",
+      "round": 3,
+      "action": "react_to_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "financial",
+      "round": 3,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 3,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "count": 3
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "thesis_challenge",
+      "count": 2
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "react_to_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "create_connection",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "react_to_finding",
+      "count": 4
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "create_connection",
+      "count": 2
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "count": 2
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "create_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "thesis_challenge",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "find_tensions",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "count": 3
+    },
+    {
+      "agent_id": "operational",
+      "round": 3,
+      "action": "thesis_challenge",
+      "count": 2
+    },
+    {
+      "agent_id": "operational",
+      "round": 3,
+      "action": "write_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "operational",
+      "round": 3,
+      "action": "react_to_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 3,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 3,
+      "action": "create_connection",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "thesis_challenge",
+      "count": 2
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "write_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "vote_on_thesis",
+      "count": 2
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "create_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "mark_round_ready",
+      "count": 1
+    }
+  ]
+}
