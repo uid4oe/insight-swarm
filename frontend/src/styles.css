@@ -1,0 +1,1131 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+/* ═══════════════════════════════════════════════════════════════════════════════
+   DESIGN TOKENS
+   Product-native obsidian dark and daylight paper light palettes with Geist.
+   ═══════════════════════════════════════════════════════════════════════════════ */
+
+@theme {
+	--font-sans: "Geist", system-ui, sans-serif;
+	--font-mono: "Geist Mono", "SF Mono", Menlo, monospace;
+
+	/* ── Core palette (obsidian dark default) ───────────────────────── */
+	--color-bg: #070709;
+	--color-panel: #111115;
+	--color-drawer: #101014;
+	--color-surface: #18181e;
+	--color-surface-hover: #21212a;
+	--color-surface-elevated: #1c1c23;
+	--color-chip: rgba(255, 255, 255, 0.055);
+	--color-chip-subtle: rgba(255, 255, 255, 0.025);
+	--color-chip-hover: rgba(255, 255, 255, 0.08);
+	--color-border: rgba(255, 255, 255, 0.09);
+	--color-border-light: rgba(255, 255, 255, 0.14);
+	--color-control-border: #6c6c7a;
+	--color-backdrop: rgba(0, 0, 0, 0.56);
+
+	/* ── Text hierarchy ─────────────────────────────────────────────── */
+	--color-text-primary: #f4f4f5;
+	--color-text-secondary: #a1a1aa;
+	--color-text-tertiary: #9898a3;
+	--color-text-quaternary: #90909d;
+
+	/* ── Accent & primary actions ───────────────────────────────────── */
+	--color-accent: #6ea7f8;
+	--color-accent-strong: #4285f4;
+	--color-primary: #2563eb;
+	--color-primary-hover: #1d4ed8;
+
+	/* ── Semantic status ────────────────────────────────────────────── */
+	--color-error: #f87171;
+	--color-success: #4ade80;
+	--color-warning: #facc15;
+
+	/* ── Emergence (multi-agent convergence) ────────────────────────── */
+	--color-emergence-high-bg: #1a0f2e;
+	--color-emergence-high: #c084fc;
+	--color-emergence-high-border: #2d1b4e;
+	--color-emergence-low-bg: #0f1a2e;
+	--color-emergence-low: #60a5fa;
+	--color-emergence-low-border: #1b2d4e;
+
+	/* ── Relationship colors ────────────────────────────────────────── */
+	--color-rel-supports: #4ade80;
+	--color-rel-contradicts: #f87171;
+	--color-rel-enables: #60a5fa;
+	--color-rel-amplifies: #fbbf24;
+
+	/* ── Thesis / synthesis ─────────────────────────────────────────── */
+	--color-thesis: #fbbf24;
+
+	/* ── Activity action accents ─────────────────────────────────────── */
+	--color-action-finding: #60a5fa;
+	--color-action-connection: #22d3ee;
+	--color-action-reaction: #a78bfa;
+	--color-action-thesis: #f472b6;
+	--color-action-vote: #fbbf24;
+	--color-action-ready: #4ade80;
+	--color-action-question: #fb923c;
+
+	/* ── Relevance tiers ─────────────────────────────────────────────── */
+	--color-relevance-primary: #60a5fa;
+	--color-relevance-supporting: #a78bfa;
+	--color-relevance-contextual: #8e8e9a;
+	--color-relevance-primary-border: color-mix(in srgb, #60a5fa 30%, transparent);
+	--color-relevance-supporting-border: color-mix(in srgb, #a78bfa 25%, transparent);
+	--color-relevance-contextual-border: color-mix(in srgb, #8e8e9a 25%, transparent);
+
+	/* ── Graph canvas (synced with graphTheme.ts) ──────────────────── */
+	--color-graph-bg: #0b0b0f;
+	--color-graph-dimmed: #16161e;
+
+	/* ── Shadows ────────────────────────────────────────────────────── */
+	--shadow-elevated:
+		0 2px 8px rgba(0, 0, 0, 0.34), 0 1px 2px rgba(0, 0, 0, 0.24), inset 0 1px 0 rgb(255 255 255 / 0.07);
+	--shadow-popup: 0 12px 36px rgba(0, 0, 0, 0.56), 0 2px 8px rgba(0, 0, 0, 0.36), inset 0 1px 0 rgb(255 255 255 / 0.07);
+
+	/* ── Radius ────────────────────────────────────────────────────── */
+	--radius-sm: 6px;
+	--radius-md: 8px;
+	--radius-lg: 10px;
+	--radius-xl: 14px;
+	--radius-2xl: 18px;
+}
+
+:root,
+html[data-theme="dark"] {
+	color-scheme: dark;
+	--ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+	--panel-rim: inset 0 1px 0 rgb(255 255 255 / 0.095), inset 0 0 0 1px rgb(255 255 255 / 0.02);
+	--panel-rim-strong: inset 0 1px 0 rgb(255 255 255 / 0.145), inset 0 0 0 1px rgb(255 255 255 / 0.035);
+	--shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 16px -4px rgba(0, 0, 0, 0.32);
+	--studio-glow-a: rgba(96, 165, 250, 0.13);
+	--studio-glow-b: rgba(192, 132, 252, 0.065);
+	--studio-glow-c: rgba(34, 211, 238, 0.045);
+	--graph-grid-dot: rgba(255, 255, 255, 0.105);
+	--graph-glow-primary: rgba(110, 167, 248, 0.115);
+	--graph-glow-secondary: rgba(192, 132, 252, 0.055);
+	--graph-vignette: radial-gradient(ellipse 84% 82% at 50% 50%, transparent 56%, rgba(4, 4, 7, 0.42) 100%);
+	--graph-inner-rim: inset 0 1px 0 rgb(255 255 255 / 0.045), inset 0 0 32px rgba(0, 0, 0, 0.34);
+	--hud-glass-bg: rgba(16, 16, 22, 0.88);
+	--hud-glass-border: rgba(255, 255, 255, 0.13);
+	--hud-glass-shadow:
+		0 8px 24px rgba(0, 0, 0, 0.44), 0 1px 3px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgb(255 255 255 / 0.15);
+	--card-hover-border: rgba(255, 255, 255, 0.19);
+	--card-hover-glow:
+		0 10px 24px -10px rgba(0, 0, 0, 0.56), 0 0 0 1px color-mix(in srgb, var(--color-accent) 18%, transparent);
+	--input-focus-halo:
+		0 0 0 1px color-mix(in srgb, var(--color-accent) 42%, transparent),
+		0 0 0 4px color-mix(in srgb, var(--color-accent-strong) 14%, transparent), 0 6px 20px rgba(0, 0, 0, 0.34);
+	--selection-bg: rgba(110, 167, 248, 0.28);
+	--chat-focus-shadow:
+		0 0 0 1px color-mix(in srgb, var(--color-accent) 44%, transparent),
+		0 0 0 4px color-mix(in srgb, var(--color-accent-strong) 14%, transparent), 0 10px 36px rgba(0, 0, 0, 0.46),
+		0 0 56px color-mix(in srgb, var(--color-accent-strong) 10%, transparent);
+}
+
+html[data-theme="light"] {
+	color-scheme: light;
+
+	/* ── Core palette (warm daylight paper) ────────────────────────── */
+	--color-bg: #faf9f7;
+	--color-panel: #ffffff;
+	--color-drawer: #ffffff;
+	--color-surface: #f1efe9;
+	--color-surface-hover: #e7e4dc;
+	--color-surface-elevated: #ffffff;
+	--color-chip: rgba(20, 20, 19, 0.055);
+	--color-chip-subtle: rgba(20, 20, 19, 0.028);
+	--color-chip-hover: rgba(20, 20, 19, 0.09);
+	--color-border: rgba(20, 20, 19, 0.09);
+	--color-border-light: rgba(20, 20, 19, 0.14);
+	--color-control-border: #84817a;
+	--color-backdrop: rgba(20, 20, 19, 0.34);
+
+	/* ── Text hierarchy (deep charcoal ink) ────────────────────────── */
+	--color-text-primary: #141413;
+	--color-text-secondary: #52504c;
+	--color-text-tertiary: #5e5b56;
+	--color-text-quaternary: #66635d;
+
+	/* ── Accent & primary actions ───────────────────────────────────── */
+	--color-accent: #1d4ed8;
+	--color-accent-strong: #2563eb;
+	--color-primary: #1d4ed8;
+	--color-primary-hover: #1e40af;
+
+	/* ── Semantic status (WCAG AA on paper/white/wells) ────────────── */
+	--color-error: #b91c1c;
+	--color-success: #166534;
+	--color-warning: #92400e;
+
+	/* ── Emergence (multi-agent convergence) ────────────────────────── */
+	--color-emergence-high-bg: #f3e8ff;
+	--color-emergence-high: #7e22ce;
+	--color-emergence-high-border: #d8b4fe;
+	--color-emergence-low-bg: #eff6ff;
+	--color-emergence-low: #1d4ed8;
+	--color-emergence-low-border: #bfdbfe;
+
+	/* ── Relationship colors (synced with constants.ts) ────────────── */
+	--color-rel-supports: #166534;
+	--color-rel-contradicts: #b91c1c;
+	--color-rel-enables: #1d4ed8;
+	--color-rel-amplifies: #92400e;
+
+	/* ── Thesis / synthesis ─────────────────────────────────────────── */
+	--color-thesis: #92400e;
+
+	/* ── Activity action accents ─────────────────────────────────────── */
+	--color-action-finding: #1d4ed8;
+	--color-action-connection: #0e7490;
+	--color-action-reaction: #6d28d9;
+	--color-action-thesis: #be185d;
+	--color-action-vote: #92400e;
+	--color-action-ready: #166534;
+	--color-action-question: #9a3412;
+
+	/* ── Relevance tiers ─────────────────────────────────────────────── */
+	--color-relevance-primary: #1d4ed8;
+	--color-relevance-supporting: #6d28d9;
+	--color-relevance-contextual: #52504c;
+	--color-relevance-primary-border: color-mix(in srgb, #1d4ed8 25%, transparent);
+	--color-relevance-supporting-border: color-mix(in srgb, #6d28d9 22%, transparent);
+	--color-relevance-contextual-border: color-mix(in srgb, #52504c 22%, transparent);
+
+	/* ── Graph canvas (synced with graphTheme.ts) ──────────────────── */
+	--color-graph-bg: #f6f5f1;
+	--color-graph-dimmed: #dedbd2;
+
+	/* ── Surfaces & Shadows ────────────────────────────────────────── */
+	--panel-rim: inset 0 1px 0 rgb(255 255 255 / 0.94), inset 0 0 0 1px rgb(255 255 255 / 0.45);
+	--panel-rim-strong: inset 0 1px 0 rgb(255 255 255 / 0.98), inset 0 0 0 1px rgb(255 255 255 / 0.68);
+	--shadow-card: 0 1px 2px rgba(20, 20, 19, 0.05), 0 4px 12px rgba(20, 20, 19, 0.03);
+	--shadow-elevated:
+		0 1px 2px rgba(20, 20, 19, 0.06), 0 4px 14px rgba(20, 20, 19, 0.05), inset 0 1px 0 rgb(255 255 255 / 0.9);
+	--shadow-popup:
+		0 12px 32px rgba(20, 20, 19, 0.14), 0 2px 8px rgba(20, 20, 19, 0.07), inset 0 1px 0 rgb(255 255 255 / 0.94);
+	--studio-glow-a: rgba(37, 99, 235, 0.065);
+	--studio-glow-b: rgba(217, 119, 6, 0.045);
+	--studio-glow-c: rgba(14, 116, 144, 0.038);
+	--graph-grid-dot: rgba(20, 20, 19, 0.095);
+	--graph-glow-primary: rgba(37, 99, 235, 0.055);
+	--graph-glow-secondary: rgba(217, 119, 6, 0.04);
+	--graph-vignette: radial-gradient(ellipse 84% 82% at 50% 50%, transparent 60%, rgba(20, 20, 19, 0.055) 100%);
+	--graph-inner-rim: inset 0 1px 0 rgb(255 255 255 / 0.75), inset 0 0 26px rgba(20, 20, 19, 0.038);
+	--hud-glass-bg: rgba(255, 255, 255, 0.88);
+	--hud-glass-border: rgba(20, 20, 19, 0.12);
+	--hud-glass-shadow:
+		0 8px 24px rgba(20, 20, 19, 0.09), 0 1px 3px rgba(20, 20, 19, 0.06), inset 0 1px 0 rgb(255 255 255 / 0.96);
+	--card-hover-border: rgba(20, 20, 19, 0.18);
+	--card-hover-glow:
+		0 10px 24px -12px rgba(20, 20, 19, 0.14), 0 0 0 1px color-mix(in srgb, var(--color-accent) 16%, transparent);
+	--input-focus-halo:
+		0 0 0 1px color-mix(in srgb, var(--color-accent) 36%, transparent),
+		0 0 0 4px color-mix(in srgb, var(--color-accent-strong) 12%, transparent), 0 6px 18px rgba(20, 20, 19, 0.08);
+	--selection-bg: rgba(29, 78, 216, 0.16);
+	--chat-focus-shadow:
+		0 0 0 1px color-mix(in srgb, var(--color-accent) 36%, transparent),
+		0 0 0 4px color-mix(in srgb, var(--color-accent-strong) 12%, transparent), 0 10px 28px rgba(20, 20, 19, 0.1),
+		0 0 40px color-mix(in srgb, var(--color-accent-strong) 8%, transparent);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════════
+   TYPOGRAPHY
+   ═══════════════════════════════════════════════════════════════════════════════ */
+
+@utility text-section-header {
+	font-family: var(--font-sans);
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: -0.005em;
+	color: var(--color-text-secondary);
+}
+
+@utility text-agent-inline {
+	font-family: var(--font-sans);
+	font-weight: 500;
+}
+
+@utility text-meta {
+	font-family: var(--font-mono);
+	font-size: 11px;
+	font-variant-numeric: tabular-nums;
+	color: var(--color-text-quaternary);
+}
+
+@utility text-body {
+	font-size: 14px;
+	line-height: 1.65;
+	color: var(--color-text-secondary);
+}
+
+@utility text-body-secondary {
+	font-size: 14px;
+	line-height: 1.65;
+	color: var(--color-text-tertiary);
+}
+
+@utility text-stat {
+	font-family: var(--font-mono);
+	font-size: 12px;
+	font-variant-numeric: tabular-nums;
+	color: var(--color-text-quaternary);
+}
+
+@utility text-label {
+	font-family: var(--font-sans);
+	font-size: 13px;
+	font-weight: 500;
+	color: var(--color-text-secondary);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════════
+   SURFACES & COMPONENTS
+   ═══════════════════════════════════════════════════════════════════════════════ */
+
+@utility surface-card {
+	background: var(--color-panel);
+	border: 1px solid var(--color-border);
+	box-shadow: var(--panel-rim), var(--shadow-card);
+}
+
+@utility surface-panel {
+	background: var(--color-panel);
+	box-shadow: var(--panel-rim);
+}
+
+@utility hud-frosted {
+	background: var(--hud-glass-bg);
+	border-color: var(--hud-glass-border);
+	box-shadow: var(--hud-glass-shadow);
+	backdrop-filter: blur(12px) saturate(135%);
+}
+
+@utility card-interactive {
+	transition:
+		transform 0.24s var(--ease-spring),
+		border-color 0.22s var(--ease-spring),
+		background-color 0.22s var(--ease-spring),
+		box-shadow 0.24s var(--ease-spring);
+	&:hover:where(:not(:disabled)) {
+		border-color: var(--card-hover-border);
+		box-shadow: var(--panel-rim-strong), var(--card-hover-glow);
+	}
+	@media (hover: hover) {
+		&:hover:where(:not(:disabled)) {
+			transform: translateY(-1.5px);
+		}
+	}
+}
+
+@utility input-focus-halo {
+	transition:
+		border-color 0.22s var(--ease-spring),
+		background-color 0.22s var(--ease-spring),
+		box-shadow 0.24s var(--ease-spring);
+	&:focus-within,
+	&:focus {
+		border-color: color-mix(in srgb, var(--color-accent) 72%, transparent);
+		box-shadow: var(--panel-rim), var(--input-focus-halo);
+	}
+}
+
+@utility pill {
+	display: inline-flex;
+	align-items: center;
+	border-radius: 9999px;
+	padding: 2px 10px;
+	font-family: var(--font-sans);
+	font-size: 11px;
+	font-weight: 500;
+	background: var(--color-surface);
+	color: var(--color-text-tertiary);
+}
+
+/* Pill variants must follow `pill` to override background/color via CSS cascade. */
+
+@utility pill-success {
+	color: var(--color-success);
+	background: color-mix(in srgb, var(--color-success) 12%, transparent);
+}
+
+@utility pill-warning {
+	color: var(--color-warning);
+	background: color-mix(in srgb, var(--color-warning) 12%, transparent);
+}
+
+@utility pill-error {
+	color: var(--color-error);
+	background: color-mix(in srgb, var(--color-error) 12%, transparent);
+}
+
+@utility pill-info {
+	color: var(--color-rel-enables);
+	background: color-mix(in srgb, var(--color-rel-enables) 12%, transparent);
+}
+
+/* ── Toast variants ───────────────────────────────────────────────────────── */
+
+@utility toast-success {
+	border-color: color-mix(in srgb, var(--color-success) 40%, transparent);
+	background: color-mix(in srgb, var(--color-surface-elevated) 95%, transparent);
+	color: var(--color-success);
+}
+
+@utility toast-error {
+	border-color: color-mix(in srgb, var(--color-error) 40%, transparent);
+	background: color-mix(in srgb, var(--color-surface-elevated) 95%, transparent);
+	color: var(--color-error);
+}
+
+@utility toast-info {
+	border-color: color-mix(in srgb, var(--color-accent) 40%, transparent);
+	background: color-mix(in srgb, var(--color-surface-elevated) 95%, transparent);
+	color: var(--color-accent);
+}
+
+/* ── Buttons ──────────────────────────────────────────────────────────────── */
+
+@utility skip-link {
+	position: fixed;
+	top: 8px;
+	left: 8px;
+	z-index: 200;
+	width: auto;
+	height: auto;
+	margin: 0;
+	overflow: visible;
+	clip-path: none;
+	white-space: normal;
+	border-radius: var(--radius-md);
+	border: 1px solid var(--color-accent);
+	background: var(--color-panel);
+	padding: 8px 14px;
+	font-family: var(--font-sans);
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--color-text-primary);
+	box-shadow: var(--shadow-popup);
+}
+
+@utility btn-primary {
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	border: none;
+	border-radius: var(--radius-md);
+	padding: 8px 16px;
+	font-family: var(--font-sans);
+	font-size: 13px;
+	font-weight: 500;
+	color: #fff;
+	background: var(--color-primary);
+	box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.22);
+	transition:
+		background-color 0.22s var(--ease-spring),
+		border-color 0.22s var(--ease-spring),
+		color 0.22s var(--ease-spring),
+		box-shadow 0.24s var(--ease-spring),
+		transform 0.2s var(--ease-spring),
+		opacity 0.2s var(--ease-spring);
+	&:disabled {
+		cursor: not-allowed;
+		opacity: 0.4;
+	}
+	&:hover:where(:not(:disabled)) {
+		background: var(--color-primary-hover);
+		box-shadow:
+			inset 0 1px 0 rgb(255 255 255 / 0.26),
+			0 0 0 1px color-mix(in srgb, var(--color-primary) 48%, transparent),
+			0 6px 16px -4px color-mix(in srgb, var(--color-primary) 34%, transparent);
+	}
+	&:active:where(:not(:disabled)) {
+		transform: scale(0.98);
+	}
+	@media (pointer: coarse) {
+		min-height: 44px;
+	}
+}
+
+@utility btn-ghost {
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	border: 1px solid var(--color-control-border);
+	border-radius: var(--radius-md);
+	padding: 8px 18px;
+	font-family: var(--font-sans);
+	font-size: 13px;
+	font-weight: 500;
+	color: var(--color-text-secondary);
+	background: transparent;
+	transition:
+		background-color 0.2s var(--ease-spring),
+		border-color 0.2s var(--ease-spring),
+		color 0.2s var(--ease-spring),
+		box-shadow 0.22s var(--ease-spring),
+		transform 0.18s var(--ease-spring),
+		opacity 0.18s var(--ease-spring);
+	&:disabled {
+		opacity: 0.45;
+		cursor: not-allowed;
+	}
+	&:hover:where(:not(:disabled)) {
+		border-color: color-mix(in srgb, var(--color-control-border) 70%, var(--color-text-secondary));
+		color: var(--color-text-primary);
+		background: var(--color-surface);
+		box-shadow: var(--panel-rim);
+	}
+	&:active:where(:not(:disabled)) {
+		transform: scale(0.98);
+	}
+	@media (pointer: coarse) {
+		min-height: 44px;
+	}
+}
+
+@utility btn-icon {
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	border: 1px solid var(--color-border-light);
+	border-radius: var(--radius-md);
+	background: var(--color-panel);
+	color: var(--color-text-secondary);
+	font-size: 14px;
+	box-shadow: var(--panel-rim), var(--shadow-card);
+	transition:
+		background-color 0.2s var(--ease-spring),
+		border-color 0.2s var(--ease-spring),
+		color 0.2s var(--ease-spring),
+		box-shadow 0.22s var(--ease-spring),
+		transform 0.18s var(--ease-spring),
+		opacity 0.18s var(--ease-spring);
+	&:disabled {
+		opacity: 0.45;
+		cursor: not-allowed;
+	}
+	&:hover:where(:not(:disabled)) {
+		border-color: var(--card-hover-border);
+		color: var(--color-text-primary);
+		background: var(--color-surface);
+		box-shadow: var(--panel-rim-strong), var(--shadow-card);
+	}
+	&:active:where(:not(:disabled)) {
+		transform: scale(0.97);
+	}
+	@media (pointer: coarse) {
+		min-width: 44px;
+		min-height: 44px;
+	}
+}
+
+@utility btn-danger {
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	border: 1px solid color-mix(in srgb, var(--color-error) 24%, transparent);
+	border-radius: var(--radius-md);
+	padding: 4px 12px;
+	font-family: var(--font-sans);
+	font-size: 12px;
+	font-weight: 500;
+	color: var(--color-error);
+	background: color-mix(in srgb, var(--color-error) 9%, transparent);
+	transition:
+		background-color 0.2s var(--ease-spring),
+		border-color 0.2s var(--ease-spring),
+		color 0.2s var(--ease-spring),
+		box-shadow 0.22s var(--ease-spring),
+		transform 0.18s var(--ease-spring),
+		opacity 0.18s var(--ease-spring);
+	&:disabled {
+		cursor: not-allowed;
+		opacity: 0.4;
+	}
+	&:hover:where(:not(:disabled)) {
+		border-color: color-mix(in srgb, var(--color-error) 45%, transparent);
+		background: color-mix(in srgb, var(--color-error) 16%, transparent);
+	}
+	&:active:where(:not(:disabled)) {
+		transform: scale(0.98);
+	}
+	@media (pointer: coarse) {
+		min-height: 44px;
+	}
+}
+
+/* ── Spinners & indicators ────────────────────────────────────────────────── */
+
+@utility spinner {
+	display: inline-block;
+	width: 14px;
+	height: 14px;
+	border-radius: 9999px;
+	border: 2px solid var(--color-border-light);
+	border-top-color: var(--color-accent);
+	animation: spin-fast 0.8s linear infinite;
+}
+
+@utility spinner-lg {
+	display: inline-block;
+	width: 20px;
+	height: 20px;
+	border-radius: 9999px;
+	border: 2px solid var(--color-border-light);
+	border-top-color: var(--color-accent);
+	animation: spin-fast 0.8s linear infinite;
+}
+
+@utility status-dot {
+	display: inline-block;
+	width: 6px;
+	height: 6px;
+	border-radius: 9999px;
+	background: currentColor;
+}
+
+@utility status-dot-sm {
+	display: inline-block;
+	width: 4px;
+	height: 4px;
+	border-radius: 9999px;
+	background: currentColor;
+}
+
+@utility status-dot-pulse {
+	position: relative;
+	&::after {
+		content: "";
+		position: absolute;
+		inset: -1px;
+		border-radius: 9999px;
+		background: currentColor;
+		opacity: 0.55;
+		pointer-events: none;
+		animation: status-ring-pulse 2.2s var(--ease-spring) infinite;
+	}
+}
+
+/* ── Backdrop ─────────────────────────────────────────────────────────────── */
+
+@utility backdrop-overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 50;
+	display: flex;
+	cursor: pointer;
+	justify-content: flex-end;
+	background-color: var(--color-backdrop);
+}
+
+/* ── Emergence badges ────────────────────────────────────────────────────── */
+
+@utility emergence-badge-high {
+	background: var(--color-emergence-high-bg);
+	color: var(--color-emergence-high);
+	border: 1px solid var(--color-emergence-high-border);
+}
+
+@utility emergence-badge-low {
+	background: var(--color-emergence-low-bg);
+	color: var(--color-emergence-low);
+	border: 1px solid var(--color-emergence-low-border);
+}
+
+/* ── Banners ──────────────────────────────────────────────────────────────── */
+
+@utility banner-warning {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	border-bottom: 1px solid color-mix(in srgb, var(--color-warning) 16%, transparent);
+	background: color-mix(in srgb, var(--color-warning) 6%, transparent);
+	padding: 8px 20px;
+	font-size: 13px;
+	color: var(--color-warning);
+}
+
+@utility banner-error {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	border-bottom: 1px solid color-mix(in srgb, var(--color-error) 16%, transparent);
+	background: color-mix(in srgb, var(--color-error) 6%, transparent);
+	padding: 8px 20px;
+	font-size: 13px;
+	color: var(--color-error);
+}
+
+/* ── Icon circles ────────────────────────────────────────────────────────── */
+
+@utility icon-circle-error {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	border-radius: 9999px;
+	border: 1px solid color-mix(in srgb, var(--color-error) 22%, transparent);
+	background: color-mix(in srgb, var(--color-error) 8%, transparent);
+}
+
+/* ── Collapse animation (CSS grid trick) ─────────────────────────────────── */
+
+@utility collapse-grid {
+	display: grid;
+	grid-template-rows: 0fr;
+	transition: grid-template-rows 0.25s ease-out;
+}
+
+@utility collapse-grid-open {
+	grid-template-rows: 1fr;
+}
+
+/* ── Layout & Observatory Stage ───────────────────────────────────────────── */
+
+@utility bg-studio {
+	background-color: var(--color-bg);
+	background-image:
+		radial-gradient(ellipse 76% 46% at 50% -6%, var(--studio-glow-a) 0%, transparent 72%),
+		radial-gradient(ellipse 46% 36% at 84% 88%, var(--studio-glow-b) 0%, transparent 70%),
+		radial-gradient(ellipse 38% 34% at 12% 24%, var(--studio-glow-c) 0%, transparent 68%);
+}
+
+@utility graph-observatory-stage {
+	background-color: var(--color-graph-bg);
+	background-image:
+		radial-gradient(circle, var(--graph-grid-dot) 1px, transparent 1px),
+		radial-gradient(ellipse 64% 54% at 50% 42%, var(--graph-glow-primary) 0%, transparent 72%),
+		radial-gradient(ellipse 46% 42% at 80% 80%, var(--graph-glow-secondary) 0%, transparent 70%);
+	background-size:
+		24px 24px,
+		100% 100%,
+		100% 100%;
+	background-position:
+		12px 12px,
+		center,
+		center;
+	background-repeat: repeat, no-repeat, no-repeat;
+}
+
+@utility graph-observatory-vignette {
+	background-image: var(--graph-vignette);
+	box-shadow: var(--graph-inner-rim);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════════
+   Scrollbar
+   ═══════════════════════════════════════════════════════════════════════════════ */
+
+@utility scrollbar-thin {
+	scrollbar-width: thin;
+	scrollbar-color: var(--color-border-light) transparent;
+	&::-webkit-scrollbar {
+		width: 5px;
+		height: 5px;
+	}
+	&::-webkit-scrollbar-thumb {
+		background: var(--color-border-light);
+		border-radius: 3px;
+	}
+	&::-webkit-scrollbar-thumb:hover {
+		background: var(--color-control-border);
+	}
+	&::-webkit-scrollbar-track {
+		background: transparent;
+	}
+}
+
+@utility scrollbar-none {
+	scrollbar-width: none;
+	&::-webkit-scrollbar {
+		display: none;
+	}
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════════
+   Animations
+   ═══════════════════════════════════════════════════════════════════════════════ */
+
+@utility animate-pulse-slow {
+	animation: pulse-slow 2s ease-in-out infinite;
+}
+
+@utility animate-spin-fast {
+	animation: spin-fast 0.8s linear infinite;
+}
+
+@utility animate-fade-in {
+	animation: fade-in 0.25s ease-out;
+}
+
+@utility animate-slide-up {
+	animation: slide-up 0.3s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@utility animate-slide-in-left {
+	animation: slide-in-left 0.2s ease-out;
+}
+
+@utility animate-drawer-enter {
+	animation: drawer-enter 0.3s cubic-bezier(0.32, 0.72, 0, 1) forwards;
+}
+
+@utility animate-drawer-exit {
+	animation: drawer-exit 0.2s cubic-bezier(0.32, 0.72, 0, 1) forwards;
+}
+
+@utility animate-backdrop-enter {
+	animation: backdrop-enter 0.3s ease-out forwards;
+}
+
+@utility animate-backdrop-exit {
+	animation: backdrop-exit 0.2s ease-out forwards;
+}
+
+@utility animate-layout-enter {
+	animation: layout-enter 0.4s ease-out;
+}
+
+@utility animate-scale-in {
+	animation: scale-in 0.5s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@utility animate-slide-in-bottom {
+	animation: slide-in-bottom 0.5s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@utility animate-shimmer {
+	background: linear-gradient(
+		90deg,
+		var(--color-surface) 25%,
+		var(--color-surface-hover) 50%,
+		var(--color-surface) 75%
+	);
+	background-size: 200% 100%;
+	animation: shimmer 1.5s ease-in-out infinite;
+}
+
+/* ── Keyframes ────────────────────────────────────────────────────────────── */
+
+@keyframes pulse-slow {
+	0%,
+	100% {
+		opacity: 1;
+	}
+	50% {
+		opacity: 0.3;
+	}
+}
+
+@keyframes status-ring-pulse {
+	0% {
+		transform: scale(0.95);
+		opacity: 0.6;
+	}
+	70% {
+		transform: scale(2.4);
+		opacity: 0;
+	}
+	100% {
+		transform: scale(2.4);
+		opacity: 0;
+	}
+}
+
+@keyframes spin-fast {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+@keyframes fade-in {
+	from {
+		opacity: 0;
+		transform: translateY(6px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes slide-up {
+	from {
+		opacity: 0;
+		transform: translateY(16px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes slide-in-left {
+	from {
+		opacity: 0;
+		transform: translateX(-100%);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+@keyframes drawer-enter {
+	from {
+		transform: translateX(100%);
+	}
+	to {
+		transform: translateX(0);
+	}
+}
+
+@keyframes drawer-exit {
+	from {
+		transform: translateX(0);
+		opacity: 1;
+	}
+	to {
+		transform: translateX(100%);
+		opacity: 0;
+	}
+}
+
+@keyframes backdrop-enter {
+	from {
+		opacity: 0;
+	}
+	to {
+		opacity: 1;
+	}
+}
+
+@keyframes backdrop-exit {
+	from {
+		opacity: 1;
+	}
+	to {
+		opacity: 0;
+	}
+}
+
+@keyframes layout-enter {
+	from {
+		opacity: 0;
+		transform: scale(0.98);
+	}
+	to {
+		opacity: 1;
+		transform: scale(1);
+	}
+}
+
+@keyframes scale-in {
+	from {
+		opacity: 0;
+		transform: scale(0.9);
+	}
+	to {
+		opacity: 1;
+		transform: scale(1);
+	}
+}
+
+@keyframes slide-in-bottom {
+	from {
+		opacity: 0;
+		transform: translateY(24px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes shimmer {
+	0% {
+		background-position: 200% 0;
+	}
+	100% {
+		background-position: -200% 0;
+	}
+}
+
+/* ── Stagger Entrance ──────────────────────────────────────────────────────── */
+
+@keyframes stagger-up {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@utility animate-stagger-up {
+	animation: stagger-up 0.5s cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+/* ── Chat Input ────────────────────────────────────────────────────────────── */
+
+.chat-input-container::before {
+	content: "";
+	position: absolute;
+	inset: -1px;
+	border-radius: inherit;
+	background: linear-gradient(
+		135deg,
+		color-mix(in srgb, var(--color-accent) 10%, transparent) 0%,
+		transparent 38%,
+		color-mix(in srgb, var(--color-accent-strong) 18%, transparent) 100%
+	);
+	opacity: 0;
+	transition: opacity 0.28s var(--ease-spring);
+	pointer-events: none;
+	z-index: -1;
+}
+
+.chat-input-container:focus-within::before {
+	opacity: 1;
+}
+
+.chat-input-container:focus-within {
+	box-shadow: var(--panel-rim-strong), var(--chat-focus-shadow);
+}
+
+/* ── Accessibility: Focus Visible, Reduced Motion & Forced Colors ─────────── */
+
+@layer base {
+	html {
+		background-color: var(--color-bg);
+	}
+
+	::selection {
+		background-color: var(--selection-bg);
+		color: var(--color-text-primary);
+	}
+
+	:focus:not(:focus-visible) {
+		outline: none;
+	}
+
+	:focus-visible {
+		outline: 2px solid var(--color-accent);
+		outline-offset: 2px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		/* biome-ignore lint/complexity/noImportantStyles: override component animations and inline delays for reduced motion */
+		animation-duration: 0.01ms !important;
+		/* biome-ignore lint/complexity/noImportantStyles: override inline animationDelay on staggered entrances */
+		animation-delay: 0ms !important;
+		/* biome-ignore lint/complexity/noImportantStyles: prevent infinite loops under reduced motion */
+		animation-iteration-count: 1 !important;
+		/* biome-ignore lint/complexity/noImportantStyles: collapse transitions under reduced motion */
+		transition-duration: 0.01ms !important;
+		/* biome-ignore lint/complexity/noImportantStyles: collapse transition delays under reduced motion */
+		transition-delay: 0ms !important;
+		/* biome-ignore lint/complexity/noImportantStyles: disable smooth scrolling under reduced motion */
+		scroll-behavior: auto !important;
+	}
+
+	.animate-shimmer {
+		/* biome-ignore lint/complexity/noImportantStyles: disable shimmer sweep under reduced motion */
+		animation: none !important;
+		background: var(--color-surface);
+	}
+
+	.animate-pulse,
+	.animate-pulse-slow {
+		/* biome-ignore lint/complexity/noImportantStyles: halt ambient opacity pulsing under reduced motion */
+		animation: none !important;
+	}
+
+	.status-dot-pulse::after {
+		/* biome-ignore lint/complexity/noImportantStyles: suppress expanding status pulse rings under reduced motion */
+		animation: none !important;
+		opacity: 0;
+		transform: none;
+	}
+
+	.card-interactive:hover,
+	.btn-primary:active,
+	.btn-ghost:active,
+	.btn-icon:active,
+	.btn-danger:active {
+		transform: none;
+		scale: none;
+	}
+}
+
+@media (forced-colors: active) {
+	.bg-studio,
+	.graph-observatory-stage,
+	.graph-observatory-vignette {
+		background-image: none;
+		box-shadow: none;
+	}
+
+	.surface-card,
+	.surface-panel,
+	.hud-frosted {
+		border-color: CanvasText;
+		box-shadow: none;
+		backdrop-filter: none;
+	}
+
+	.btn-primary,
+	.btn-ghost,
+	.btn-icon,
+	.btn-danger,
+	.chat-input-container,
+	.input-focus-halo {
+		border: 1px solid ButtonBorder;
+		box-shadow: none;
+		backdrop-filter: none;
+	}
+
+	.card-interactive,
+	.card-interactive:hover,
+	.chat-input-container:focus-within,
+	.input-focus-halo:focus,
+	.input-focus-halo:focus-within {
+		box-shadow: none;
+		backdrop-filter: none;
+	}
+
+	.chat-input-container::before,
+	.status-dot-pulse::after {
+		display: none;
+	}
+
+	.status-dot,
+	.status-dot-sm,
+	.status-dot-pulse {
+		border: 1px solid CanvasText;
+	}
+
+	:focus-visible {
+		outline: 2px solid Highlight;
+		outline-offset: 2px;
+	}
+}

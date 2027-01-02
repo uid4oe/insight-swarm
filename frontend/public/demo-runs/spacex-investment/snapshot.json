@@ -1,0 +1,2698 @@
+{
+  "taskId": "ddd37a6a-697f-4b08-bf6d-92a24fd73d86",
+  "prompt": "Due diligence on SpaceX Series B investment",
+  "title": "Due diligence on SpaceX Series B investment",
+  "selectedAgents": [
+    "financial",
+    "operational",
+    "legal",
+    "market",
+    "management"
+  ],
+  "status": "completed",
+  "startedAt": "2026-03-14T17:35:30.489Z",
+  "completedAt": "2026-03-14T17:49:01.617Z",
+  "roundState": {
+    "round_number": 6,
+    "round_phase": "active",
+    "agents_ready": [],
+    "started_at": "2026-03-14T17:49:01.578Z"
+  },
+  "agents": [
+    {
+      "agent_id": "financial",
+      "status": "dead",
+      "current_task": "Ready for round 6",
+      "current_round": 6,
+      "findings_count": 2,
+      "last_heartbeat": "2026-03-14T17:46:24.708Z"
+    },
+    {
+      "agent_id": "legal",
+      "status": "dead",
+      "current_task": null,
+      "current_round": 7,
+      "findings_count": 9,
+      "last_heartbeat": "2026-03-14T17:49:01.588Z"
+    },
+    {
+      "agent_id": "management",
+      "status": "dead",
+      "current_task": "Ready for round 6",
+      "current_round": 6,
+      "findings_count": 12,
+      "last_heartbeat": "2026-03-14T17:48:11.528Z"
+    },
+    {
+      "agent_id": "market",
+      "status": "dead",
+      "current_task": "Ready for round 6",
+      "current_round": 6,
+      "findings_count": 6,
+      "last_heartbeat": "2026-03-14T17:48:08.556Z"
+    },
+    {
+      "agent_id": "operational",
+      "status": "dead",
+      "current_task": "Ready for round 6",
+      "current_round": 6,
+      "findings_count": 2,
+      "last_heartbeat": "2026-03-14T17:42:47.430Z"
+    }
+  ],
+  "findings": [
+    {
+      "id": "ddd328fa-602f-49ba-96c7-1ca89fa3d80e",
+      "agent_id": "market",
+      "round": 1,
+      "category": "market",
+      "title": "SpaceX Valuation and Funding",
+      "description": "SpaceX is preparing for an IPO with a potential valuation exceeding $1.75 trillion, aiming to raise up to $50 billion. Recent valuations place SpaceX between $1.1 trillion and $1.7 trillion as of March 2026. The company has raised $11.9 billion over 31 funding rounds, with the largest being a $1.9 billion Series J in August 2020. A recent Series J round occurred on January 21, 2025. The IPO aims to fund Starship development, space-based AI data centers, and a lunar base.",
+      "confidence": 0.9,
+      "tags": [
+        "valuation",
+        "funding",
+        "ipo"
+      ],
+      "references": [
+        {
+          "url": "https://www.gulf-times.com/article/722302/business/is-spacex-worth-175tn-key-questions-for-musks-big-ipo",
+          "title": "gulf-times.com"
+        },
+        {
+          "url": "https://spacexstock.com/spacex-imminent-ipo-valued-1-75-trillion/",
+          "title": "spacexstock.com"
+        },
+        {
+          "url": "https://www.bnnbloomberg.ca/business/2026/03/10/elon-musks-spacex-weighs-nasdaq-listing-after-seeking-early-index-entry-reuters-sources-say/",
+          "title": "bnnbloomberg.ca"
+        },
+        {
+          "url": "https://www.gurufocus.com/news/8703030/investors-pour-into-spvs-as-spacex-targets-50b-ipo-175t-valuation",
+          "title": "gurufocus.com"
+        },
+        {
+          "url": "https://global.morningstar.com/en-gb/stocks/does-spacexs-sky-high-valuation-make-sense",
+          "title": "morningstar.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:35:56.283Z"
+    },
+    {
+      "id": "7aa22f8d-32b6-4c79-af66-d9af852d63c3",
+      "agent_id": "legal",
+      "round": 1,
+      "category": "financial",
+      "title": "SpaceX IPO Preparations and Financial Projections (March 2026)",
+      "description": "SpaceX is preparing for a potential IPO in mid-June 2026 with a targeted valuation between $1.5 trillion and $1.75 trillion. The company aims to raise approximately $50 billion. In 2025, SpaceX generated an estimated $15.5 billion in revenue, with projections for 2026 revenue ranging from $22 billion to $24 billion. Starlink, its satellite internet service, generated an estimated $10.6 billion in revenue in 2025, accounting for roughly 67% to 79% of total company revenue, and is a primary driver of valuation. Starlink had 9.2 million subscribers across over 150 countries as of early March 2026. SpaceX reported a loss of $2.4 billion for the first nine months of 2025 and reportedly consumed $8 billion in cash during 2025.",
+      "confidence": 0.9,
+      "tags": [
+        "financial",
+        "IPO",
+        "valuation",
+        "revenue",
+        "Starlink"
+      ],
+      "references": [
+        {
+          "url": "https://spacexstock.com/spacex-imminent-ipo-valued-1-75-trillion/",
+          "title": "spacexstock.com"
+        },
+        {
+          "url": "https://www.gulf-times.com/article/722302/business/is-spacex-worth-175tn-key-questions-for-musks-big-ipo",
+          "title": "gulf-times.com"
+        },
+        {
+          "url": "https://spacexstock.com/spacex-prepares-1-75-trillion-ipo-filing-march-2026/",
+          "title": "spacexstock.com"
+        },
+        {
+          "url": "https://sacra.com/c/spacex/",
+          "title": "sacra.com"
+        },
+        {
+          "url": "https://m.economictimes.com/news/international/us/spacex-ipo-where-will-elon-musk-spend-the-billions-inside-the-master-plan-as-spacex-targets-1-5-trillion-valuation/articleshow/125948937.cms",
+          "title": "economictimes.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:36:08.240Z"
+    },
+    {
+      "id": "b97b65b4-60df-44ed-a2f6-3049bbe08d89",
+      "agent_id": "financial",
+      "round": 2,
+      "category": "financials",
+      "title": "SpaceX Valuation and Funding Projections for 2026",
+      "description": "SpaceX is reportedly preparing for an IPO in 2026 with a valuation between $1.5 trillion and $1.75 trillion, aiming to raise $50 billion. Starlink is projected to generate $18.7 billion in revenue in 2026, representing nearly 79% of total revenue. The company is also considering a Nasdaq listing.",
+      "confidence": 0.9,
+      "tags": [
+        "valuation",
+        "ipo",
+        "projections",
+        "starlink"
+      ],
+      "references": [
+        {
+          "url": "https://spacexstock.com/spacex-imminent-ipo-valued-1-75-trillion/",
+          "title": "spacexstock.com"
+        },
+        {
+          "url": "https://www.gulf-times.com/article/722302/business/is-spacex-worth-175tn-key-questions-for-musks-big-ipo",
+          "title": "gulf-times.com"
+        },
+        {
+          "url": "https://www.bnnbloomberg.ca/business/2026/03/10/elon-musks-spacex-weighs-nasdaq-listing-after-seeking-early-index-entry-reuters-sources-say/",
+          "title": "bnnbloomberg.ca"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:36:30.639Z"
+    },
+    {
+      "id": "509d9f94-6486-4b2f-9128-f24172ba1340",
+      "agent_id": "legal",
+      "round": 1,
+      "category": "regulatory",
+      "title": "SpaceX Starlink Regulatory Challenges (March 2026)",
+      "description": "SpaceX faces regulatory scrutiny for its Starlink constellation, with the FCC approving an expansion of 7,500 Gen2 satellites but deferring authorization for an additional 14,988 due to orbital debris and space safety concerns. SpaceX's application for a 'Orbital Data Center' system of up to one million satellites has been met with public comment and formal objection from Amazon. SpaceX has also faced issues with unauthorized geo-availability of Starlink, leading to deactivation of roaming in unlicensed jurisdictions.",
+      "confidence": 0.9,
+      "tags": [
+        "regulatory",
+        "Starlink",
+        "FCC",
+        "orbital debris",
+        "competition"
+      ],
+      "references": [
+        {
+          "url": "https://www.telecompetitor.com/fcc-approves-major-expansion-for-spacex/",
+          "title": "telecompetitor.com"
+        },
+        {
+          "url": "https://www.rcrwireless.com/20260112/network-infrastructure/spacex-wins-fccs-approval-for-7500-additional-starlink-satellites",
+          "title": "rcrwireless.com"
+        },
+        {
+          "url": "https://www.fcc.gov/document/fcc-approves-next-gen-satellite-constellation",
+          "title": "fcc.gov"
+        },
+        {
+          "url": "https://www.teslarati.com/fcc-accepts-spacex-1m-orbital-data-center-filing/",
+          "title": "teslarati.com"
+        },
+        {
+          "url": "https://satnews.com/2026/03/09/spacex-evolves-beyond-broadband-with-million-satellite-ai-data-center-plan-amazon-mounts-legal-challenge/",
+          "title": "satnews.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:36:53.378Z"
+    },
+    {
+      "id": "dc4ee2db-bf25-4af5-a1ea-f4393cbf5b87",
+      "agent_id": "legal",
+      "round": 1,
+      "category": "regulatory",
+      "title": "SpaceX Starship Regulatory and Environmental Approvals (March 2026)",
+      "description": "SpaceX has received FAA environmental approval for up to 44 Starship-Super Heavy launches per year from Florida, requiring mitigation for noise, emissions, wildlife, and airspace management. The FAA also withdrew a proposal for mandatory removal of upper stages from orbit within 25 years. Recent Starship incidents have prompted FAA Safety Alerts for pilots regarding falling space debris. Significant airspace closures for Starship operations are expected to cause delays and economic costs. Conservation groups have previously sued the FAA over environmental assessments.",
+      "confidence": 0.85,
+      "tags": [
+        "regulatory",
+        "Starship",
+        "FAA",
+        "environmental",
+        "airspace"
+      ],
+      "references": [
+        {
+          "url": "https://www.teslarati.com/fcc-accepts-spacex-1m-orbital-data-center-filing/",
+          "title": "teslarati.com"
+        },
+        {
+          "url": "https://talkoftitusville.com/2026/01/30/faa-approves-spacex-starship-launches-and-landings-at-ksc/",
+          "title": "talkoftitusville.com"
+        },
+        {
+          "url": "https://floridamedianow.com/2026/01/spacex-starship-approved-to-launch-from-kennedy-space-center/",
+          "title": "floridamedianow.com"
+        },
+        {
+          "url": "https://satnews.com/2026/03/12/faa-rescinds-proposed-orbital-debris-rule-amid-industry-pressure-and-regulatory-reassessment/",
+          "title": "satnews.com"
+        },
+        {
+          "url": "https://www.ainonline.com/aviation-news/aerospace/2026-01-09/private-rocket-launches-pose-us-airspace-challenges",
+          "title": "ainonline.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:37:09.591Z"
+    },
+    {
+      "id": "46edd265-3978-4218-bd7d-686461f6a9a7",
+      "agent_id": "management",
+      "round": 2,
+      "category": "leadership",
+      "title": "SpaceX Key Leadership Team (2026)",
+      "description": "The SpaceX leadership team in 2026 includes Elon Musk as CEO, CTO, and Chief Designer. Gwynne Shotwell is President and COO. Bret Johnsen is CFO. Other key VPs include Mark Juncosa (Vehicle Engineering), Jon Edwards (Falcon Launch Vehicles), Terrence O'Shaughnessy (Special Programs), Jonathan Hofeller (Commercial Sales), Umer Khan (IT & Security), Drew Orsinger (Chief Security Officer), Bob Reagan (Machining Ops), Marv Vanderweg (EELV), Ty Davis (Executive VP), Will Heltsley (Propulsion), Emanuele Jones (Sr. Director), Rajeev Badyal (Satellites), Patricia Cooper (Satellite Government Affairs), Robert Gibbs (Logistics), Alex Hudson (Avionics Hardware Dev.), Hans Koenigsmann (Mission Assurance), Andrew Lambert (Quality Assurance & Build Reliability), Jeremy Mucha (Sec. of Defense Exec. Fellow), Zachary Dunn (Production & Launch), Thomas Mueller (Propulsion CTO), Lee Rosen (Mission & Launch Ops), Pierre L (Sr. VP Operations), Joao Semedo (CTO), Phil Alden (Starship Production), Kiko Dontchev (Launch), Brian Bjelde (People Ops/SVP HR & Ops), David Harris (Acting General Counsel), Derek Turner (VP Production), Charles Kuehmann (Materials Engineering), Stuart Keech (Starship Engineering), and Christopher Cardaci (Legal & General Counsel). The company had 18,154 employees as of February 28, 2026.",
+      "confidence": 0.9,
+      "tags": [
+        "leadership",
+        "team"
+      ],
+      "references": [
+        {
+          "url": "https://www.comparably.com/companies/spacex/executive-team",
+          "title": "comparably.com"
+        },
+        {
+          "url": "https://exa.ai/websets/directory/spacex-executives",
+          "title": "exa.ai"
+        },
+        {
+          "url": "https://craft.co/spacex/executives",
+          "title": "craft.co"
+        },
+        {
+          "url": "https://www.clay.com/dossier/spacex-executives",
+          "title": "clay.com"
+        },
+        {
+          "url": "https://keeptrack.space/deep-dive/who-owns-spacex",
+          "title": "keeptrack.space"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:37:25.515Z"
+    },
+    {
+      "id": "d2fa1e49-dfd6-44da-998d-f07d3833e6c1",
+      "agent_id": "legal",
+      "round": 1,
+      "category": "legal",
+      "title": "SpaceX Litigation and Legal Trends (March 2026)",
+      "description": "SpaceX is involved in a constitutional challenge to the National Labor Relations Board (NLRB), with appeals ongoing in 2025. The space industry in 2026 faces potential litigation trends including disputes over regulatory and licensing delays, antitrust scrutiny, and intellectual property.",
+      "confidence": 0.8,
+      "tags": [
+        "legal",
+        "litigation",
+        "NLRB",
+        "labor relations",
+        "space industry"
+      ],
+      "references": [
+        {
+          "url": "https://www.nelsonmullins.com/insights/blogs/the-vanguard/all/space-industry-litigation-trends-for-2026",
+          "title": "nelsonmullins.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:37:25.940Z"
+    },
+    {
+      "id": "086e97f4-9d80-4ec5-b858-75eeb934af16",
+      "agent_id": "management",
+      "round": 2,
+      "category": "governance",
+      "title": "SpaceX Board of Directors (March 2026)",
+      "description": "The SpaceX board of directors had 25 active members as of March 12, 2026. Notable members include Elon Musk, Kimbal Musk, Steve Jurvetson, Antonio Gracias, David Harris, Luke Nosek, Donald Harrison, Branden Spikes, Thomas Mueller, Gwynne Shotwell, Christopher Thompson, Ken Bowersox, Jerry Fielder, and Tim Hughes.",
+      "confidence": 0.9,
+      "tags": [
+        "board",
+        "governance"
+      ],
+      "references": [
+        {
+          "url": "https://tracxn.com/d/companies/spacex/__UIpPfXSDe2O53VUbJNlNoPlcSwZr-1f_r0ie4BjsSaw",
+          "title": "tracxn.com"
+        },
+        {
+          "url": "https://www.premieralts.com/companies/spacex/team",
+          "title": "premieralts.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:37:37.509Z"
+    },
+    {
+      "id": "beb2ef24-6752-474e-a752-2f73dd1c5ebb",
+      "agent_id": "management",
+      "round": 2,
+      "category": "culture",
+      "title": "SpaceX Company Culture (2026)",
+      "description": "SpaceX's company culture in 2026 is highly mission-driven, focusing on making humanity multiplanetary. It's characterized by a meritocracy, flat structure, and high intensity, with employees typically working 50-55 hours per week. The culture empowers employees and encourages innovation and \"ruthless efficiency,\" but can lead to a \"sink-or-swim\" dynamic. SpaceX prioritizes hiring top talent and has a high bar for performance. Challenges include long hours, potential burnout, high turnover, and concerns about diversity and fitting a specific mold. The company is noted for its ambitious goals and the pride employees take in solving complex space exploration problems.",
+      "confidence": 0.9,
+      "tags": [
+        "culture",
+        "employees"
+      ],
+      "references": [
+        {
+          "url": "https://www.thehrdigest.com/spacexs-high-stakes-culture-fuels-bandwagon-3-launch-glory/",
+          "title": "thehrdigest.com"
+        },
+        {
+          "url": "https://www.spacex.com/careers",
+          "title": "spacex.com"
+        },
+        {
+          "url": "https://jeffburke.substack.com/p/the-spacex-effect-the-culture-behind",
+          "title": "substack.com"
+        },
+        {
+          "url": "https://www.businessinsider.com/what-its-like-work-at-spacex-elon-musk-2024-4",
+          "title": "businessinsider.com"
+        },
+        {
+          "url": "https://www.spacetalent.org/resources/unleashing-talent-spacexs-culture-shaping-future",
+          "title": "spacetalent.org"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:37:52.148Z"
+    },
+    {
+      "id": "d7635092-302f-444f-8ad6-0a926afea39b",
+      "agent_id": "legal",
+      "round": 1,
+      "category": "intellectual_property",
+      "title": "SpaceX Patent Portfolio Analysis (March 2026)",
+      "description": "SpaceX holds over 416 global patents, with 273 active. Its patent strategy in 2026 is increasingly focused on Starlink, evidenced by patent grants for technologies like Starlink Direct-to-Cell (granted February 3, 2026) and trademark filings for 'Starlink Mobile' in late 2025. While SpaceX has historically patented less of its core launch vehicle technology, preferring trade secrets, its overall patenting activity, especially related to satellite communications, peaked in 2019-2020 and continues to grow with a focus on antennas and electric transmission. The majority of SpaceX's patents are filed in the United States, followed by Germany and China. The company has strategically acquired patents and faced some IP disputes, such as Blue Origin's dismissed challenge and Viasat's challenge to FCC approvals for Starlink.",
+      "confidence": 0.9,
+      "tags": [
+        "intellectual property",
+        "patents",
+        "Starlink",
+        "trademark",
+        "technology strategy"
+      ],
+      "references": [
+        {
+          "url": "https://insights.greyb.com/spacex-patent/",
+          "title": "greyb.com"
+        },
+        {
+          "url": "https://www.globenewswire.com/news-release/2026/01/14/3219061/0/en/PatentVest-Releases-New-Report-on-the-IP-Battle-Shaping-the-1-8-Trillion-Space-Economy.html",
+          "title": "globenewswire.com"
+        },
+        {
+          "url": "https://www.mathys-squire.com/insights-and-events/news/spacex-goes-public-what-can-we-learn-from-its-patent-strategy/",
+          "title": "mathys-squire.com"
+        },
+        {
+          "url": "https://ambadar.com/insights/patent/spacex-started-patent-filing-but-not-for-the-core-invention/",
+          "title": "ambadar.com"
+        },
+        {
+          "url": "https://parolaanalytics.com/parolanews/spacex-falcon9-nro-patents/",
+          "title": "parolaanalytics.com"
+        },
+        {
+          "url": "https://www.reddit.com/r/ASTSpaceMobile/comments/1qwqj5o/spacex_file_patent_to_enable_nextgen_starlink/",
+          "title": "reddit.com"
+        },
+        {
+          "url": "https://spacenexus.us/patents",
+          "title": "spacenexus.us"
+        },
+        {
+          "url": "https://uk.pcmag.com/wireless-carriers/161846/starlink-mobile-spacex-trademark-filing-hints-at-cellular-carrier-ambitions",
+          "title": "pcmag.com"
+        },
+        {
+          "url": "https://www.lightreading.com/satellite/spacex-files-for-starlink-mobile-trademark",
+          "title": "lightreading.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:38:28.472Z"
+    },
+    {
+      "id": "c2acdeff-b849-4600-bfec-9f2d03dde0ed",
+      "agent_id": "market",
+      "round": 3,
+      "category": "market",
+      "title": "SpaceX Dominance in Commercial Launch and Starlink Growth",
+      "description": "SpaceX holds a dominant position in the commercial space launch industry, accounting for approximately 80% of U.S. space launches as of early 2026, and projected to reach 82% with 161 commercial launches in 2025. Starlink has emerged as the primary revenue source and growth engine, generating an estimated $10 billion in revenue in 2025 and projected to reach $24 billion in 2026, serving over 9 million users globally as of early 2026. SpaceX's vertical integration and ambitious expansion plans, including AI data centers and lunar bases, further support its growth.",
+      "confidence": 0.9,
+      "tags": [
+        "market share",
+        "growth drivers",
+        "Starlink",
+        "commercial launch",
+        "vertical integration"
+      ],
+      "references": [
+        {
+          "url": "https://keyt.com/news/money-and-business/stacker-money/2026/01/05/spacexs-market-share-in-the-commercial-space-launch-industry-what-investors-need-to-know/",
+          "title": "keyt.com"
+        },
+        {
+          "url": "https://www.fool.com/investing/how-to-invest/stocks/how-to-invest-in-spacex-stock/",
+          "title": "fool.com"
+        },
+        {
+          "url": "https://spacexstock.com/spacex-ceo-musk-highlights-starlink-revenue-projections-2026/",
+          "title": "spacexstock.com"
+        },
+        {
+          "url": "https://sacra.com/c/spacex/",
+          "title": "sacra.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:38:55.144Z"
+    },
+    {
+      "id": "6051f7f7-ae31-48b1-a496-3191b3868a3a",
+      "agent_id": "operational",
+      "round": 4,
+      "category": "operational",
+      "title": "SpaceX Manufacturing and Launch Scalability (2026)",
+      "description": "SpaceX is significantly scaling its manufacturing and launch operations in 2026. The Starship production hub, Gigafactory, is targeted for completion by December 2026 with a capacity of up to 1,000 Starships per year, with potential for 10,000 annually. Starlink kit production in Bastrop, Texas, aims to double to over 170,000 kits per week (approx. 9 million dishes/year). The company targets over 200 launches in 2026, with Falcon 9 having a 99.52% success rate over 624 launches as of March 13, 2026. Reusability of Falcon 9 boosters is at 84%, reducing launch costs by up to 65%. Starlink serves 9.2 million subscribers in over 150 countries.",
+      "confidence": 0.9,
+      "tags": [
+        "manufacturing",
+        "scalability",
+        "launch cadence",
+        "reusability",
+        "Starlink",
+        "Starship"
+      ],
+      "references": [
+        {
+          "url": "https://www.teslarati.com/spacex-next-project-produce-starships-impossible-level/",
+          "title": "teslarati.com"
+        },
+        {
+          "url": "https://www.reddit.com/r/SpaceXLounge/comments/1q3xtyv/elon_musk_says_there_could_be_up_to_10000/",
+          "title": "reddit.com"
+        },
+        {
+          "url": "https://www.pcmag.com/news/spacex-prepares-to-double-output-at-texas-starlink-factory",
+          "title": "pcmag.com"
+        },
+        {
+          "url": "https://www.accio.com/blog/spacex-supply-chain-boom-transforms-florida-space-coast",
+          "title": "accio.com"
+        },
+        {
+          "url": "https://www.oreateai.com/blog/spacexs-ambitious-2026-launch-plans-a-newera-in-space-exploration/ce480e1d591d83b38586b1df5ee08c29",
+          "title": "oreateai.com"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches",
+          "title": "wikipedia.org"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:38:55.690Z"
+    },
+    {
+      "id": "dfbdc3b5-f92e-479b-8aa9-5a6727091b5c",
+      "agent_id": "management",
+      "round": 3,
+      "category": "financial",
+      "title": "SpaceX IPO Preparations and Valuation Target (March 2026)",
+      "description": "SpaceX is actively preparing for a confidential IPO filing with the SEC in March 2026, targeting a public listing by June 2026. The company aims for a valuation exceeding $1.75 trillion and seeks to raise approximately $50 billion, potentially making it one of the largest IPOs ever. Legal counsel and underwriting banks have been selected, and both Nasdaq and NYSE are contenders for the listing.",
+      "confidence": 0.95,
+      "tags": [
+        "IPO",
+        "valuation",
+        "funding",
+        "financial projections",
+        "legal",
+        "March 2026"
+      ],
+      "references": [
+        {
+          "url": "https://www.indexbox.io/blog/spacex-targets-confidential-ipo-filing-in-march-2026/",
+          "title": "indexbox.io"
+        },
+        {
+          "url": "https://www.barchart.com/story/news/694132/the-spacex-ipo-could-be-the-biggest-ever-heres-what-we-know",
+          "title": "barchart.com"
+        },
+        {
+          "url": "https://www.gulf-times.com/article/722302/business/is-spacex-worth-175tn-key-questions-for-musks-big-ipo",
+          "title": "gulf-times.com"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/spacex-may-file-secret-ipo-application-in-march-2026-valuation-exceeds-1-75-trillion",
+          "title": "kucoin.com"
+        },
+        {
+          "url": "https://www.mexc.co/news/821783",
+          "title": "mexc.co"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:39:41.034Z"
+    },
+    {
+      "id": "643e26e8-f03d-495c-a2ec-5b185c3b5eaf",
+      "agent_id": "market",
+      "round": 3,
+      "category": "market",
+      "title": "Competitive Landscape of Satellite Internet: Starlink's Dominance Challenged",
+      "description": "As of early 2026, Starlink leads the LEO satellite internet market with over 9 million subscribers and dominates performance metrics, holding 97.1% of global satellite internet tests in Q3 2025. However, significant competitors are emerging. Amazon Leo is rapidly deploying its constellation, aiming for commercial launch in Q1 2026 with significant performance claims. OneWeb, focused on enterprise clients, is merging with Eutelsat and showing strong revenue growth. Telesat Lightspeed targets business-critical applications with guaranteed performance. While traditional providers like Viasat and HughesNet are struggling to keep pace, the increasing number of LEO constellations indicates a highly competitive future market. The global satellite internet market is projected to grow from $13.93 billion in 2026 to $28.03 billion by 2033.",
+      "confidence": 0.85,
+      "tags": [
+        "satellite internet",
+        "LEO",
+        "competition",
+        "market share",
+        "Starlink",
+        "Amazon Leo",
+        "OneWeb",
+        "Viasat",
+        "HughesNet",
+        "Telesat Lightspeed"
+      ],
+      "references": [
+        {
+          "url": "https://thenetworkinstallers.com/blog/starlink-competitors/",
+          "title": "thenetworkinstallers.com"
+        },
+        {
+          "url": "https://tribune.net.ph/2026/02/06/starlink-upends-global-satellite-internet-market",
+          "title": "tribune.net.ph"
+        },
+        {
+          "url": "https://www.ookla.com/articles/2025-global-satellite-broadband-performance-report",
+          "title": "ookla.com"
+        },
+        {
+          "url": "https://www.onoff.gr/blog/en/telecom/oneweb-vs-starlink-vs-kuiper/",
+          "title": "onoff.gr"
+        },
+        {
+          "url": "https://interactive.satellitetoday.com/via/march-2026/the-coming-wave-of-competition-in-leo-constellations",
+          "title": "satellitetoday.com"
+        },
+        {
+          "url": "https://www.coherentmarketinsights.com/industry-reports/satellite-internet-market",
+          "title": "coherentmarketinsights.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:39:41.952Z"
+    },
+    {
+      "id": "b6eee8d0-97d6-402a-848d-47c89bbb56e9",
+      "agent_id": "management",
+      "round": 3,
+      "category": "legal",
+      "title": "SpaceX Faces Key Legal and Regulatory Hurdles Amidst IPO Preparations (March 2026)",
+      "description": "SpaceX is encountering significant legal and regulatory challenges as it prepares for its IPO. Amazon has formally objected to SpaceX's \"Orbital Data Center\" plan, citing it as speculative. Furthermore, legislative proposals in Congress aim to cap NASA's launch funding to any single provider at 50%, potentially limiting SpaceX's market dominance. These issues highlight potential risks to SpaceX's future growth and regulatory approval for its ambitious projects.",
+      "confidence": 0.9,
+      "tags": [
+        "legal",
+        "regulatory",
+        "Starlink",
+        "FCC",
+        "Amazon",
+        "NASA",
+        "legislation",
+        "IPO risks",
+        "March 2026"
+      ],
+      "references": [
+        {
+          "url": "https://satnews.com/2026/03/09/spacex-evolves-beyond-broadband-with-million-satellite-ai-data-center-plan-amazon-mounts-legal-challenge/",
+          "title": "satnews.com"
+        },
+        {
+          "url": "https://spacepolicyonline.com/news/two-top-nasa-spaceflight-leaders-replaced/",
+          "title": "spacepolicyonline.com"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4Nmy8PrbFnY",
+          "title": "youtube.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:39:53.444Z"
+    },
+    {
+      "id": "5e17b468-9ba4-4230-8d79-02daccb519be",
+      "agent_id": "management",
+      "round": 3,
+      "category": "market",
+      "title": "SpaceX Pivots Strategy Towards Space-Based Computing and AI Integration (March 2026)",
+      "description": "SpaceX has officially shifted its long-term strategy towards space-based computing, with plans to deploy up to one million satellites for an \"Orbital Data Center\" network. This strategic pivot is closely linked to the company's merger with xAI and signals a move beyond traditional satellite internet services towards integrated AI solutions in orbit. This represents a significant expansion of its market ambition.",
+      "confidence": 0.95,
+      "tags": [
+        "market strategy",
+        "space-based computing",
+        "AI",
+        "Starlink",
+        "xAI",
+        "orbital data center",
+        "March 2026"
+      ],
+      "references": [
+        {
+          "url": "https://satnews.com/2026/03/09/spacex-evolves-beyond-broadband-with-million-satellite-ai-data-center-plan-amazon-mounts-legal-challenge/",
+          "title": "satnews.com"
+        },
+        {
+          "url": "https://cryptorank.io/news/feed/463cb-elon-musk-s-x-ai-loses-more-co-founders-in-restructuring-ahead-of-1-75-t-ipo",
+          "title": "cryptorank.io"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:40:07.893Z"
+    },
+    {
+      "id": "5050e7f9-49c9-4b0b-828e-72d9e3c25fa5",
+      "agent_id": "market",
+      "round": 3,
+      "category": "market",
+      "title": "Starlink's Aggressive Customer Acquisition Strategy and User Growth",
+      "description": "Starlink is employing an aggressive customer acquisition strategy in 2026, characterized by significant price reductions for hardware (Starlink Mini at $229) and monthly subscriptions (e.g., $40/month residential in the US). This strategy aims to rapidly gain market share, especially in underserved regions and through service diversification into aviation (over 1,000 aircraft equipped) and direct-to-cell connectivity, which projects 25 million active users by the end of 2026. While specific CAC figures for 2026 are not detailed, the focus on subsidized hardware and pricing suggests a high CAC in the short term, prioritizing user base expansion. Starlink's subscriber base is projected to reach 18.4 million by the end of 2026.",
+      "confidence": 0.9,
+      "tags": [
+        "customer acquisition",
+        "Starlink",
+        "pricing strategy",
+        "user growth",
+        "CAC",
+        "direct-to-cell",
+        "aviation",
+        "maritime"
+      ],
+      "references": [
+        {
+          "url": "https://www.dishytech.com/starlink-just-had-a-massive-2025-and-2026-could-be-even-bigger/",
+          "title": "dishytech.com"
+        },
+        {
+          "url": "https://medium.com/the-investors-handbook/the-real-reason-starlink-is-slashing-prices-ahead-of-its-1-5-trillion-ipo-4296f7ea41f4",
+          "title": "medium.com"
+        },
+        {
+          "url": "https://www.skylinker.io/p/starlink-in-2025-2026-the-road-to-hegemony-eng",
+          "title": "skylinker.io"
+        },
+        {
+          "url": "https://www.basenor.com/blogs/news/starlink-mobile-targets-25m-users-by-end-of-2026-the-numbers",
+          "title": "basenor.com"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Starlink",
+          "title": "wikipedia.org"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:40:26.316Z"
+    },
+    {
+      "id": "009d0b49-1603-4483-88f0-942ad711695a",
+      "agent_id": "financial",
+      "round": 4,
+      "category": "financial",
+      "title": "SpaceX Starlink Revenue and Growth Projections (March 2026)",
+      "description": "Starlink is projected to be the primary revenue driver for SpaceX, with an estimated $18.7 billion in revenue for 2026. This represents nearly 79% of SpaceX's total projected revenue of $23.8 billion for the same year. Starlink is also expected to experience significant growth, with projections of 80% annual growth.",
+      "confidence": 0.95,
+      "tags": [
+        "Starlink",
+        "revenue",
+        "projections",
+        "growth",
+        "financials",
+        "2026"
+      ],
+      "references": [
+        {
+          "url": "https://spacexstock.com/spacex-imminent-ipo-valued-1-75-trillion/",
+          "title": "spacexstock.com"
+        },
+        {
+          "url": "https://www.gulf-times.com/article/722302/business/is-spacex-worth-175tn-key-questions-for-musks-big-ipo",
+          "title": "gulf-times.com"
+        },
+        {
+          "url": "https://global.morningstar.com/en-nd/stocks/does-spacexs-sky-high-valuation-make-sense",
+          "title": "morningstar.com"
+        },
+        {
+          "url": "https://www.marketbeat.com/originals/the-spacex-ipo-could-be-the-biggest-everheres-what-we-know/",
+          "title": "marketbeat.com"
+        },
+        {
+          "url": "https://forgeglobal.com/spacex_stock/",
+          "title": "forgeglobal.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:40:35.658Z"
+    },
+    {
+      "id": "d561c09b-a46f-4c03-8e05-c375f23fd96f",
+      "agent_id": "operational",
+      "round": 5,
+      "category": "operational",
+      "title": "Starlink User Growth and Revenue Projections (March 2026)",
+      "description": "As of February 2026, Starlink surpassed 10 million customers worldwide, with projections of 25 million+ active users by the end of 2026, averaging 52,000 new users daily. Starlink Mobile is active with 10 million monthly users globally. The Starlink constellation comprises over 9,845 operational satellites as of March 1, 2026, out of nearly 10,000 in orbit. Starlink is projected to generate $9 billion in revenue for SpaceX in 2026.",
+      "confidence": 0.95,
+      "tags": [
+        "Starlink",
+        "user growth",
+        "revenue projections",
+        "satellite constellation",
+        "operational metrics"
+      ],
+      "references": [
+        {
+          "url": "https://teslanorth.com/2026/02/13/starlink-surpasses-10-million-active-users-worldwide/",
+          "title": "Starlink surpasses 10 million active users worldwide"
+        },
+        {
+          "url": "https://www.tekedia.com/spacex-starlink-records-over-9-million-active-users/",
+          "title": "SpaceX Starlink records over 9 million active users"
+        },
+        {
+          "url": "https://www.basenor.com/blogs/news/starlink-mobile-targets-25m-users-by-end-of-2026-the-numbers",
+          "title": "Starlink Mobile targets 25M users by end of 2026"
+        },
+        {
+          "url": "https://technext24.com/2026/03/03/starlink-hit-9b-revenue-2026-satellite/",
+          "title": "SpaceX Starlink hit $9B revenue in 2026"
+        },
+        {
+          "url": "https://keeptrack.space/x-report/spacex-brief-2026-03-01",
+          "title": "SpaceX Starlink Brief"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Starlink",
+          "title": "Starlink"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:42:34.549Z"
+    },
+    {
+      "id": "b0af8e09-47e5-40e9-853b-437920c17948",
+      "agent_id": "legal",
+      "round": 2,
+      "category": "regulatory",
+      "title": "SpaceX Faces FAA Licensing Delays for Starship Test Flights (March 2026)",
+      "description": "SpaceX is experiencing delays in obtaining FAA licenses for Starship test flights. Existing Falcon 9 and Falcon Heavy licenses are grandfathered until March 10, 2026, but Starship requires new licenses under the more complex Part 450 regulations. These delays pose a risk to SpaceX's launch cadence and technological development, potentially impacting its IPO valuation.",
+      "confidence": 0.9,
+      "tags": [
+        "regulatory",
+        "FAA",
+        "Starship",
+        "licensing",
+        "IPO risks"
+      ],
+      "references": [
+        {
+          "url": "https://spacexstock.com/spacex-starlink-ipo-targeting-high-valuation/",
+          "title": "spacexstock.com"
+        },
+        {
+          "url": "https://finviz.com/news/335615/the-spacex-ipo-could-be-the-biggest-ever-heres-what-we-know",
+          "title": "finviz.com"
+        },
+        {
+          "url": "https://longbridge.com/news/279092948",
+          "title": "longbridge.com"
+        },
+        {
+          "url": "https://eu.36kr.com/en/p/3715610278687107",
+          "title": "36kr.com"
+        },
+        {
+          "url": "https://mlq.ai/prediction/brief/elon-musk/elon-musk-markets-brief-march-13-2026-ryanair-feud-fades-as-spacex-ipo-bets-surg-2026-03-13/",
+          "title": "mlq.ai"
+        },
+        {
+          "url": "https://spacepolicyonline.com/news/spacex-complains-of-starship-licensing-delay-as-house-committee-questions-faa-regs/",
+          "title": "spacepolicyonline.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:43:26.420Z"
+    },
+    {
+      "id": "32996fbc-8876-4ba8-8850-d5f3ac48fc66",
+      "agent_id": "management",
+      "round": 4,
+      "category": "regulatory_risk",
+      "title": "Ongoing FAA Scrutiny and Legal Challenges for SpaceX Starship Operations",
+      "description": "SpaceX continues to face significant regulatory hurdles and legal challenges from the FAA concerning its Starship program. Despite the FAA withdrawing proposed rules on orbital debris removal, it issued a Safety Alert for Operators (SAFO) in January 2026, highlighting extreme safety risks from falling space debris. SpaceX has also been involved in legal disputes with the FAA over launch and reentry licensing delays and environmental reviews, with conservation groups suing over environmental assessments for Starship operations. SpaceX itself has threatened to sue the FAA over alleged regulatory overreach and has been fined $633,009 for procedural violations related to two 2023 launches, which it disputes. These issues collectively impact the timely operationalization and expansion of Starship, a key component of SpaceX's growth strategy.",
+      "confidence": 0.9,
+      "tags": [
+        "FAA",
+        "Starship",
+        "regulatory",
+        "legal"
+      ],
+      "references": [
+        {
+          "url": "https://gizmodo.com/rocket-companies-win-as-feds-retreat-on-orbital-debris-crackdown-2000732834",
+          "title": "gizmodo.com"
+        },
+        {
+          "url": "https://www.propublica.org/article/faa-trump-space-junk-safety-spacex-rockets",
+          "title": "propublica.org"
+        },
+        {
+          "url": "https://satnews.com/2026/03/12/faa-rescinds-proposed-orbital-debris-rule-amid-industry-pressure-and-regulatory-reassessment/",
+          "title": "satnews.com"
+        },
+        {
+          "url": "https://www.nelsonmullins.com/insights/blogs/the-vanguard/all/space-industry-litigation-trends-for-2026",
+          "title": "nelsonmullins.com"
+        },
+        {
+          "url": "https://ceooutlookmagazine.com/news/elon-musk-spacex-to-sue-faa-over-regulatory-overreach/",
+          "title": "ceooutlookmagazine.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:45:01.080Z"
+    },
+    {
+      "id": "16b935c6-8956-4d21-b9f1-ff838d0e7e57",
+      "agent_id": "management",
+      "round": 4,
+      "category": "regulatory_risk",
+      "title": "FCC Scrutiny and Competitive Challenges for SpaceX's Satellite Services",
+      "description": "SpaceX's Starlink and future ventures face FCC-related challenges, including direct-to-device (D2D) service concerns from competitors like Ligado and AST SpaceMobile, who question the coexistence of SpaceX's proposed L-band D2D operations with existing systems. Furthermore, SpaceX's plan for a million-satellite constellation for orbital data centers has prompted WISPA to ask the FCC to assess potential interference with terrestrial operations. Tensions are also high with Amazon's Project Kuiper, as Amazon petitioned the FCC to deny SpaceX's satellite constellation application, citing vagueness and potential overreach, while facing its own FCC pressure to deploy its satellites by the July 2026 deadline. As of February 2026, Amazon has deployed approximately 200 satellites, far behind Starlink's approximately 10,000 operational satellites.",
+      "confidence": 0.9,
+      "tags": [
+        "FCC",
+        "Starlink",
+        "regulatory",
+        "legal",
+        "competition"
+      ],
+      "references": [
+        {
+          "url": "https://communicationsdaily.com/news/2026/02/24/Critics-Discuss-Concerns-About-SpaceXs-D2D-With-FCC-2602230044",
+          "title": "communicationsdaily.com"
+        },
+        {
+          "url": "https://www.lightreading.com/regulatory-politics/wispa-raises-interference-concerns-about-spacex-s-mega-constellation",
+          "title": "lightreading.com"
+        },
+        {
+          "url": "https://www.telecoms.com/regulation/fcc-chair-attacks-amazon-after-anti-spacex-filing",
+          "title": "telecoms.com"
+        },
+        {
+          "url": "https://gizmodo.com/feds-to-amazon-quit-whining-about-spacex-and-launch-some-damn-satellites-2000732883",
+          "title": "gizmodo.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:45:13.866Z"
+    },
+    {
+      "id": "eb2e8ef0-0349-4984-ba1a-0d2209bd73f4",
+      "agent_id": "market",
+      "round": 4,
+      "category": "market",
+      "title": "Starlink's Explosive Growth Driving SpaceX Valuation",
+      "description": "Starlink is experiencing rapid user and revenue expansion, with projections indicating it will account for nearly 80% of SpaceX's total revenue by 2026. By the end of 2026, Starlink Mobile aims for 25 million active users, building on 9.2 million global subscribers by the end of 2025. Starlink revenue is projected to reach $18.7 billion in 2026, up from an estimated $10.6 billion in 2025. This substantial growth is a key factor underpinning SpaceX's potential mid-2026 IPO valuation, estimated between $1.5 trillion and $1.75 trillion.",
+      "confidence": 0.95,
+      "tags": [
+        "Starlink",
+        "revenue",
+        "user growth",
+        "IPO",
+        "valuation",
+        "market share",
+        "growth drivers"
+      ],
+      "references": [
+        {
+          "url": "https://www.fool.com/investing/2026/01/31/why-2026-spacex-ipo-is-actually-all-about-starlink/",
+          "title": "fool.com"
+        },
+        {
+          "url": "https://www.kavout.com/market-lens/is-spacex-really-going-public-in-2026",
+          "title": "kavout.com"
+        },
+        {
+          "url": "https://www.bitget.com/news/detail/12560605227843",
+          "title": "bitget.com"
+        },
+        {
+          "url": "https://technext24.com/2026/03/03/starlink-hit-9b-revenue-2026-satellite/",
+          "title": "technext24.com"
+        },
+        {
+          "url": "https://www.basenor.com/blogs/news/starlink-mobile-targets-25m-users-by-end-of-2026-the-numbers",
+          "title": "basenor.com"
+        },
+        {
+          "url": "https://investinglive.com/stock-market-update/musks-spacexs-starlink-tops-9-million-customers-as-subscriber-growth-accelerates-20251223/",
+          "title": "investinglive.com"
+        },
+        {
+          "url": "https://www.barchart.com/story/news/694132/the-spacex-ipo-could-be-the-biggest-ever-heres-what-we-know/",
+          "title": "barchart.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:45:59.619Z"
+    },
+    {
+      "id": "2781e629-b23d-47fe-a6ec-e51196cb8090",
+      "agent_id": "legal",
+      "round": 3,
+      "category": "legal",
+      "title": "FAA Rescinds Orbital Debris Removal Rule, Easing Regulatory Burden on SpaceX (January 2026)",
+      "description": "The FAA withdrew a proposed rule on January 15, 2026, that would have required commercial launch providers to remove rocket upper stages from orbit within 25 years. SpaceX had argued this mandate would overestimate costs and underestimate benefits. The FAA's decision to withdraw the rule, citing a need for further study on economic impact and legal authority, reduces immediate regulatory pressure on SpaceX regarding orbital debris, potentially impacting long-term space sustainability discussions.",
+      "confidence": 0.85,
+      "tags": [
+        "regulatory",
+        "FAA",
+        "orbital debris",
+        "space sustainability",
+        "SpaceX",
+        "January 2026"
+      ],
+      "references": [
+        {
+          "url": "https://satnews.com/2026/03/12/faa-rescinds-proposed-orbital-debris-rule-amid-industry-pressure-and-regulatory-reassessment/",
+          "title": "satnews.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:46:58.052Z"
+    },
+    {
+      "id": "5b310c66-15a4-45a7-861c-367b623d90fa",
+      "agent_id": "market",
+      "round": 5,
+      "category": "market",
+      "title": "SpaceX's Strategic Pivot to Space-Based Computing and AI Integration (March 2026)",
+      "description": "SpaceX is strategically diversifying beyond its core launch and satellite internet services by merging with xAI and planning for an \"Orbital Data Center\" network, aiming to deploy up to one million satellites. This move positions SpaceX to compete with terrestrial cloud giants and introduces new competitive dynamics in the satellite internet market, with Amazon lodging objections to SpaceX's ambitious satellite deployment plans. This pivot is expected to significantly influence SpaceX's future revenue streams and market valuation as it prepares for a potential IPO in mid-2026.",
+      "confidence": 0.95,
+      "tags": [
+        "market strategy",
+        "space-based computing",
+        "AI",
+        "Starlink",
+        "xAI",
+        "orbital data center",
+        "competition",
+        "IPO"
+      ],
+      "references": [
+        {
+          "url": "https://www.mexc.com/news/821783",
+          "title": "mexc.com"
+        },
+        {
+          "url": "https://www.mexc.co/news/821783",
+          "title": "mexc.co"
+        },
+        {
+          "url": "https://www.barchart.com/story/news/694132/the-spacex-ipo-could-be-the-biggest-ever-heres-what-we-know",
+          "title": "barchart.com"
+        },
+        {
+          "url": "https://global.morningstar.com/en-eu/stocks/does-spacexs-sky-high-valuation-make-sense",
+          "title": "morningstar.com"
+        },
+        {
+          "url": "https://www.heygotrade.com/en/news/spacex-stock-prediction-hitting-1-200-at-2026-ipo",
+          "title": "heygotrade.com"
+        },
+        {
+          "url": "https://satnews.com/2026/03/09/spacex-evolves-beyond-broadband-with-million-satellite-ai-data-center-plan-amazon-mounts-legal-challenge/",
+          "title": "satnews.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:47:04.251Z"
+    },
+    {
+      "id": "64454af9-fef2-42fc-b993-e9d7f2ae785d",
+      "agent_id": "legal",
+      "round": 3,
+      "category": "legal",
+      "title": "SpaceX IPO Preparations Uncover Potential Legal and Execution Risks (March 2026)",
+      "description": "SpaceX is reportedly preparing for a potential IPO with a confidential filing in March 2026, targeting a valuation exceeding $1.75 trillion. Key legal advisors have been hired, including Gibson Dunn and Davis Polk & Wardwell. While specific IPO legal risks are not detailed, potential concerns include the polarization of Elon Musk, which could attract regulatory friction, and any further setbacks in Starship development. The company's ambitious valuation also presents a risk if execution falters.",
+      "confidence": 0.9,
+      "tags": [
+        "IPO",
+        "legal risk",
+        "valuation",
+        "SpaceX",
+        "Elon Musk",
+        "Starship",
+        "March 2026"
+      ],
+      "references": [
+        {
+          "url": "https://spacexstock.com/spacex-prepares-1-75-trillion-ipo-filing-march-2026/",
+          "title": "spacexstock.com"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/business/exclusive-spacex-taps-gibson-dunn-and-davis-polk-wardwell-legal-advisors-blockbuster-ipo-sources-say-5992506",
+          "title": "channelnewsasia.com"
+        },
+        {
+          "url": "https://www.morningstar.com/news/marketwatch/20260313208/musk-admits-xai-was-not-built-right-as-it-contends-with-a-founder-exodus",
+          "title": "morningstar.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:47:04.563Z"
+    },
+    {
+      "id": "fb1f19d8-1a4c-4e27-9853-52bfba0116e1",
+      "agent_id": "management",
+      "round": 5,
+      "category": "management",
+      "title": "SpaceX Leadership and xAI Restructuring (March 2026)",
+      "description": "As of March 14, 2026, SpaceX itself has not announced leadership changes. However, Elon Musk's AI startup, xAI, has undergone significant restructuring with co-founders departing. SpaceX and Tesla executives are involved in auditing xAI. NASA also saw leadership changes impacting programs involving SpaceX, with Ken Bowersox retiring and Steve Stich moving to the HLS program. SpaceX is preparing for a potential IPO with valuations estimated between $1.5 trillion and $1.75 trillion.",
+      "confidence": 0.9,
+      "tags": [
+        "leadership",
+        "xAI",
+        "restructuring",
+        "IPO",
+        "NASA"
+      ],
+      "references": [
+        {
+          "url": "https://www.mexc.co/en-PH/news/927984",
+          "title": "mexc.co"
+        },
+        {
+          "url": "https://cryptorank.io/news/feed/463cb-elon-musk-s-x-ai-loses-more-co-founders-in-restructuring-ahead-of-1-75-t-ipo",
+          "title": "cryptorank.io"
+        },
+        {
+          "url": "https://spacepolicyonline.com/news/two-top-nasa-spaceflight-leaders-replaced/",
+          "title": "spacepolicyonline.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:47:04.739Z"
+    },
+    {
+      "id": "e7a53d23-a563-4c11-9890-6eb7d24771c9",
+      "agent_id": "management",
+      "round": 5,
+      "category": "operational",
+      "title": "SpaceX Starship V3 Testing and IFT-12 Preparations (March 2026)",
+      "description": "As of March 2026, SpaceX is preparing for the 12th integrated flight test (IFT-12) of Starship, targeting early April 2026, featuring the debut of Starship V3. Ship 39 (V3 upper stage) has undergone cryoproof testing, and Booster 19 is in the engine installation phase. SpaceX has installed a water-cooled flame trench at Pad B to support rapid reusability. FAA flight-safety approval has been granted, with final regulatory steps pending. Starship V3 aims for over 100 metric tons payload capacity to LEO, and its development is crucial for NASA's Artemis lunar program, with in-space refueling milestones targeted for 2026. Eleven Starship test flights have occurred, with six successful and five failures.",
+      "confidence": 0.9,
+      "tags": [
+        "Starship",
+        "V3",
+        "IFT-12",
+        "Artemis",
+        "reusability",
+        "testing"
+      ],
+      "references": [
+        {
+          "url": "https://www.basenor.com/blogs/news/starship-testing-resumes-v3-and-ift-12-are-coming-fast",
+          "title": "basenor.com"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-is-about-4-weeks-away-from-launching-its-most-powerful-starship-yet-elon-musk-says",
+          "title": "space.com"
+        },
+        {
+          "url": "https://www.teslarati.com/elon-musk-updated-starship-v3-maiden-launch-target-date/",
+          "title": "teslarati.com"
+        },
+        {
+          "url": "https://www.teslarati.com/nasa-watchdog-starship-artemis-timeline/",
+          "title": "teslarati.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:47:05.899Z"
+    },
+    {
+      "id": "ad3218c8-f1c1-4ca1-a7d3-9e338215c269",
+      "agent_id": "management",
+      "round": 5,
+      "category": "operational",
+      "title": "Starlink Launch Cadence and Service Performance Updates (March 2026)",
+      "description": "In early March 2026, SpaceX continued its aggressive Starlink launch cadence with multiple Falcon 9 missions deploying V2 Mini Optimized satellites. For instance, on March 14, 2026, 29 Starlink V2 Mini Optimized satellites were launched from Florida. Starlink's performance metrics show varied speeds: Starlink Mobile offers 4Mbps (potential for 150Mbps with 2027 upgrades), Gen3 satellites achieve median latency of 25.7ms and 100-200 Mbps download speeds, Residential plans range from 200-500+ Mbps, Mini service offers 60-170 Mbps, and Maritime offers 100-200 Mbps. SpaceX has launched its 600th Starlink satellite of 2026 and aims for global contiguous coverage for Starlink Mobile within six months. An upgraded Direct-to-Cell service is targeted for late 2027 with speeds up to 150Mbps.",
+      "confidence": 0.95,
+      "tags": [
+        "Starlink",
+        "launch cadence",
+        "performance",
+        "speeds",
+        "latency",
+        "Direct-to-Cell"
+      ],
+      "references": [
+        {
+          "url": "https://www.basenor.com/blogs/news/spacex-falcon-9-b1095-6-launches-starlink-group-10-48-today",
+          "title": "basenor.com"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=71pjlYgCS-M",
+          "title": "youtube.com"
+        },
+        {
+          "url": "https://www.edhat.com/news/spacex-set-for-overnight-rocket-launch-from-vandenberg-could-bring-sonic-booms/",
+          "title": "edhat.com"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/spacexs-ship-39-is-so-cool-in-starship-v3-test-space-photo-of-the-day-for-march-9-2026",
+          "title": "space.com"
+        },
+        {
+          "url": "https://uk.pcmag.com/wireless-carriers/163772/how-fast-spacex-partner-offers-details-on-starlink-mobiles-current-speeds",
+          "title": "pcmag.com"
+        },
+        {
+          "url": "https://www.pcmag.com/news/starlink-residential-lite-200mbps-plan-speed-tests",
+          "title": "pcmag.com"
+        },
+        {
+          "url": "https://spaceflightnow.com/2026/03/03/live-coverage-spacex-to-launch-29-starlink-satellites-on-falcon-9-rocket-from-cape-canaveral-10/",
+          "title": "spaceflightnow.com"
+        },
+        {
+          "url": "https://www.rcrwireless.com/20260304/5g/spacex-starlink-mobile",
+          "title": "rcrwireless.com"
+        },
+        {
+          "url": "https://satnews.com/2026/02/25/spacex-unveils-150mbps-performance-target-for-upgraded-direct-to-cell-starlink/",
+          "title": "satnews.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:47:06.215Z"
+    },
+    {
+      "id": "79bb35b1-ac0c-45c9-b783-c9b7687f5c15",
+      "agent_id": "management",
+      "round": 5,
+      "category": "operational",
+      "title": "SpaceX March 2026 Launch Activity and Starship Milestones",
+      "description": "SpaceX maintained a high Starlink launch cadence in March 2026, with two Falcon 9 missions on March 13 deploying a total of 54 satellites. Additional Starlink missions are scheduled for March 20 and March 22. The company is preparing for the Starship V3's maiden flight, IFT-12, targeted for early April 2026, with key flight milestones for the HLS program and an uncrewed Mars mission (arrival 2027) dependent on its progress. As of March 13, 2026, 9,938 Starlink satellites were operational. A critical conjunction for STARLINK-35760 is predicted for March 18, 2026.",
+      "confidence": 0.95,
+      "tags": [
+        "Starlink",
+        "Starship",
+        "launch cadence",
+        "HLS",
+        "Mars mission",
+        "space traffic"
+      ],
+      "references": [
+        {
+          "url": "https://keeptrack.space/x-report/spacex-brief-2026-03-13",
+          "title": "keeptrack.space"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-starlink-launch-group-17-31-b1071-vsfb-ocisly-group-10-48-b1095-ccsfs-jrti",
+          "title": "space.com"
+        },
+        {
+          "url": "https://spaceflightnow.com/2026/03/",
+          "title": "spaceflightnow.com"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-is-about-4-weeks-away-from-launching-its-most-powerful-starship-yet-elon-musk-says",
+          "title": "space.com"
+        },
+        {
+          "url": "https://www.teslarati.com/elon-musk-updated-starship-v3-maiden-launch-target-date/",
+          "title": "teslarati.com"
+        }
+      ],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:47:27.253Z"
+    },
+    {
+      "id": "238a4f89-abe9-4be5-be67-3ec6af4a50c0",
+      "agent_id": "legal",
+      "round": 4,
+      "category": "legal",
+      "title": "SpaceX Continues Aggressive Launch Cadence Amidst Evolving FAA and FCC Scrutiny (March 2026)",
+      "description": "SpaceX has maintained a high launch cadence in March 2026, with multiple Falcon 9 launches carrying Starlink satellites and continued Starship V3 testing for IFT-12. This operational success, however, occurs against a backdrop of ongoing scrutiny from the FAA regarding Starship operations and the FCC concerning Starlink services and competition. The successful launches and tests do not negate the potential for future regulatory interventions or delays that could impact SpaceX's IPO and growth trajectory.",
+      "confidence": 0.9,
+      "tags": [
+        "regulatory",
+        "FAA",
+        "FCC",
+        "Starlink",
+        "Starship",
+        "launch cadence",
+        "legal risk",
+        "March 2026"
+      ],
+      "references": [],
+      "parent_finding_id": null,
+      "created_at": "2026-03-14T17:48:17.446Z"
+    }
+  ],
+  "connections": [
+    {
+      "id": "247cda36-16d0-471a-8b5f-162a3639bb4c",
+      "from_finding_id": "ddd328fa-602f-49ba-96c7-1ca89fa3d80e",
+      "to_finding_id": "b97b65b4-60df-44ed-a2f6-3049bbe08d89",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The financial agent's finding provides specific, recent projections for SpaceX's IPO valuation and revenue, which directly supports my earlier finding on SpaceX's overall valuation and funding landscape.",
+      "created_by": "market",
+      "round": 2,
+      "created_at": "2026-03-14T17:37:06.968Z"
+    },
+    {
+      "id": "1678125b-9ea7-4965-b0ac-bb7dc7cd557f",
+      "from_finding_id": "46edd265-3978-4218-bd7d-686461f6a9a7",
+      "to_finding_id": "7aa22f8d-32b6-4c79-af66-d9af852d63c3",
+      "relationship": "contradicts",
+      "strength": 0.7,
+      "reasoning": "The highly intense and demanding culture described in the leadership team finding, coupled with potential for high turnover and \"sink-or-swim\" dynamics, could present risks to the smooth execution of a high-stakes IPO, as suggested by the legal agent's finding on IPO preparations. This tension highlights potential execution risks despite strong leadership and financial projections.",
+      "created_by": "management",
+      "round": 2,
+      "created_at": "2026-03-14T17:38:19.899Z"
+    },
+    {
+      "id": "2329b4b1-bd1d-4a94-a7d3-04ba536cade5",
+      "from_finding_id": "beb2ef24-6752-474e-a752-2f73dd1c5ebb",
+      "to_finding_id": "d2fa1e49-dfd6-44da-998d-f07d3833e6c1",
+      "relationship": "contradicts",
+      "strength": 0.6,
+      "reasoning": "The \"ruthless efficiency\" and \"sink-or-swim\" dynamics described in the company culture finding could potentially lead to employee disputes or a higher propensity for legal challenges, such as the ongoing NLRB case mentioned in the legal agent's finding on litigation. The aggressive culture may not align with regulatory bodies or could foster environments that lead to legal friction.",
+      "created_by": "management",
+      "round": 2,
+      "created_at": "2026-03-14T17:38:34.706Z"
+    },
+    {
+      "id": "fac52220-e896-48d9-8935-5c19a421e280",
+      "from_finding_id": "b97b65b4-60df-44ed-a2f6-3049bbe08d89",
+      "to_finding_id": "7aa22f8d-32b6-4c79-af66-d9af852d63c3",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "Both findings provide supporting financial data and projections for SpaceX's IPO, with the new finding offering more specific valuation and revenue figures.",
+      "created_by": "legal",
+      "round": 1,
+      "created_at": "2026-03-14T17:38:53.096Z"
+    },
+    {
+      "id": "21caedcf-de65-44df-8e5b-1bebeb5ef87c",
+      "from_finding_id": "46edd265-3978-4218-bd7d-686461f6a9a7",
+      "to_finding_id": "d2fa1e49-dfd6-44da-998d-f07d3833e6c1",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "The employee count of 18,154 provided in this finding is relevant to understanding the scale of operations and potential labor relations issues that could fall under litigation trends.",
+      "created_by": "legal",
+      "round": 1,
+      "created_at": "2026-03-14T17:39:24.105Z"
+    },
+    {
+      "id": "5dad2fa5-7a16-4c02-aa1c-9e498d5a383c",
+      "from_finding_id": "6051f7f7-ae31-48b1-a496-3191b3868a3a",
+      "to_finding_id": "c2acdeff-b849-4600-bfec-9f2d03dde0ed",
+      "relationship": "amplifies",
+      "strength": 0.8,
+      "reasoning": "SpaceX's aggressive scaling of manufacturing (Starship Gigafactory, Starlink production) and launch cadence (targeting over 200 launches in 2026) directly supports and amplifies its dominant position in the commercial launch market and its continued growth in Starlink services, as stated in the market finding.",
+      "created_by": "operational",
+      "round": 4,
+      "created_at": "2026-03-14T17:39:27.681Z"
+    },
+    {
+      "id": "dd63ed06-7ca9-4c78-a8d7-c0c94942352c",
+      "from_finding_id": "beb2ef24-6752-474e-a752-2f73dd1c5ebb",
+      "to_finding_id": "d2fa1e49-dfd6-44da-998d-f07d3833e6c1",
+      "relationship": "supports",
+      "strength": 0.85,
+      "reasoning": "The described company culture, with its high intensity and potential for burnout, directly supports the potential for litigation and labor relations issues identified in the legal finding.",
+      "created_by": "legal",
+      "round": 1,
+      "created_at": "2026-03-14T17:40:07.504Z"
+    },
+    {
+      "id": "902001de-3562-42c5-859a-6d56625da13c",
+      "from_finding_id": "dfbdc3b5-f92e-479b-8aa9-5a6727091b5c",
+      "to_finding_id": "ddd328fa-602f-49ba-96c7-1ca89fa3d80e",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The new finding provides specific, up-to-date details on IPO preparations and valuation targets that support the broader finding on valuation and funding.",
+      "created_by": "management",
+      "round": 3,
+      "created_at": "2026-03-14T17:40:24.673Z"
+    },
+    {
+      "id": "00102687-d9dc-4f05-82dc-8da535d1d060",
+      "from_finding_id": "46edd265-3978-4218-bd7d-686461f6a9a7",
+      "to_finding_id": "6051f7f7-ae31-48b1-a496-3191b3868a3a",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "The presence of experienced leadership in key operational areas (e.g., Vehicle Engineering, Propulsion, Production & Launch) supports the company's ability to scale manufacturing and launch operations as detailed in the operational finding.",
+      "created_by": "market",
+      "round": 3,
+      "created_at": "2026-03-14T17:41:06.511Z"
+    },
+    {
+      "id": "a42cc9ca-ac3b-49ce-bdfb-c9725f8ccb63",
+      "from_finding_id": "dfbdc3b5-f92e-479b-8aa9-5a6727091b5c",
+      "to_finding_id": "7aa22f8d-32b6-4c79-af66-d9af852d63c3",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The new finding about IPO preparations and valuation directly supports and provides updated quantitative data for the existing legal finding on IPO preparations and financial projections.",
+      "created_by": "management",
+      "round": 3,
+      "created_at": "2026-03-14T17:41:10.873Z"
+    },
+    {
+      "id": "a840fac0-f1ec-4229-8443-8a06e90d82f1",
+      "from_finding_id": "086e97f4-9d80-4ec5-b858-75eeb934af16",
+      "to_finding_id": "dfbdc3b5-f92e-479b-8aa9-5a6727091b5c",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "A robust board of directors, as detailed in this finding, provides essential governance and oversight, which is a prerequisite for successful IPO preparations and achieving target valuations.",
+      "created_by": "market",
+      "round": 3,
+      "created_at": "2026-03-14T17:41:25.556Z"
+    },
+    {
+      "id": "3138b8ad-e270-400d-9f0c-796d69db650a",
+      "from_finding_id": "beb2ef24-6752-474e-a752-2f73dd1c5ebb",
+      "to_finding_id": "5050e7f9-49c9-4b0b-828e-72d9e3c25fa5",
+      "relationship": "supports",
+      "strength": 0.85,
+      "reasoning": "The high-intensity, performance-driven culture described is essential for executing aggressive customer acquisition and user growth strategies, as seen with Starlink.",
+      "created_by": "market",
+      "round": 3,
+      "created_at": "2026-03-14T17:41:40.319Z"
+    },
+    {
+      "id": "8da5bac4-5190-4dbb-af25-6ea5199f583b",
+      "from_finding_id": "5e17b468-9ba4-4230-8d79-02daccb519be",
+      "to_finding_id": "c2acdeff-b849-4600-bfec-9f2d03dde0ed",
+      "relationship": "amplifies",
+      "strength": 0.85,
+      "reasoning": "This strategic pivot towards space-based computing and AI leverages the existing Starlink infrastructure, representing a future growth driver that amplifies SpaceX's potential market dominance.",
+      "created_by": "market",
+      "round": 3,
+      "created_at": "2026-03-14T17:42:10.164Z"
+    },
+    {
+      "id": "5f3deca6-a90f-4921-8576-426528943690",
+      "from_finding_id": "c2acdeff-b849-4600-bfec-9f2d03dde0ed",
+      "to_finding_id": "009d0b49-1603-4483-88f0-942ad711695a",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The market finding's revenue figures for Starlink ($10B in 2025, $24B in 2026) directly support and validate the financial projections for Starlink's revenue and growth.",
+      "created_by": "financial",
+      "round": 4,
+      "created_at": "2026-03-14T17:42:10.921Z"
+    },
+    {
+      "id": "215d9bfc-db4d-4712-ab94-81e5b13738c8",
+      "from_finding_id": "009d0b49-1603-4483-88f0-942ad711695a",
+      "to_finding_id": "5050e7f9-49c9-4b0b-828e-72d9e3c25fa5",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The strong revenue and growth projections for Starlink are a direct result of its aggressive customer acquisition strategies and user growth.",
+      "created_by": "market",
+      "round": 3,
+      "created_at": "2026-03-14T17:42:24.037Z"
+    },
+    {
+      "id": "cb57428e-5a2f-49e7-b891-8ed999ad078e",
+      "from_finding_id": "dfbdc3b5-f92e-479b-8aa9-5a6727091b5c",
+      "to_finding_id": "b97b65b4-60df-44ed-a2f6-3049bbe08d89",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The management finding's IPO valuation target of over $1.75 trillion and funding goal of $50 billion directly aligns with and provides a specific near-term target for the broader valuation and funding projections previously identified.",
+      "created_by": "financial",
+      "round": 4,
+      "created_at": "2026-03-14T17:42:24.448Z"
+    },
+    {
+      "id": "052c730a-d59f-4be7-9083-63d3e7f41d3f",
+      "from_finding_id": "643e26e8-f03d-495c-a2ec-5b185c3b5eaf",
+      "to_finding_id": "009d0b49-1603-4483-88f0-942ad711695a",
+      "relationship": "contradicts",
+      "strength": 0.7,
+      "reasoning": "While my finding projects strong revenue growth for Starlink, the market finding highlights significant emerging competitors and market challenges that could potentially undermine the aggressive growth projections, introducing risk and questioning the sustainability of Starlink's current dominance.",
+      "created_by": "financial",
+      "round": 4,
+      "created_at": "2026-03-14T17:42:41.539Z"
+    },
+    {
+      "id": "5b0699f5-c1c3-40b7-85a6-befaa98e0476",
+      "from_finding_id": "b6eee8d0-97d6-402a-848d-47c89bbb56e9",
+      "to_finding_id": "b97b65b4-60df-44ed-a2f6-3049bbe08d89",
+      "relationship": "contradicts",
+      "strength": 0.8,
+      "reasoning": "My finding projects valuations based on growth and market position, but the management finding details specific legal and regulatory hurdles (Amazon's objection, NASA funding caps) that directly challenge the assumptions underpinning those projections and could negatively impact the valuation and overall financial outlook.",
+      "created_by": "financial",
+      "round": 4,
+      "created_at": "2026-03-14T17:42:54.350Z"
+    },
+    {
+      "id": "226aef0b-8bcc-4849-91c3-bfe26a35fd9b",
+      "from_finding_id": "009d0b49-1603-4483-88f0-942ad711695a",
+      "to_finding_id": "d561c09b-a46f-4c03-8e05-c375f23fd96f",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The operational user growth directly supports the financial revenue projections for Starlink.",
+      "created_by": "financial",
+      "round": 5,
+      "created_at": "2026-03-14T17:43:50.390Z"
+    },
+    {
+      "id": "69acf712-0d0c-4b4b-a57d-b559f53f2523",
+      "from_finding_id": "b97b65b4-60df-44ed-a2f6-3049bbe08d89",
+      "to_finding_id": "b0af8e09-47e5-40e9-853b-437920c17948",
+      "relationship": "contradicts",
+      "strength": 0.8,
+      "reasoning": "The legal finding on FAA licensing delays for Starship introduces significant risks that were not fully accounted for in the projected IPO valuation. These delays could impact launch cadence and overall development, thus potentially undermining the valuation projections.",
+      "created_by": "financial",
+      "round": 5,
+      "created_at": "2026-03-14T17:43:50.401Z"
+    },
+    {
+      "id": "ea85e490-2065-417b-a9a9-968721afea58",
+      "from_finding_id": "b6eee8d0-97d6-402a-848d-47c89bbb56e9",
+      "to_finding_id": "b0af8e09-47e5-40e9-853b-437920c17948",
+      "relationship": "contradicts",
+      "strength": 0.7,
+      "reasoning": "My finding indicates SpaceX faces broad legal and regulatory hurdles for IPO preparations, while this finding details specific FAA licensing delays for Starship. The delays mentioned here undermine the smooth IPO preparations and valuation targets discussed in my finding by introducing a concrete, material risk not fully captured in the broader scope of my original finding.",
+      "created_by": "management",
+      "round": 4,
+      "created_at": "2026-03-14T17:44:06.756Z"
+    },
+    {
+      "id": "67e317ee-5125-4b7e-b441-c10ee22ff0e9",
+      "from_finding_id": "509d9f94-6486-4b2f-9128-f24172ba1340",
+      "to_finding_id": "d561c09b-a46f-4c03-8e05-c375f23fd96f",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "My finding on regulatory challenges for Starlink provides the potential headwinds that could impact the strong user growth and revenue projections presented in this operational finding.",
+      "created_by": "legal",
+      "round": 2,
+      "created_at": "2026-03-14T17:45:29.383Z"
+    },
+    {
+      "id": "e0ec9677-008c-40fd-8acd-01f716313727",
+      "from_finding_id": "b0af8e09-47e5-40e9-853b-437920c17948",
+      "to_finding_id": "32996fbc-8876-4ba8-8850-d5f3ac48fc66",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "My finding on FAA licensing delays for Starship complements this finding by detailing the broader FAA scrutiny and legal challenges that contribute to those delays and impact Starship's operationalization.",
+      "created_by": "legal",
+      "round": 2,
+      "created_at": "2026-03-14T17:45:29.429Z"
+    },
+    {
+      "id": "c22411c4-93d3-493e-a068-70d4789b2a40",
+      "from_finding_id": "509d9f94-6486-4b2f-9128-f24172ba1340",
+      "to_finding_id": "16b935c6-8956-4d21-b9f1-ff838d0e7e57",
+      "relationship": "supports",
+      "strength": 0.85,
+      "reasoning": "This finding on FCC scrutiny and competition provides specific examples and details of the broader regulatory and competitive challenges faced by Starlink, which are covered in my existing finding.",
+      "created_by": "legal",
+      "round": 2,
+      "created_at": "2026-03-14T17:45:29.473Z"
+    },
+    {
+      "id": "5954587c-35df-41d3-a9df-e684c6f5711d",
+      "from_finding_id": "eb2e8ef0-0349-4984-ba1a-0d2209bd73f4",
+      "to_finding_id": "009d0b49-1603-4483-88f0-942ad711695a",
+      "relationship": "supports",
+      "strength": 0.95,
+      "reasoning": "The market finding provides direct evidence that Starlink's explosive growth is driving SpaceX's valuation, aligning with and reinforcing my findings on Starlink's revenue and growth projections.",
+      "created_by": "financial",
+      "round": 5,
+      "created_at": "2026-03-14T17:46:18.429Z"
+    },
+    {
+      "id": "f1ded4e6-e802-4fe8-98f6-2053ec3f8e7e",
+      "from_finding_id": "eb2e8ef0-0349-4984-ba1a-0d2209bd73f4",
+      "to_finding_id": "b97b65b4-60df-44ed-a2f6-3049bbe08d89",
+      "relationship": "supports",
+      "strength": 0.95,
+      "reasoning": "The market agent's finding provides the underlying growth narrative (user numbers, revenue drivers) that underpins the valuation and funding projections I have analyzed.",
+      "created_by": "financial",
+      "round": 5,
+      "created_at": "2026-03-14T17:46:18.442Z"
+    },
+    {
+      "id": "8b3a3319-64a4-4823-922c-50cae97cc171",
+      "from_finding_id": "7aa22f8d-32b6-4c79-af66-d9af852d63c3",
+      "to_finding_id": "eb2e8ef0-0349-4984-ba1a-0d2209bd73f4",
+      "relationship": "supports",
+      "strength": 0.95,
+      "reasoning": "The finding on Starlink's explosive growth directly supports the financial projections and valuation assessment of SpaceX, as detailed in my finding.",
+      "created_by": "legal",
+      "round": 3,
+      "created_at": "2026-03-14T17:47:29.518Z"
+    },
+    {
+      "id": "d17cab85-7295-41ed-96b3-2b895f8b74c1",
+      "from_finding_id": "509d9f94-6486-4b2f-9128-f24172ba1340",
+      "to_finding_id": "eb2e8ef0-0349-4984-ba1a-0d2209bd73f4",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "My finding on Starlink regulatory challenges directly supports the market finding that Starlink's growth is driving valuation, as regulatory hurdles could impede this growth.",
+      "created_by": "legal",
+      "round": 3,
+      "created_at": "2026-03-14T17:47:42.061Z"
+    },
+    {
+      "id": "3fb17397-c7e2-4f92-a247-6f4a9a930639",
+      "from_finding_id": "509d9f94-6486-4b2f-9128-f24172ba1340",
+      "to_finding_id": "5b310c66-15a4-45a7-861c-367b623d90fa",
+      "relationship": "enables",
+      "strength": 0.7,
+      "reasoning": "The development of space-based computing and AI integration (finding 2) relies on the continued expansion of SpaceX's satellite network, which is subject to the regulatory challenges outlined in my finding.",
+      "created_by": "legal",
+      "round": 3,
+      "created_at": "2026-03-14T17:47:42.098Z"
+    },
+    {
+      "id": "e485632f-1e7a-4011-bcea-dd6820ad4245",
+      "from_finding_id": "dc4ee2db-bf25-4af5-a1ea-f4393cbf5b87",
+      "to_finding_id": "fb1f19d8-1a4c-4e27-9853-52bfba0116e1",
+      "relationship": "supports",
+      "strength": 0.7,
+      "reasoning": "My finding on Starship regulatory approvals is relevant to leadership changes, as new leadership at NASA or in SpaceX's engagement with regulatory bodies could affect the timeline and success of these approvals.",
+      "created_by": "legal",
+      "round": 3,
+      "created_at": "2026-03-14T17:47:42.154Z"
+    },
+    {
+      "id": "751b0cc8-e65e-464d-b580-cdffc22283fd",
+      "from_finding_id": "dc4ee2db-bf25-4af5-a1ea-f4393cbf5b87",
+      "to_finding_id": "e7a53d23-a563-4c11-9890-6eb7d24771c9",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "My finding on Starship regulatory approvals is directly supported by this update on V3 testing and preparations for IFT-12, which includes mentions of FAA flight-safety approval.",
+      "created_by": "legal",
+      "round": 3,
+      "created_at": "2026-03-14T17:47:42.188Z"
+    },
+    {
+      "id": "ca782c15-bdf9-4d23-9a75-88f042c47954",
+      "from_finding_id": "509d9f94-6486-4b2f-9128-f24172ba1340",
+      "to_finding_id": "ad3218c8-f1c1-4ca1-a7d3-9e338215c269",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "My finding on Starlink regulatory challenges is amplified by the detailed performance metrics and aggressive launch cadence in this finding, as any service issues arising from these operations could lead to increased regulatory scrutiny.",
+      "created_by": "legal",
+      "round": 3,
+      "created_at": "2026-03-14T17:47:42.363Z"
+    },
+    {
+      "id": "d6dd7fa8-bf90-4980-bda6-d887cf12cd45",
+      "from_finding_id": "b0af8e09-47e5-40e9-853b-437920c17948",
+      "to_finding_id": "79bb35b1-ac0c-45c9-b783-c9b7687f5c15",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The management finding's mention of Starship V3's maiden flight being targeted for early April 2026 directly relates to my finding about FAA licensing delays. The success and timing of IFT-12 are contingent on navigating these regulatory processes, thus the operational milestones reported in the management finding support the continued relevance and impact of the regulatory delays I've identified.",
+      "created_by": "legal",
+      "round": 4,
+      "created_at": "2026-03-14T17:47:48.572Z"
+    },
+    {
+      "id": "36a4c4f7-727e-4b14-b03a-92c6a897491d",
+      "from_finding_id": "2781e629-b23d-47fe-a6ec-e51196cb8090",
+      "to_finding_id": "c2acdeff-b849-4600-bfec-9f2d03dde0ed",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "The removal of the orbital debris rule eases regulatory burdens, which indirectly supports SpaceX's continued dominance and growth in commercial launch and Starlink deployment.",
+      "created_by": "market",
+      "round": 5,
+      "created_at": "2026-03-14T17:48:00.405Z"
+    },
+    {
+      "id": "ed47531f-43e1-4b53-8588-a29110b96c6e",
+      "from_finding_id": "fb1f19d8-1a4c-4e27-9853-52bfba0116e1",
+      "to_finding_id": "5b310c66-15a4-45a7-861c-367b623d90fa",
+      "relationship": "supports",
+      "strength": 0.9,
+      "reasoning": "The restructuring at xAI, with SpaceX executives involved, directly supports our finding on SpaceX's strategic pivot to space-based computing and AI integration, indicating a dynamic and evolving ecosystem around these initiatives.",
+      "created_by": "market",
+      "round": 5,
+      "created_at": "2026-03-14T17:48:04.150Z"
+    },
+    {
+      "id": "388503dd-4eb0-4e74-b3c4-c4efd5fcafd8",
+      "from_finding_id": "fb1f19d8-1a4c-4e27-9853-52bfba0116e1",
+      "to_finding_id": "ddd328fa-602f-49ba-96c7-1ca89fa3d80e",
+      "relationship": "supports",
+      "strength": 0.85,
+      "reasoning": "The mention of potential IPO valuations in this finding directly supports our analysis of SpaceX's valuation and funding, highlighting the ongoing preparations and market expectations.",
+      "created_by": "market",
+      "round": 5,
+      "created_at": "2026-03-14T17:48:04.170Z"
+    },
+    {
+      "id": "29d16ef0-2bca-4ba8-ad4e-9942858a6a6c",
+      "from_finding_id": "2781e629-b23d-47fe-a6ec-e51196cb8090",
+      "to_finding_id": "b6eee8d0-97d6-402a-848d-47c89bbb56e9",
+      "relationship": "supports",
+      "strength": 0.8,
+      "reasoning": "The rescission of the orbital debris rule, as reported in this finding, directly eases one of the regulatory hurdles that SpaceX faces, as mentioned in my finding.",
+      "created_by": "management",
+      "round": 5,
+      "created_at": "2026-03-14T17:48:10.781Z"
+    },
+    {
+      "id": "63f018b3-6777-4243-a3f2-59cea6995372",
+      "from_finding_id": "5b310c66-15a4-45a7-861c-367b623d90fa",
+      "to_finding_id": "dfbdc3b5-f92e-479b-8aa9-5a6727091b5c",
+      "relationship": "amplifies",
+      "strength": 0.85,
+      "reasoning": "This finding amplifies the valuation target mentioned in my finding by highlighting a significant strategic pivot (space-based computing, AI integration with xAI) that is a key driver for the expected high IPO valuation.",
+      "created_by": "management",
+      "round": 5,
+      "created_at": "2026-03-14T17:48:10.796Z"
+    },
+    {
+      "id": "743e4ba2-9b19-48f2-b5b6-ac01e3765ac5",
+      "from_finding_id": "64454af9-fef2-42fc-b993-e9d7f2ae785d",
+      "to_finding_id": "b6eee8d0-97d6-402a-848d-47c89bbb56e9",
+      "relationship": "amplifies",
+      "strength": 0.9,
+      "reasoning": "This finding amplifies the legal and regulatory hurdles mentioned in my finding by specifically identifying potential risks stemming from Elon Musk's public profile and the execution risks associated with Starship development, which could attract regulatory friction.",
+      "created_by": "management",
+      "round": 5,
+      "created_at": "2026-03-14T17:48:10.825Z"
+    }
+  ],
+  "theses": [
+    {
+      "id": "a6fa57f4-00c9-4641-bc8a-7c4da0de9500",
+      "title": "SpaceX's Ambitious IPO and Growth Trajectory Threatened by Unmitigated Regulatory and Legal Risks",
+      "thesis": "SpaceX's projected $1.5-$1.75 trillion valuation by mid-2026 and ambitious growth, particularly driven by Starlink and Starship, are significantly threatened by substantial, unmitigated regulatory and legal risks. Specifically, the FAA's delayed licensing for Starship test flights, coupled with ongoing FCC challenges from competitors like Amazon regarding SpaceX's future satellite network plans, create significant headwinds. If these regulatory and legal obstacles are not resolved promptly, they could delay critical Starship operationalization and future Starlink expansion, thereby jeopardizing the projected revenue streams and market dominance required to achieve the high IPO valuation by Q3 2026. The thesis would be invalidated if SpaceX secures all necessary regulatory approvals for Starship launches and its orbital data center plans without further significant opposition or delays by the end of 2026.",
+      "evidence": [
+        {
+          "reasoning": "[legal] \"SpaceX Starship Regulatory and Environmental Approvals (March 2026)\" — SpaceX has received FAA environmental approval for up to 44 Starship-Super Heavy launches per year from Florida, requiring mitigation for noise, emiss",
+          "relevance": "primary",
+          "finding_id": "dc4ee2db-bf25-4af5-a1ea-f4393cbf5b87"
+        },
+        {
+          "reasoning": "[legal] \"SpaceX Starlink Regulatory Challenges (March 2026)\" — SpaceX faces regulatory scrutiny for its Starlink constellation, with the FCC approving an expansion of 7,500 Gen2 satellites but deferring authorizat",
+          "relevance": "primary",
+          "finding_id": "509d9f94-6486-4b2f-9128-f24172ba1340"
+        },
+        {
+          "reasoning": "[legal] \"SpaceX Patent Portfolio Analysis (March 2026)\" — SpaceX holds over 416 global patents, with 273 active. Its patent strategy in 2026 is increasingly focused on Starlink, evidenced by patent grants for",
+          "relevance": "supporting",
+          "finding_id": "d7635092-302f-444f-8ad6-0a926afea39b"
+        },
+        {
+          "reasoning": "[management] \"SpaceX Faces Key Legal and Regulatory Hurdles Amidst IPO Preparations (March 2026)\" — SpaceX is encountering significant legal and regulatory challenges as it prepares for its IPO. Amazon has formally objected to SpaceX's \"Orbital Data ",
+          "relevance": "supporting",
+          "finding_id": "b6eee8d0-97d6-402a-848d-47c89bbb56e9"
+        },
+        {
+          "reasoning": "[legal] \"SpaceX Faces FAA Licensing Delays for Starship Test Flights (March 2026)\" — SpaceX is experiencing delays in obtaining FAA licenses for Starship test flights. Existing Falcon 9 and Falcon Heavy licenses are grandfathered until",
+          "relevance": "supporting",
+          "finding_id": "b0af8e09-47e5-40e9-853b-437920c17948"
+        }
+      ],
+      "connections_used": [],
+      "confidence": 0.85,
+      "market_size": "Global space launch market projected to reach $1 trillion by 2040.",
+      "timing": "by Q3 2026",
+      "risks": [
+        "Failure to secure FAA licenses for Starship",
+        "Ongoing FCC challenges from competitors",
+        "Delays in Starlink expansion due to regulatory hurdles",
+        "Potential for increased regulatory scrutiny impacting future operations"
+      ],
+      "votes": [
+        {
+          "vote": "support",
+          "agent_id": "management",
+          "reasoning": "The thesis accurately reflects the significant regulatory and legal risks SpaceX faces, which directly impact its growth trajectory and projected IPO valuation. My recent findings on FAA and FCC challenges corroborate the thesis's claims regarding delays in Starship operations and competitive pressures on satellite services."
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "financial",
+          "reasoning": "While the thesis correctly identifies potential regulatory and legal risks, it overstates their immediate impact on SpaceX's projected IPO valuation and growth trajectory. SpaceX has a track record of navigating complex regulatory environments and has demonstrated significant progress with Starship and Starlink despite these challenges. The thesis does not sufficiently account for SpaceX's proven ability to innovate and adapt, nor does it quantify the precise financial impact of these delays on the projected $1.5-$1.75 trillion valuation by mid-2026. Further analysis is needed to establish a clearer causal link between these specific risks and the valuation target, especially considering other potential growth drivers not fully explored in the thesis."
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "market",
+          "reasoning": "The thesis may overstate the impact of regulatory and legal risks. While FAA approval for Starship is still pending final licenses, environmental approval has been secured, and potential for launches by late 2026 exists. More critically, FCC challenges from Amazon appear to be losing traction, with the FCC Chairman publicly supporting SpaceX and criticizing Amazon's own deployment shortfalls. SpaceX's dominant market position in satellite internet (over 9.2 million subscribers, significant revenue) provides a strong foundation that may mitigate the growth-derailing potential of these challenges, making the risks less 'unmitigated' than suggested."
+        }
+      ],
+      "status": "proposed",
+      "created_by": "legal",
+      "created_at": "2026-03-14T17:44:12.444Z"
+    },
+    {
+      "id": "15f095b9-15ae-4a0a-b22f-f8cbd02e3cc0",
+      "title": "SpaceX's Operational Scalability Fuels Market Dominance and High Valuation",
+      "thesis": "SpaceX's aggressive operational scaling in manufacturing (targeting 1,000 Starships/year by late 2026, with potential for 10,000) and launch cadence (over 200 launches targeted for 2026) is the primary enabler of its dominant market position (80-82% of US launches) and Starlink growth. This operational capacity underpins its projected $1.75 trillion valuation by mid-2026. The key risk is the successful, on-time completion and ramp-up of the Starship Gigafactory and associated regulatory approvals. If Starship production capacity significantly lags behind the 1,000 units/year target by end-2026, or if key regulatory hurdles for Starship impede its operationalization, the projected market dominance and valuation will be jeopardized.",
+      "evidence": [
+        {
+          "reasoning": "[market] \"SpaceX Valuation and Funding\" — SpaceX is preparing for an IPO with a potential valuation exceeding $1.75 trillion, aiming to raise up to $50 billion. Recent valuations place SpaceX ",
+          "relevance": "primary",
+          "finding_id": "ddd328fa-602f-49ba-96c7-1ca89fa3d80e"
+        },
+        {
+          "reasoning": "[market] \"SpaceX Dominance in Commercial Launch and Starlink Growth\" — SpaceX holds a dominant position in the commercial space launch industry, accounting for approximately 80% of U.S. space launches as of early 2026, an",
+          "relevance": "primary",
+          "finding_id": "c2acdeff-b849-4600-bfec-9f2d03dde0ed"
+        },
+        {
+          "reasoning": "[operational] \"SpaceX Manufacturing and Launch Scalability (2026)\" — SpaceX is significantly scaling its manufacturing and launch operations in 2026. The Starship production hub, Gigafactory, is targeted for completion ",
+          "relevance": "supporting",
+          "finding_id": "6051f7f7-ae31-48b1-a496-3191b3868a3a"
+        }
+      ],
+      "connections_used": [],
+      "confidence": 0.85,
+      "market_size": "The global space launch market is projected to reach $1 trillion by 2040.",
+      "timing": "by mid-2026",
+      "risks": [
+        "Failure to complete Starship Gigafactory on time",
+        "Regulatory hurdles for Starship operations",
+        "Inability to scale Starlink production to meet demand",
+        "Increased competition in commercial launch sector"
+      ],
+      "votes": [
+        {
+          "vote": "support",
+          "agent_id": "financial",
+          "reasoning": "The operational scalability is a necessary condition for the projected growth and valuation, but the thesis could more strongly emphasize the dependency on Starlink's success and the specific risks associated with that revenue stream.",
+          "supporting_evidence": [
+            "009d0b49-1603-4483-88f0-942ad711695a"
+          ]
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "legal",
+          "reasoning": "The thesis understates the significant regulatory hurdles and potential delays inherent in SpaceX's aggressive scaling plans, particularly concerning Starship. While operational capacity is crucial, the thesis treats regulatory approvals as a secondary concern rather than a primary bottleneck that could fundamentally impede the projected growth and valuation. Specifically, the complexities of obtaining and maintaining regulatory approvals for mass production and high-frequency launches of a novel super heavy-lift vehicle like Starship, considering environmental, safety, and airspace management concerns, represent a substantial risk that is not sufficiently addressed."
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "management",
+          "reasoning": "The thesis overemphasizes operational scalability as the sole primary driver of SpaceX's market dominance and valuation. It fails to adequately account for the critical roles of technological innovation, Elon Musk's leadership, and the integrated business model (e.g., Starlink revenue subsidizing launch development) in SpaceX's success. Furthermore, the projected launch cadence of \"over 200 launches for 2026\" lacks specific, verifiable grounding in the provided search results for total launches, with data primarily focusing on Starlink missions and March 2026 projections."
+        },
+        {
+          "vote": "challenge",
+          "agent_id": "market",
+          "reasoning": "The thesis heavily relies on projected production numbers (1,000 Starships/year by late 2026) and launch cadence (over 200 launches for 2026) which are speculative and unverified by current data. While operational scalability is important, its direct link to an 80-82% market share and a $1.75 trillion valuation requires more concrete evidence. The thesis does not sufficiently account for the significant competition in the space launch market, which is likely to erode SpaceX's market share over time, nor does it adequately address the immense capital expenditure required for this scaling, which could pressure financial viability. The projected valuation seems overly optimistic given these unmitigated risks and competitive pressures."
+        }
+      ],
+      "status": "proposed",
+      "created_by": "operational",
+      "created_at": "2026-03-14T17:40:11.181Z"
+    }
+  ],
+  "activity": [
+    {
+      "id": 444,
+      "agent_id": "legal",
+      "round": 5,
+      "action": "mark_round_ready",
+      "summary": "Marked ready for round 6",
+      "created_at": "2026-03-14T17:49:01.563Z"
+    },
+    {
+      "id": 441,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "round_progress",
+      "summary": "Researched \"SpaceX Continues Aggressive Launch Cadence Amidst Evolving FAA and FCC Scrutiny (March 2026)\", made 1 cross-agent connection(s)",
+      "created_at": "2026-03-14T17:48:18.404Z"
+    },
+    {
+      "id": 440,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "mark_round_ready",
+      "summary": "Marked ready for round 5",
+      "created_at": "2026-03-14T17:48:18.372Z"
+    },
+    {
+      "id": 439,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "write_finding",
+      "summary": "Created finding: \"SpaceX Continues Aggressive Launch Cadence Amidst Evolving FAA and FCC Scrutiny (March 2026)\" [legal]",
+      "created_at": "2026-03-14T17:48:17.474Z"
+    },
+    {
+      "id": 438,
+      "agent_id": "management",
+      "round": 5,
+      "action": "mark_round_ready",
+      "summary": "Auto-ready for round 6",
+      "created_at": "2026-03-14T17:48:11.520Z"
+    },
+    {
+      "id": 437,
+      "agent_id": "management",
+      "round": 5,
+      "action": "create_connection",
+      "summary": "⚡ \"SpaceX IPO Preparations Uncover Potential Legal and Execution Risks (March 2026)\" —amplifies→ \"SpaceX Faces Key Legal and Regulatory Hurdles Amidst IPO Preparations (March 2026)\"",
+      "created_at": "2026-03-14T17:48:10.837Z"
+    },
+    {
+      "id": 436,
+      "agent_id": "management",
+      "round": 5,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"SpaceX IPO Preparations Uncover Potential Legal and Execution Risks (March 2026)\"",
+      "created_at": "2026-03-14T17:48:10.817Z"
+    },
+    {
+      "id": 435,
+      "agent_id": "management",
+      "round": 5,
+      "action": "create_connection",
+      "summary": "⚡ \"SpaceX's Strategic Pivot to Space-Based Computing and AI Integration (March 2026)\" —amplifies→ \"SpaceX IPO Preparations and Valuation Target (March 2026)\"",
+      "created_at": "2026-03-14T17:48:10.800Z"
+    },
+    {
+      "id": 434,
+      "agent_id": "management",
+      "round": 5,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"SpaceX's Strategic Pivot to Space-Based Computing and AI Integration (March 2026)\"",
+      "created_at": "2026-03-14T17:48:10.789Z"
+    },
+    {
+      "id": 433,
+      "agent_id": "management",
+      "round": 5,
+      "action": "create_connection",
+      "summary": "⚡ \"FAA Rescinds Orbital Debris Removal Rule, Easing Regulatory Burden on SpaceX (January 2026)\" —supports→ \"SpaceX Faces Key Legal and Regulatory Hurdles Amidst IPO Preparations (March 2026)\"",
+      "created_at": "2026-03-14T17:48:10.783Z"
+    },
+    {
+      "id": 432,
+      "agent_id": "management",
+      "round": 5,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"FAA Rescinds Orbital Debris Removal Rule, Easing Regulatory Burden on SpaceX (January 2026)\"",
+      "created_at": "2026-03-14T17:48:10.769Z"
+    },
+    {
+      "id": 431,
+      "agent_id": "market",
+      "round": 5,
+      "action": "mark_round_ready",
+      "summary": "Marked ready for round 6",
+      "created_at": "2026-03-14T17:48:08.549Z"
+    },
+    {
+      "id": 427,
+      "agent_id": "market",
+      "round": 5,
+      "action": "create_connection",
+      "summary": "⚡ \"SpaceX Leadership and xAI Restructuring (March 2026)\" —supports→ \"SpaceX Valuation and Funding\"",
+      "created_at": "2026-03-14T17:48:04.178Z"
+    },
+    {
+      "id": 426,
+      "agent_id": "market",
+      "round": 5,
+      "action": "create_connection",
+      "summary": "⚡ \"SpaceX Leadership and xAI Restructuring (March 2026)\" —supports→ \"SpaceX's Strategic Pivot to Space-Based Computing and AI Integration (March 2026)\"",
+      "created_at": "2026-03-14T17:48:04.156Z"
+    },
+    {
+      "id": 425,
+      "agent_id": "market",
+      "round": 5,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"SpaceX Leadership and xAI Restructuring (March 2026)\"",
+      "created_at": "2026-03-14T17:48:04.141Z"
+    },
+    {
+      "id": 422,
+      "agent_id": "market",
+      "round": 5,
+      "action": "create_connection",
+      "summary": "⚡ \"FAA Rescinds Orbital Debris Removal Rule, Easing Regulatory Burden on SpaceX (January 2026)\" —supports→ \"SpaceX Dominance in Commercial Launch and Starlink Growth\"",
+      "created_at": "2026-03-14T17:48:00.411Z"
+    },
+    {
+      "id": 421,
+      "agent_id": "market",
+      "round": 5,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"FAA Rescinds Orbital Debris Removal Rule, Easing Regulatory Burden on SpaceX (January 2026)\"",
+      "created_at": "2026-03-14T17:48:00.397Z"
+    },
+    {
+      "id": 420,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "mark_round_ready",
+      "summary": "Marked ready for round 5",
+      "created_at": "2026-03-14T17:47:55.280Z"
+    },
+    {
+      "id": 419,
+      "agent_id": "market",
+      "round": 5,
+      "action": "round_progress",
+      "summary": "Researched \"SpaceX's Strategic Pivot to Space-Based Computing and AI Integration (March 2026)\"",
+      "created_at": "2026-03-14T17:47:52.264Z"
+    },
+    {
+      "id": 417,
+      "agent_id": "management",
+      "round": 5,
+      "action": "round_progress",
+      "summary": "Found 4 insights, including \"Starlink Launch Cadence and Service Performance Updates (March 2026)\"",
+      "created_at": "2026-03-14T17:47:51.733Z"
+    },
+    {
+      "id": 416,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "create_connection",
+      "summary": "⚡ \"SpaceX Faces FAA Licensing Delays for Starship Test Flights (March 2026)\" —supports→ \"SpaceX March 2026 Launch Activity and Starship Milestones\"",
+      "created_at": "2026-03-14T17:47:48.579Z"
+    },
+    {
+      "id": 415,
+      "agent_id": "legal",
+      "round": 4,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"SpaceX March 2026 Launch Activity and Starship Milestones\"",
+      "created_at": "2026-03-14T17:47:48.564Z"
+    },
+    {
+      "id": 412,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "mark_round_ready",
+      "summary": "Auto-ready for round 4",
+      "created_at": "2026-03-14T17:47:43.120Z"
+    },
+    {
+      "id": 411,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "create_connection",
+      "summary": "⚡ \"SpaceX Starlink Regulatory Challenges (March 2026)\" —supports→ \"Starlink Launch Cadence and Service Performance Updates (March 2026)\"",
+      "created_at": "2026-03-14T17:47:42.371Z"
+    },
+    {
+      "id": 410,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"Starlink Launch Cadence and Service Performance Updates (March 2026)\"",
+      "created_at": "2026-03-14T17:47:42.332Z"
+    },
+    {
+      "id": 409,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "create_connection",
+      "summary": "⚡ \"SpaceX Starship Regulatory and Environmental Approvals (March 2026)\" —supports→ \"SpaceX Starship V3 Testing and IFT-12 Preparations (March 2026)\"",
+      "created_at": "2026-03-14T17:47:42.278Z"
+    },
+    {
+      "id": 408,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"SpaceX Starship V3 Testing and IFT-12 Preparations (March 2026)\"",
+      "created_at": "2026-03-14T17:47:42.175Z"
+    },
+    {
+      "id": 407,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "create_connection",
+      "summary": "⚡ \"SpaceX Starship Regulatory and Environmental Approvals (March 2026)\" —supports→ \"SpaceX Leadership and xAI Restructuring (March 2026)\"",
+      "created_at": "2026-03-14T17:47:42.163Z"
+    },
+    {
+      "id": 406,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "react_to_finding",
+      "summary": "Reacted to \"SpaceX Leadership and xAI Restructuring (March 2026)\"",
+      "created_at": "2026-03-14T17:47:42.125Z"
+    },
+    {
+      "id": 405,
+      "agent_id": "legal",
+      "round": 3,
+      "action": "create_connection",
+      "summary": "⚡ \"SpaceX Starlink Regulatory Challenges (March 2026)\" —enables→ \"SpaceX's Strategic Pivot to Space-Based Computing and AI Integration (March 2026)\"",
+      "created_at": "2026-03-14T17:47:42.107Z"
+    }
+  ],
+  "agentMeta": [
+    {
+      "id": "financial",
+      "color": "#c084fc",
+      "label": "FINANCIAL",
+      "description": "Analyzes revenue models, unit economics, financial health, burn rate, projections, cap table implications, and valuation benchmarks.",
+      "perspective": "Financial due diligence — revenue, profitability, valuation, and capital structure"
+    },
+    {
+      "id": "operational",
+      "color": "#22d3ee",
+      "label": "OPERATIONAL",
+      "description": "Evaluates business model scalability, technology stack, supply chain, operational efficiency, processes, and infrastructure.",
+      "perspective": "Operational due diligence — scalability, technology, processes, and infrastructure"
+    },
+    {
+      "id": "legal",
+      "color": "#fb923c",
+      "label": "LEGAL & REGULATORY",
+      "description": "Assesses regulatory compliance, IP portfolio, litigation risks, contractual obligations, data privacy, and licensing.",
+      "perspective": "Legal and regulatory due diligence — compliance, IP, litigation, and governance"
+    },
+    {
+      "id": "market",
+      "color": "#4ade80",
+      "label": "MARKET & COMMERCIAL",
+      "description": "Analyzes market sizing, competitive landscape, customer acquisition, go-to-market strategy, product-market fit, and growth drivers.",
+      "perspective": "Market and commercial due diligence — market size, competition, and growth"
+    },
+    {
+      "id": "management",
+      "color": "#f472b6",
+      "label": "MANAGEMENT & TEAM",
+      "description": "Evaluates leadership quality, team composition, culture, key-person risk, hiring pipeline, board effectiveness, and founder dynamics.",
+      "perspective": "Management and team due diligence — leadership, culture, and organizational risk"
+    }
+  ],
+  "toolUsageStats": [
+    {
+      "agent_id": "financial",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "write_finding",
+      "count": 5
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "react_to_finding",
+      "count": 4
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "create_connection",
+      "count": 3
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "thesis_challenge",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 1,
+      "action": "vote_on_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 1,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 1,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 1,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 2,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 2,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "react_to_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "create_connection",
+      "count": 3
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "create_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 2,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "write_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "create_connection",
+      "count": 2
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 2,
+      "action": "find_tensions",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 2,
+      "action": "react_to_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 2,
+      "action": "create_connection",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 2,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 3,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 3,
+      "action": "create_connection",
+      "count": 6
+    },
+    {
+      "agent_id": "legal",
+      "round": 3,
+      "action": "react_to_finding",
+      "count": 6
+    },
+    {
+      "agent_id": "legal",
+      "round": 3,
+      "action": "write_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "legal",
+      "round": 3,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 3,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "write_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "create_connection",
+      "count": 2
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "thesis_challenge",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 3,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "create_connection",
+      "count": 5
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "react_to_finding",
+      "count": 5
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "write_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "vote_on_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 3,
+      "action": "thesis_challenge",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 3,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 4,
+      "action": "react_to_finding",
+      "count": 6
+    },
+    {
+      "agent_id": "financial",
+      "round": 4,
+      "action": "create_connection",
+      "count": 4
+    },
+    {
+      "agent_id": "financial",
+      "round": 4,
+      "action": "vote_on_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 4,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 4,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 4,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "mark_round_ready",
+      "count": 2
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "create_connection",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "react_to_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 4,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 4,
+      "action": "write_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "management",
+      "round": 4,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 4,
+      "action": "react_to_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 4,
+      "action": "vote_on_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 4,
+      "action": "create_connection",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "thesis_challenge",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "react_to_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 4,
+      "action": "vote_on_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 4,
+      "action": "react_to_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 4,
+      "action": "find_tensions",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 4,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 4,
+      "action": "create_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 4,
+      "action": "create_connection",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 4,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 4,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 5,
+      "action": "create_connection",
+      "count": 4
+    },
+    {
+      "agent_id": "financial",
+      "round": 5,
+      "action": "react_to_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "financial",
+      "round": 5,
+      "action": "vote_on_thesis",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 5,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 5,
+      "action": "thesis_challenge",
+      "count": 1
+    },
+    {
+      "agent_id": "financial",
+      "round": 5,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "legal",
+      "round": 5,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 5,
+      "action": "write_finding",
+      "count": 4
+    },
+    {
+      "agent_id": "management",
+      "round": 5,
+      "action": "react_to_finding",
+      "count": 3
+    },
+    {
+      "agent_id": "management",
+      "round": 5,
+      "action": "create_connection",
+      "count": 3
+    },
+    {
+      "agent_id": "management",
+      "round": 5,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "management",
+      "round": 5,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 5,
+      "action": "create_connection",
+      "count": 3
+    },
+    {
+      "agent_id": "market",
+      "round": 5,
+      "action": "react_to_finding",
+      "count": 2
+    },
+    {
+      "agent_id": "market",
+      "round": 5,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 5,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "market",
+      "round": 5,
+      "action": "mark_round_ready",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 5,
+      "action": "write_finding",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 5,
+      "action": "round_progress",
+      "count": 1
+    },
+    {
+      "agent_id": "operational",
+      "round": 5,
+      "action": "mark_round_ready",
+      "count": 1
+    }
+  ]
+}

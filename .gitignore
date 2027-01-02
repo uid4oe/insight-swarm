@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build & coverage
+dist/
+frontend/dist/
+coverage/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs & OS
+*.log
+.DS_Store
+
+# Firebase
+.firebase/
+.firebaserc

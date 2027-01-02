@@ -1,0 +1,13 @@
+{
+  "taskId": "ddd37a6a-697f-4b08-bf6d-92a24fd73d86",
+  "prompt": "Due diligence on SpaceX Series B investment",
+  "recordedAt": "2026-03-14T17:49:16.778Z",
+  "eventCount": 805,
+  "selectedAgents": [
+    "financial",
+    "operational",
+    "legal",
+    "market",
+    "management"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "taskId": "63ff2df5-44b4-47e1-92ed-fd032b51b70c",
+  "prompt": "Due diligence on acquiring OpenAI",
+  "recordedAt": "2026-03-14T17:50:15.311Z",
+  "eventCount": 834,
+  "selectedAgents": [
+    "financial",
+    "operational",
+    "legal",
+    "market",
+    "management"
+  ]
+}
